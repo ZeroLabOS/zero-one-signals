@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-07",
+  "weekday": "星期一",
+  "opening": "现代汽车在新厂引入 AI 质检，ARC Prize 公布私有测评结果。",
+  "insight": "Flyme 把三家助手放进同一入口，Salesforce 则把助手的共享记忆和操作权限分开。当同一项工作能在不同助手间流转，入口统一只是第一步。更值得检查的是交接时哪些信息会被带过去，下一位助手又能动哪些系统。",
+  "methodNote": "收录 12 月 1 日至 4 日的 12 条一手信息。Flyme 为分批推送计划，UPMC 为早期试点，Loupe 为开发者展示，ARC Prize 数字仅指限定条件下的私有测评。",
+  "homepage": {
+    "headline": "现代汽车在新厂引入 AI 质检，ARC Prize 公布私有测评结果",
+    "summary": "蔚山电动车工厂引入 AI 质检，ARC Prize 公布抽象推理竞赛结果，Flyme 宣布手机工作模式将接入三款助手。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Mobile Work Mode · Source Favorites · Visual Feedback"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Factory Inspection · Rehabilitation Pilot · Public Compute"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Data Center Lease · Enterprise Knowledge · Rack Partnerships"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Reasoning Benchmarks · Content Provenance · Agent Permissions"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Mobile Work Mode · Source Favorites · Visual Feedback",
+      "items": [
+        {
+          "title": "Flyme 在手机工作模式接入三款第三方 Agent",
+          "description": "亿咖通宣布将腾讯 WorkBuddy、阿里 QwenWork 和百度 DuMate 接入 Flyme 手机的工作模式，计划 12 月初在中国分批推送。文档和表格任务可从同一系统入口交给不同助手。",
+          "sourceName": "亿咖通 6-K 公告",
+          "sourceUrl": "https://ecarxgroup.gcs-web.com/static-files/13286164-9a1e-45e8-977c-7789a9f0fdbc#page=5",
+          "sourceDateLabel": "2026-12-03",
+          "company": "ECARX",
+          "topicCluster": "flyme-system-work-mode-agent-integrations",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Google 将搜索和 Discover 的来源偏好合并为收藏",
+          "description": "Google 将搜索里的优先来源与 Discover 的关注合并为 Favorites，原有选择会自动迁移。同一个来源偏好也会应用到 AI 搜索，读者不必在不同入口重复设置。",
+          "sourceName": "Google",
+          "sourceUrl": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+          "sourceDateLabel": "2026-12-01",
+          "company": "Google",
+          "topicCluster": "favorites-unifies-search-and-discover",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Loupe 2.0 把 Mac 界面批注交给编程助手",
+          "description": "开发者展示了 Loupe 2.0 的 Agent Link，可把运行中应用的按钮、菜单或标签连同批注交给编程助手。评审人可以直接指明要改哪个控件，不必在聊天里用文字重新定位。",
+          "sourceName": "Loupe / Product Hunt",
+          "sourceUrl": "https://www.producthunt.com/products/loupe-7",
+          "sourceDateLabel": "2026-12-04",
+          "company": "Loupe",
+          "topicCluster": "loupe-agent-link-mac-ui-annotations",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Factory Inspection · Rehabilitation Pilot · Public Compute",
+      "items": [
+        {
+          "title": "现代汽车在蔚山新电动车工厂引入 AI 质检",
+          "description": "现代汽车宣布蔚山电动车工厂竣工，产线引入基于 AI 的质量检查，并以软件管理不同车型的生产。新工厂的质量和效率还要看投产后的实际数据。",
+          "sourceName": "现代汽车",
+          "sourceUrl": "https://org1.hyundai.com/worldwide/en/newsroom/detail/0000001316",
+          "sourceDateLabel": "2026-12-03",
+          "company": "Hyundai",
+          "topicCluster": "ulsan-ev-factory-ai-quality-control",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "匹兹堡大学披露 UPMC 康复团队的相似病例试点",
+          "description": "匹兹堡大学介绍了 UPMC 康复部门的一个试点：研究团队用 AI 辅助检索病历，让物理治疗师参考以往的相似病例。这是临床人员的参考工具，不是自动制定康复方案。",
+          "sourceName": "匹兹堡大学",
+          "sourceUrl": "https://www.utimes.pitt.edu/news/pitt-increasingly-focused",
+          "sourceDateLabel": "2026-12-04",
+          "company": "UPMC",
+          "topicCluster": "rehabilitation-similar-case-pilot",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "英国委托 Doubleword 降低公共算力上的模型运行成本",
+          "description": "英国政府授予 Doubleword 一份 200 万英镑的研发合同，要求它在实际政府任务上对照开放权重与闭源模型。采购方将同时比较质量、速度、能耗和成本，而不是只看模型标价。",
+          "sourceName": "英国政府",
+          "sourceUrl": "https://www.gov.uk/government/news/british-ai-to-strengthen-defence-and-cut-government-costs",
+          "sourceDateLabel": "2026-12-02",
+          "company": "Doubleword",
+          "topicCluster": "uk-public-inference-rd-procurement",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Data Center Lease · Enterprise Knowledge · Rack Partnerships",
+      "items": [
+        {
+          "title": "Hut 8 签下 72 亿美元的 AI 数据中心租约",
+          "description": "Hut 8 与一家未具名模型开发商签订 18 年期租约，基础合同金额为 72 亿美元，项目依托约 200 兆瓦供电容量。容量已有电力支持，但数据中心改建仍计划到 2027 年二季度完成。",
+          "sourceName": "Hut 8",
+          "sourceUrl": "https://www.hut8.com/news-insights/press-releases/hut-8-signs-18-year-usd7-2-billion-lease-with-a-developer-of-frontier-ai-models-and-launches-its",
+          "sourceDateLabel": "2026-12-01",
+          "company": "Hut 8",
+          "topicCluster": "hut8-18-year-200mw-ai-lease",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Agentwork 融资 410 万欧元建设企业共享知识库",
+          "description": "Agentwork 宣布融资 410 万欧元，将扩充产品和市场团队。公司把已有办公工具里的资料汇入共享知识库，试图让员工和 AI 助手复用同一套业务背景。",
+          "sourceName": "Agentwork",
+          "sourceUrl": "https://agentwork.com/blog/agentwork-raises-4m",
+          "sourceDateLabel": "2026-12-02",
+          "company": "Agentwork",
+          "topicCluster": "agentwork-company-memory-seed",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "HPE 与 AMD 扩大整机柜 AI 基础设施合作",
+          "description": "HPE 与 AMD 扩大合作，把 Helios 机柜同网络、存储和管理软件打包。部分参考设计已开放，部分功能排到 2027 年，采购时需要把设计可用与交付时间分开看。",
+          "sourceName": "HPE",
+          "sourceUrl": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-and-amd-accelerate-open-at-scale-ai-infrastructure-solutions.html",
+          "sourceDateLabel": "2026-12-02",
+          "company": "HPE",
+          "topicCluster": "hpe-amd-rackscale-ai-alliance",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Reasoning Benchmarks · Content Provenance · Agent Permissions",
+      "items": [
+        {
+          "title": "ARC Prize 公布四队在 ARC-AGI-2 私有测评超过 85%",
+          "description": "ARC Prize 公布 2026 年结果，四支团队在不能联网且算力受限的私有测评中超过 85%。这是参赛系统在抽象推理任务上的成绩，不等同于基础模型或其他任务的表现。",
+          "sourceName": "ARC Prize",
+          "sourceUrl": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+          "sourceDateLabel": "2026-12-04",
+          "company": "ARC Prize",
+          "topicCluster": "arc-agi-2-2026-private-competition",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Mistral 推出生成内容标记和验证工具",
+          "description": "Mistral 为受支持的生成内容添加水印和 C2PA 来源元数据，并开放验证入口；Vibe 默认启用，API 可选。它提供了核验来源的线索，但不能凭未检出标记断定是人写的。",
+          "sourceName": "Mistral AI",
+          "sourceUrl": "https://mistral.ai/news/content-authenticity/",
+          "sourceDateLabel": "2026-12-02",
+          "company": "Mistral",
+          "topicCluster": "mistral-output-provenance-marking",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Salesforce 发布 Agent 共享记忆与独立身份功能",
+          "description": "Salesforce 开放 Agent Memory 共享上下文，计划于 12 月 8 日开放独立身份及权限范围。企业可分别管理助手知道什么、可以做什么，但两项功能并非同日开放。",
+          "sourceName": "Salesforce",
+          "sourceUrl": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+          "sourceDateLabel": "2026-12-03",
+          "company": "Salesforce",
+          "topicCluster": "salesforce-agent-identity-and-memory",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}
