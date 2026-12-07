@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-08",
+  "weekday": "星期二",
+  "opening": "Meta 在欧盟开放 Muse，川崎重工启动养老机器人试验。",
+  "insight": "Olivaw 想让不同品牌的机器人共用同一套现场记录，川崎则从单个养老机构收集住户和员工反馈。对运营方来说，设备演示只是起点。换一台机器后，任务如何继续、异常由谁接手，才是试点能否复制的关键。",
+  "methodNote": "收录 12 月 1 日至 7 日的 12 条一手信息。川崎重工为短期试验；Bajaj Finance 采用率为公司披露；YouTube 的订阅分成规则与检测工具按公告逐步实施。",
+  "homepage": {
+    "headline": "Meta 在欧盟开放 Muse，川崎重工启动养老机器人试验",
+    "summary": "Meta 扩大个人助手覆盖范围，川崎在神户养老机构试验 Home LEO，Cohere 发布两款开权重转写模型。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Personal Assistant · Wrist Voice · Annual Recap"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Care Home Trial · Music Royalties · Sales Operations"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Training Data · CRM Partnership · Mixed Robot Fleets"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Open Speech Models · Forecast Context · Reproducible Training"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Personal Assistant · Wrist Voice · Annual Recap",
+      "items": [
+        {
+          "title": "Meta 向欧盟用户开放 Muse 个人助手",
+          "description": "Meta 面向欧盟成年用户开放 Muse，可通过应用、网页或 WhatsApp 使用，并在入口之间延续个人偏好。它也接入部分本地购物和旅行服务，能做什么仍取决于所在市场。",
+          "sourceName": "Meta",
+          "sourceUrl": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+          "sourceDateLabel": "2026-12-07",
+          "company": "Meta",
+          "topicCluster": "muse-eu-assistant-rollout",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Anthropic 将 Claude 语音对话带到 Apple Watch",
+          "description": "Claude 上线 Apple Watch，用户可以从手表发起语音对话或确认操作，仍需 iPhone 在附近。轻量交互有了随身入口，但企业账户默认不开放，需要管理员启用。",
+          "sourceName": "Anthropic",
+          "sourceUrl": "https://claude.com/changelog/claude-comes-to-apple-watch",
+          "sourceDateLabel": "2026-12-01",
+          "company": "Anthropic",
+          "topicCluster": "claude-apple-watch-voice",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Spotify 在 Wrapped 中为年度收听生成个性化书名",
+          "description": "Spotify 为 2026 Wrapped 增加「你的年度之书」，用用户听过的故事、题材和主题生成个性化书名。生成文字成了年度回顾的一个分享入口，并未替代原有收听统计。",
+          "sourceName": "Spotify",
+          "sourceUrl": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/",
+          "sourceDateLabel": "2026-12-02",
+          "company": "Spotify",
+          "topicCluster": "spotify-wrapped-personalized-book-title",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Care Home Trial · Music Royalties · Sales Operations",
+      "items": [
+        {
+          "title": "川崎重工在神户养老机构试验 Home LEO",
+          "description": "川崎重工在神户一家养老机构启动为期五天的 Home LEO 试验，在真实场所检验机器人对话等功能，并收集住户和员工反馈。现阶段验证的是现场适用性，还没有减负数据。",
+          "sourceName": "川崎重工",
+          "sourceUrl": "https://www.khi.co.jp/pressrelease/detail/20261207_1.html",
+          "sourceDateLabel": "2026-12-07",
+          "company": "Kawasaki",
+          "topicCluster": "home-leo-care-home-field-trial",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "YouTube 将逐步停止向完全由 AI 生成的歌曲分配订阅收益",
+          "description": "YouTube 宣布逐步将完全由 AI 生成的歌曲排除出音乐订阅分成，并开始向参与艺人提供仿声内容检测。公告区分了收益资格和下架，并不是禁止发布所有 AI 音乐。",
+          "sourceName": "YouTube",
+          "sourceUrl": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+          "sourceDateLabel": "2026-12-04",
+          "company": "YouTube",
+          "topicCluster": "youtube-music-ai-subscription-royalties",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Bajaj Finance 披露已上线 24 个销售 AI 机器人",
+          "description": "印度金融公司 Bajaj Finance 在投资者材料中披露，24 个销售 AI 机器人已上线，公司报告的采用率为 78%。采用率说明工具被使用，尚不能据此判断成交率或贷款表现。",
+          "sourceName": "印度国家证券交易所 / Bajaj Finance",
+          "sourceUrl": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_07122026121800_Investor_Day_2026_-_Bajaj_Finance_signed_for_upload.pdf#page=8",
+          "sourceDateLabel": "2026-12-07",
+          "company": "Bajaj Finance",
+          "topicCluster": "bajaj-sales-ai-adoption",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Training Data · CRM Partnership · Mixed Robot Fleets",
+      "items": [
+        {
+          "title": "DatologyAI 融资 1 亿美元扩展企业训练数据业务",
+          "description": "DatologyAI 宣布完成 1 亿美元 B 轮，由 Bain Capital Ventures 和 NEA 共同领投。它做的是为企业筛选和组织专有训练数据，瞄准的是训练前的数据工作，而不是按次售卖模型调用。",
+          "sourceName": "DatologyAI / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html",
+          "sourceDateLabel": "2026-12-07",
+          "company": "DatologyAI",
+          "topicCluster": "datologyai-series-b-data-curation",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "OpenAI 与 Salesforce 扩大 CRM 工作流合作",
+          "description": "OpenAI 与 Salesforce 扩大合作，计划把更多销售和营收工作带入 ChatGPT，同时扩大 Salesforce 内部对 OpenAI 工具的使用。合作把对话入口和业务系统绑得更紧，具体功能仍分阶段开放。",
+          "sourceName": "OpenAI",
+          "sourceUrl": "https://openai.com/index/expanding-our-salesforce-partnership/",
+          "sourceDateLabel": "2026-12-02",
+          "company": "Salesforce",
+          "topicCluster": "salesforce-openai-crm-partnership",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Olivaw 获种子轮融资整合多品牌机器人",
+          "description": "领投方 b2venture 披露向 Olivaw 投资，支持其把不同品牌的商用机器人与电梯、门禁等设施接在一起。对运营方来说，更换机器时不必从头重建现场任务记录。",
+          "sourceName": "b2venture",
+          "sourceUrl": "https://www.b2venture.vc/stories/why-we-invested-in-olivaw",
+          "sourceDateLabel": "2026-12-03",
+          "company": "Olivaw",
+          "topicCluster": "olivaw-mixed-fleet-robotics-seed",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Open Speech Models · Forecast Context · Reproducible Training",
+      "items": [
+        {
+          "title": "Cohere 开放 Transcribe 2 和 Nano 两款转写模型权重",
+          "description": "Cohere 发布两款开权重语音转写模型：Transcribe 2 面向通用转写，Nano 更小，适合本地设备。团队可以按算力状况选用模型，再用自己的录音验证表现差异。",
+          "sourceName": "Cohere Labs",
+          "sourceUrl": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+          "sourceDateLabel": "2026-12-07",
+          "company": "Cohere",
+          "topicCluster": "cohere-transcribe-2-and-nano",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "亚马逊发布可用文字补充背景的预测模型 Chronos-3",
+          "description": "亚马逊开放 Chronos-3 权重，模型能把节假日或门店开业等文字背景与历史时间序列一起纳入预测。业务团队可以补上历史记录里尚未发生的计划变动。",
+          "sourceName": "Amazon Science",
+          "sourceUrl": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+          "sourceDateLabel": "2026-12-04",
+          "company": "Amazon",
+          "topicCluster": "chronos-3-text-conditioned-forecasting",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "OpenEuroLLM 开放 Prelude 9B 的模型和训练记录",
+          "description": "OpenEuroLLM 公布 Prelude 9B 基础模型及训练数据、代码和中间检查点。研究者可以追溯不同阶段的变化；发布的是未经指令微调的基础模型，不是可直接部署的聊天助手。",
+          "sourceName": "OpenEuroLLM",
+          "sourceUrl": "https://www.openeurollm.eu/blog/prelude-announcement",
+          "sourceDateLabel": "2026-12-02",
+          "company": "OpenEuroLLM",
+          "topicCluster": "prelude-open-training-artifacts",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}

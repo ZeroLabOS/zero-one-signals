@@ -1,10 +1,26 @@
 {
   "publication": "The AI Industry Brief",
   "publisher": "坐标原点研究室",
-  "generatedAt": "2026-12-06T22:06:30.458Z",
-  "latest": "2026-12-07",
-  "issueCount": 169,
+  "generatedAt": "2026-12-07T22:10:14.146Z",
+  "latest": "2026-12-08",
+  "issueCount": 170,
   "issues": [
+    {
+      "date": "2026-12-08",
+      "weekday": "星期二",
+      "headline": "Meta 在欧盟开放 Muse，川崎重工启动养老机器人试验",
+      "summary": "Meta 扩大个人助手覆盖范围，川崎在神户养老机构试验 Home LEO，Cohere 发布两款开权重转写模型。",
+      "opening": "Meta 在欧盟开放 Muse，川崎重工启动养老机器人试验。",
+      "sections": [
+        "AI 产品前线",
+        "AI 行业现场",
+        "AI 资本与牌局",
+        "AI 能力底座"
+      ],
+      "itemCount": 12,
+      "dataUrl": "brief-data/2026-12-08.json",
+      "legacyUrl": "briefs/2026-12-08.html"
+    },
     {
       "date": "2026-12-07",
       "weekday": "星期一",
