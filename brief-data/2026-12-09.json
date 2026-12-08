@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-09",
+  "weekday": "星期三",
+  "opening": "Roblox 扩大 AI 游戏制作入口，迪拜法院推出 CourtX。",
+  "insight": "CourtX 把表格查询和提交指引交给助手，把裁决留给法官；EDB 则把 Agent 能否读写数据交给数据库判断。两者都在回答同一个问题：哪些动作可以交给 AI，哪些必须留下可查的记录或由人决定。",
+  "methodNote": "收录 12 月 4 日至 8 日的 12 条一手信息。Roblox 按地区分批开放，GSI 仅向指定团队提供初版；CourtX 的效率目标不是已验证结果。",
+  "homepage": {
+    "headline": "Roblox 扩大 AI 游戏制作入口，迪拜法院推出 CourtX",
+    "summary": "Roblox 在美国分批开放 Build，迪拜法院推出程序指引助手，EDB 在 Postgres 内检查 Agent 的读写权限。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Mobile Creation · Video Timeline · Image References"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Internal Rollout · Court Services · Employer Benefits"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Compliance Funding · AI Search Visibility · Inference Software"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Database Permissions · Real-Time Video · Chip Simulation"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Mobile Creation · Video Timeline · Image References",
+      "items": [
+        {
+          "title": "Roblox 向美国合资格玩家开放 AI 游戏制作工具 Build",
+          "description": "Roblox 开始在美国分批开放 Build，玩家可以在手机上用文字描述生成游戏，再试玩、修改并发布到 Roblox。全球推广计划在 2027 年进行。",
+          "sourceName": "Roblox",
+          "sourceUrl": "https://about.roblox.com/newsroom/2026/12/scaling-build-for-the-us-and-beyond",
+          "sourceDateLabel": "2026-12-08",
+          "company": "Roblox",
+          "topicCluster": "roblox-build-us-rollout",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "ElevenLabs 将多轨视频剪辑放进 Flows 画布",
+          "description": "ElevenLabs 在 Flows 中加入 Studio 节点，视频、图片、音频和文字可以直接放进同一条多轨时间线。用户可以在画布内裁剪、编排并导出，不用切到另一个编辑器。",
+          "sourceName": "ElevenLabs",
+          "sourceUrl": "https://elevenlabs.io/blog/whats-new-in-flows",
+          "sourceDateLabel": "2026-12-07",
+          "company": "ElevenLabs",
+          "topicCluster": "elevenlabs-flows-studio-timeline",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Canva Craft 支持一次加入最多 12 张参考图",
+          "description": "Canva Craft 的单条指令可以附上最多 12 张参考图，例如产品照片、草图或配色图。结果可以在 Canva 中拆为可编辑元素，该功能已通过 Dream Lab 和公开 API 开放。",
+          "sourceName": "Canva",
+          "sourceUrl": "https://www.canva.com/newsroom/news/canva-craft-image-references/",
+          "sourceDateLabel": "2026-12-04",
+          "company": "Canva",
+          "topicCluster": "canva-craft-image-references",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Internal Rollout · Court Services · Employer Benefits",
+      "items": [
+        {
+          "title": "英伟达向全球员工开放 Perplexity Computer",
+          "description": "英伟达披露已在全球内部开放 Perplexity Computer，用于把公司知识和外部资料结合起来，支持现场运营和战略研究。公司称四天内有数千人注册，但未披露长期使用率。",
+          "sourceName": "NVIDIA",
+          "sourceUrl": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/?preview_id=100538",
+          "sourceDateLabel": "2026-12-08",
+          "company": "NVIDIA",
+          "topicCluster": "nvidia-perplexity-computer-internal-rollout",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "迪拜国际金融中心法院推出法院服务平台 CourtX",
+          "description": "迪拜国际金融中心法院与微软推出 CourtX，当事人可通过法院网站查询适用表格和提交要求，工作人员也可用它准备常规函件。工具不提供法律意见，裁决仍由法官作出。",
+          "sourceName": "DIFC Courts / Zawya",
+          "sourceUrl": "https://www.zawya.com/en/press-release/companies-news/difc-courts-launches-courtx-at-gitex-global-to-advance-ai-enabled-judicial-services-2863255",
+          "sourceDateLabel": "2026-12-08",
+          "company": "DIFC Courts",
+          "topicCluster": "difc-courtx-court-service-agents",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Truven 用 AI 帮雇主筛查医疗福利支出",
+          "description": "Truven 将 Insight Edge 加入健康数据分析平台，按专家预设的主题为雇主和福利顾问筛出潜在节省机会和风险。它提供的是优先核查线索，不是已经实现的节省。",
+          "sourceName": "Truven / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/truven-insight-edge-accelerates-healthcare-insights-with-expert-guided-ai-302960788.html",
+          "sourceDateLabel": "2026-12-08",
+          "company": "Truven",
+          "topicCluster": "truven-insight-edge-employer-benefits",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Compliance Funding · AI Search Visibility · Inference Software",
+      "items": [
+        {
+          "title": "Dotfile 获 1200 万美元 A 轮融资扩展合规自动化",
+          "description": "Dotfile 宣布获 1200 万美元 A 轮融资，由 Proofpoint Capital 和 Companyon Ventures 共同领投。资金支持从开户审核扩展到持续监测，例外情形仍交给人工判断。",
+          "sourceName": "Dotfile",
+          "sourceUrl": "https://www.dotfile.com/resources/dotfile-raises-12-million-series-a",
+          "sourceDateLabel": "2026-12-08",
+          "company": "Dotfile",
+          "topicCluster": "dotfile-series-a-compliance-automation",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Axel Springer 旗下媒体集团入股 AI 搜索分析公司 scaile",
+          "description": "Axel Springer 旗下 PREMIUM-GRUPPE 收购 scaile 少数股权，未披露金额。scaile 跟踪生成式搜索如何引用来源和推荐品牌，媒体集团也计划把它用在自有业务。",
+          "sourceName": "Axel Springer",
+          "sourceUrl": "https://www.axelspringer.com/en/press-release/visibility-in-the-age-of-ai-premium-group-invests-in-geo-startup-scaile",
+          "sourceDateLabel": "2026-12-07",
+          "company": "Axel Springer",
+          "topicCluster": "axel-springer-scaile-minority-stake",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Hoid 获 780 万美元种子资金开发跨芯片推理软件",
+          "description": "Hoid 宣布获得合计 780 万美元种子资金，由 Inovo.vc 领投。团队用软件自动调优模型在不同芯片上的推理表现，目前支持英伟达和 AMD，其他硬件仍待扩展。",
+          "sourceName": "Hoid / GlobeNewswire",
+          "sourceUrl": "https://www.globenewswire.com/fr/news-release/2026/12/07/3416376/0/en/hoid-raises-7-8m-to-tackle-the-software-bottleneck-in-the-ai-chip-race.html",
+          "sourceDateLabel": "2026-12-07",
+          "company": "Hoid",
+          "topicCluster": "hoid-seed-cross-chip-inference",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Database Permissions · Real-Time Video · Chip Simulation",
+      "items": [
+        {
+          "title": "EDB 将 Agent 权限检查放进 Postgres",
+          "description": "EDB Postgres AI 正式开放 Agent Governance。数据库在读写受保护数据前核对权限，并记录 Agent 的身份、声明用途和放行结果；分析库的对应能力仍是技术预览。",
+          "sourceName": "EnterpriseDB / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/edb-advances-its-sovereign-intelligence-data-system-by-launching-agent-governance-demonstrating-100-accuracy-in-benchmark-testing-302960515.html",
+          "sourceDateLabel": "2026-12-08",
+          "company": "EnterpriseDB",
+          "topicCluster": "edb-postgres-agent-governance-ga",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "生数科技开放实时视频模型 Vidu S3 权重",
+          "description": "生数科技发布 Vidu S3 的模型权重与代码，支持实时数字人互动和视频流编辑。权重按专用社区许可提供，使用前需核对适用地区和许可条款。",
+          "sourceName": "生数科技 / Hugging Face",
+          "sourceUrl": "https://huggingface.co/GensPI/Vidu-S3",
+          "sourceDateLabel": "2026-12-07",
+          "company": "生数科技",
+          "topicCluster": "vidu-s3-video-model-weights",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "GSI 向指定团队开放 Gemini-II 模型移植工具",
+          "description": "GSI 发布 GRINN 初版，受邀团队可在电脑上模拟模型运行，再把同一套模型代码移到 Gemini-II 芯片验证。当前主要面向试点和开发伙伴，尚未商用。",
+          "sourceName": "GSI Technology / GlobeNewswire",
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/12/08/3417268/0/en/gsi-technology-announces-initial-grinn-release-expanding-developer-access-to-gemini-ii-apu.html",
+          "sourceDateLabel": "2026-12-08",
+          "company": "GSI Technology",
+          "topicCluster": "gsi-grinn-gemini-ii-sdk",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}

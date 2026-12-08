@@ -1,10 +1,26 @@
 {
   "publication": "The AI Industry Brief",
   "publisher": "坐标原点研究室",
-  "generatedAt": "2026-12-07T22:10:14.146Z",
-  "latest": "2026-12-08",
-  "issueCount": 170,
+  "generatedAt": "2026-12-08T22:05:48.321Z",
+  "latest": "2026-12-09",
+  "issueCount": 171,
   "issues": [
+    {
+      "date": "2026-12-09",
+      "weekday": "星期三",
+      "headline": "Roblox 扩大 AI 游戏制作入口，迪拜法院推出 CourtX",
+      "summary": "Roblox 在美国分批开放 Build，迪拜法院推出程序指引助手，EDB 在 Postgres 内检查 Agent 的读写权限。",
+      "opening": "Roblox 扩大 AI 游戏制作入口，迪拜法院推出 CourtX。",
+      "sections": [
+        "AI 产品前线",
+        "AI 行业现场",
+        "AI 资本与牌局",
+        "AI 能力底座"
+      ],
+      "itemCount": 12,
+      "dataUrl": "brief-data/2026-12-09.json",
+      "legacyUrl": "briefs/2026-12-09.html"
+    },
     {
       "date": "2026-12-08",
       "weekday": "星期二",
