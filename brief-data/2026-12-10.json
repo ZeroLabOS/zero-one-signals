@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-10",
+  "weekday": "星期四",
+  "opening": "Gemini 接入 Gmail，Transfix 用 AI 回填货运状态。",
+  "insight": "货运经纪人可在原系统接收状态，PitCrew 也让金融人员从熟悉的聊天窗口发起复核。不过两者的自动化边界都没画在聊天窗口：异常交回经纪人，审批留在机构原有流程。接入是否有用，要看交接是否比原来更省事、更容易追查。",
+  "methodNote": "收录 12 月 4 日至 9 日的 12 条一手信息。CNX 节省工时为试点估算；IBM 与 AWS 披露的是联合交付计划，不代表已规模部署。",
+  "homepage": {
+    "headline": "Gemini 接入 Gmail，Transfix 用 AI 回填货运状态",
+    "summary": "Google 扩展企业 Gemini 的任务入口，Transfix 在货运系统内回填运输状态，vLLM 更新跨芯片部署支持。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Workspace Entry · Video References · Mobile Approval"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Freight Tracking · Energy Operations · Financial Workflows"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Enterprise Deployment · Robot Training Data · Cloud Partnership"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Inference Portability · 3D Reconstruction · Tool Timeouts"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Workspace Entry · Video References · Mobile Approval",
+      "items": [
+        {
+          "title": "Google 全球扩展企业 Gemini Agent，并接入 Gmail",
+          "description": "Google 将企业 Gemini Agent 扩展到更多市场，并接入 Gmail 的 AI Inbox。团队可以从邮件发起拟回复、取数或协调日程，相关操作仍受用户授权约束。",
+          "sourceName": "Google",
+          "sourceUrl": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+          "sourceDateLabel": "2026-12-09",
+          "company": "Google",
+          "topicCluster": "gemini-enterprise-agent-workspace-global",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Figma Design 允许在 Agent 对话中附上参考视频",
+          "description": "设计师可把不超过 50 MB 的 MP4 附到 Figma Design 的 Agent 对话，用作创建设计或修改动效的参考。当前只读取视频画面，既不处理音轨，也不直接编辑原片。",
+          "sourceName": "Figma",
+          "sourceUrl": "https://www.figma.com/release-notes/",
+          "sourceDateLabel": "2026-12-04",
+          "company": "Figma",
+          "topicCluster": "figma-design-agent-video-references",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "网易有道 LobsterAI 允许在手机上确认付费生成",
+          "description": "LobsterAI 更新远程控制，手机可配对正在运行的桌面会话，并确认付费的图片或视频生成请求。用户可离开电脑继续处理同一任务，无需在手机上重开会话。",
+          "sourceName": "网易有道 / GitHub",
+          "sourceUrl": "https://github.com/netease-youdao/LobsterAI/releases/tag/2026.12.3",
+          "sourceDateLabel": "2026-12-04",
+          "company": "网易有道",
+          "topicCluster": "lobsterai-mobile-remote-paid-media-approval",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Freight Tracking · Energy Operations · Financial Workflows",
+      "items": [
+        {
+          "title": "Transfix 接入 Chain，在货运系统内回填运输状态",
+          "description": "货运经纪人在 Transfix 分配承运商后，可由 Chain 跟踪货物，并把到离站时间和预计到达时间写回原系统。车辆故障或延误等异常仍转给指定人员处理。",
+          "sourceName": "Chain / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/chain-and-transfix-partner-to-bring-ai-freight-automation-into-the-transfix-tms-302961403.html",
+          "sourceDateLabel": "2026-12-09",
+          "company": "Chain",
+          "topicCluster": "chain-transfix-freight-tracking",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "天然气生产商 CNX 披露内部助手 Dwight 的使用情况",
+          "description": "CNX 披露内部助手 Dwight 已有 160 名活跃用户，员工可用它查阅钻井报告和操作规程等材料。每名试点用户一年节省约 99 小时是公司估算，并非实测年化结果。",
+          "sourceName": "CNX Resources / AWS",
+          "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/",
+          "sourceDateLabel": "2026-12-07",
+          "company": "CNX Resources",
+          "topicCluster": "cnx-dwight-energy-operations",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "PitCrew 让金融运营团队从聊天窗口启动账单复核",
+          "description": "PitCrew 接入 Claude 和 ChatGPT，金融运营人员可在聊天中发起账单复核或准备客户会议材料。任务在 PitCrew 内执行，沿用机构原有的权限和审批规则。",
+          "sourceName": "PitCrew / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/pitcrew-brings-governed-ai-agents-to-claude-and-chatgpt-302961623.html",
+          "sourceDateLabel": "2026-12-09",
+          "company": "PitCrew",
+          "topicCluster": "pitcrew-chat-financial-operations",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Enterprise Deployment · Robot Training Data · Cloud Partnership",
+      "items": [
+        {
+          "title": "Brain Co. 融资 1.5 亿美元扩充企业 AI 部署团队",
+          "description": "Brain Co. 完成由 Kleiner Perkins 领投的 1.5 亿美元 B 轮，估值 10 亿美元。资金将用于扩充工程和现场部署团队，服务保险理赔和财务结账等流程。",
+          "sourceName": "Brain Co.",
+          "sourceUrl": "https://brain.co/blog/brain-co-raises-150-million-series-b",
+          "sourceDateLabel": "2026-12-08",
+          "company": "Brain Co.",
+          "topicCluster": "brain-co-series-b-deployment",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Mecka 融资 1.26 亿美元扩展机器人训练数据业务",
+          "description": "Mecka 披露由 Lightspeed 领投的 1.26 亿美元 C 轮，估值 14 亿美元。它提供机器人学习所需的现实操作数据，融资押注的是训练数据供给，而不是销售机器人本体。",
+          "sourceName": "Mecka",
+          "sourceUrl": "https://www.mecka.ai/news",
+          "sourceDateLabel": "2026-12-08",
+          "company": "Mecka",
+          "topicCluster": "mecka-series-c-robot-training-data",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "IBM 与 AWS 成立联合团队为企业部署 AI Agent",
+          "description": "IBM 与 AWS 成立联合业务团队，计划派工程师进入客户环境改造业务流程，并通过 AWS Marketplace 提供由 IBM 认证的 Agent。公告提出了交付方式，未披露部署规模。",
+          "sourceName": "IBM",
+          "sourceUrl": "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks",
+          "sourceDateLabel": "2026-12-09",
+          "company": "IBM",
+          "topicCluster": "ibm-aws-transformation-group",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Inference Portability · 3D Reconstruction · Tool Timeouts",
+      "items": [
+        {
+          "title": "vLLM 0.35.0 支持在英伟达和 AMD 芯片上部署 Kimi K3.1 Pro",
+          "description": "vLLM 0.35.0 将 Kimi K3.1 Pro 的完整推理支持带到英伟达 Blackwell 和 AMD MI355X。团队可用同一推理框架评估两种硬件，但吞吐和延迟仍需按负载实测。",
+          "sourceName": "vLLM / GitHub",
+          "sourceUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+          "sourceDateLabel": "2026-12-08",
+          "company": "vLLM",
+          "topicCluster": "vllm-035-kimi-cross-platform",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Meta 与卡内基梅隆大学发布三维重建模型 LoopMap",
+          "description": "LoopMap 反复使用同一组模型权重，从一组照片逐轮校正相机位置和场景几何。作者在多套数据集上报告长序列更受益，同时发布了代码和权重供研究复核。",
+          "sourceName": "Meta Reality Labs / 卡内基梅隆大学 / arXiv",
+          "sourceUrl": "https://arxiv.org/abs/2612.10865",
+          "sourceDateLabel": "2026-12-07",
+          "company": "Meta",
+          "topicCluster": "loopmap-iterative-3d-reconstruction",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "LangChain 1.5.3 为卡住的 MCP 调用加入超时处理",
+          "description": "LangChain 1.5.3 会终止长时间无响应的 MCP 调用，并把失败返回给模型；没有结束信号的输出流也会显式报错。上层应用因此可以区分不完整结果和正常结束，再决定是否重试。",
+          "sourceName": "LangChain / GitHub",
+          "sourceUrl": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3",
+          "sourceDateLabel": "2026-12-09",
+          "company": "LangChain",
+          "topicCluster": "langchain-mcp-tool-timeout",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}
