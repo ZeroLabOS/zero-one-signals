@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-11",
+  "weekday": "星期五",
+  "opening": "Gemini 智能眼镜开售，TaskUs 试点实时翻译客服。",
+  "insight": "Superhuman 让多份文档连到同一套数据库，Exa 则为 Agent 交付可直接读取的网页内容。两条动态都指向一个实际问题：同一条信息更新后，使用它的人和 Agent 能否拿到同一版本，并追溯到来源。",
+  "methodNote": "收录 12 月 5 日至 10 日的 12 条一手信息。TaskUs 为真实客服试点，普渡为展会演示；Ideogram 权重商用仍受许可约束。 本期眼镜是零售硬件新品，与上期企业 Gmail 入口不同。",
+  "homepage": {
+    "headline": "Gemini 智能眼镜开售，TaskUs 试点实时翻译客服",
+    "summary": "Google 合作推出的 Gemini 智能眼镜开售，TaskUs 试点语音互译客服，Exa 获 5 亿美元 D 轮融资。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Smart Eyewear · Finance Agent Builder · Shared Databases"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Voice Support · Field Training · Retail Robotics"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Agent Search · Financial Workflows · Optical Links"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Image Editing Weights · Content Provenance · Decision API"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Smart Eyewear · Finance Agent Builder · Shared Databases",
+      "items": [
+        {
+          "title": "Google 合作推出的 Gemini 智能眼镜正式开售",
+          "description": "Gentle Monster 和 Warby Parker 开售与 Google、三星合作的智能眼镜，佩戴者可听实时翻译和导航。开售把 AI 带到免手持场景，但部分功能仍取决于地区和配对设备。",
+          "sourceName": "Google",
+          "sourceUrl": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+          "sourceDateLabel": "2026-12-10",
+          "company": "Google",
+          "topicCluster": "gemini-intelligent-eyewear-retail-launch",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Concourse 向所有财务团队开放 Agent 搭建工具",
+          "description": "Concourse 开放自助搭建工具，可从现有财务系统取数，定期比较实际支出与预算并起草差异说明。每项计算可追溯到来源，何时允许写回仍由团队配置。",
+          "sourceName": "Concourse",
+          "sourceUrl": "https://www.concourse.ai/insights/build-finance-agents-replace-your-software",
+          "sourceDateLabel": "2026-12-08",
+          "company": "Concourse",
+          "topicCluster": "concourse-finance-agent-self-serve",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Superhuman 为合资格团队开放共享数据库试用",
+          "description": "Superhuman Databases 向指定团队方案开放早期访问，可用自然语言搭建数据库，并让多份文档连接同一份数据。依赖复杂外部同步或逐文档权限的流程暂不适合迁移。",
+          "sourceName": "Superhuman",
+          "sourceUrl": "https://connect.superhuman.com/t/superhuman-databases-early-access-is-now-open/62289",
+          "sourceDateLabel": "2026-12-08",
+          "company": "Superhuman",
+          "topicCluster": "superhuman-workspace-databases-early-access",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Voice Support · Field Training · Retail Robotics",
+      "items": [
+        {
+          "title": "TaskUs 与 DeepL 在欧美试点跨语种实时客服",
+          "description": "TaskUs 将 DeepL 的语音互译带入欧美配送和酒店客服试点，坐席与顾客可各自使用熟悉的语言。公告所称最高可节省 50% 成本是企业估算，并非试点实绩。",
+          "sourceName": "DeepL / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/taskus-partners-with-deepl-to-bring-real-time-voice-ai-translation-to-global-customer-service-302962711.html",
+          "sourceDateLabel": "2026-12-10",
+          "company": "TaskUs",
+          "topicCluster": "taskus-deepl-live-support-pilots",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "ACTO 为药企一线团队推出 AI 培训编排工具",
+          "description": "ACTO 推出 ADAPT，可用企业已审核的内容起草学习路径，再按岗位经验和测评结果调整。培训负责人仍审定发布内容，必修项目与签核不会被跳过。",
+          "sourceName": "ACTO / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/acto-launches-adapt-to-help-pharma-turn-strategy-into-field-execution-302962610.html",
+          "sourceDateLabel": "2026-12-10",
+          "company": "ACTO",
+          "topicCluster": "acto-adapt-pharma-field-training",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "普渡机器人在迪拜展会演示商场多机分工",
+          "description": "普渡在 GITEX 展出升级版 PUDU D9，并让不同形态的机器人演示导览、搬运和清洁。演示展示的是任务分工，尚不能据此判断真实商场的运营成效。",
+          "sourceName": "普渡机器人 / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/ae/news-releases/pudu-robotics-debuts-upgraded-pudu-d9-humanoid-showcases-multi-robot-smart-mall-at-gitex-global-2026-302963121.html",
+          "sourceDateLabel": "2026-12-10",
+          "company": "普渡机器人",
+          "topicCluster": "pudu-gitex-mall-robot-showcase",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Agent Search · Financial Workflows · Optical Links",
+      "items": [
+        {
+          "title": "Exa 获 5 亿美元 D 轮融资扩展 Agent 搜索业务",
+          "description": "Menlo Ventures 宣布领投 Exa 的 5 亿美元 D 轮。Exa 自建网页索引并把相关正文整理后交给模型，投资瞄准的是给 Agent 供料，而不是让用户点开搜索结果。",
+          "sourceName": "Menlo Ventures",
+          "sourceUrl": "https://menlovc.com/perspective/search-is-different-in-the-ai-era-our-investment-in-exa/",
+          "sourceDateLabel": "2026-12-09",
+          "company": "Exa",
+          "topicCluster": "exa-series-d-agent-search",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Rogo 融资 4 亿美元扩展面向金融机构的 AI 工具",
+          "description": "Rogo 获 4 亿美元 E 轮融资，由 Bessemer 和 General Catalyst 共同领投，公司披露估值 37.5 亿美元。资金将用于金融业务工具的工程开发与团队扩张。",
+          "sourceName": "Rogo",
+          "sourceUrl": "https://rogo.com/blog/rogo-series-e-100m-arr-ai-for-finance",
+          "sourceDateLabel": "2026-12-10",
+          "company": "Rogo",
+          "topicCluster": "rogo-series-e-financial-ai",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Lucidean 融资 4400 万美元推进数据中心光互连商用",
+          "description": "Lucidean 获 Socratic Partners 领投的 4400 万美元 A 轮，将推进 AI 数据中心光互连产品开发。募资目标是把现有演示变成产品，公告没有披露规模部署。",
+          "sourceName": "Lucidean / Business Wire 经 Yahoo Finance 分发",
+          "sourceUrl": "https://finance.yahoo.com/technology/ai/articles/lucidean-raises-44-million-break-110000012.html",
+          "sourceDateLabel": "2026-12-10",
+          "company": "Lucidean",
+          "topicCluster": "lucidean-series-a-optical-interconnect",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Image Editing Weights · Content Provenance · Decision API",
+      "items": [
+        {
+          "title": "Ideogram 开放可本地运行的 4.6 Dev 图像编辑权重",
+          "description": "Ideogram 开放 4.6 Dev 权重，量化版可在单张 24 GB 显卡上运行，用文字指令修改图像。权重许可有商用限制，开放下载不等于可任意部署为服务。",
+          "sourceName": "Ideogram",
+          "sourceUrl": "https://ideogram.ai/models/4.6-dev/",
+          "sourceDateLabel": "2026-12-09",
+          "company": "Ideogram",
+          "topicCluster": "ideogram-46-dev-local-image-editing",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Google 让 SynthID Detector 同时检查内容凭证和水印",
+          "description": "SynthID Detector 新增对图片、视频和音频的 C2PA 凭证检查，Google Cloud 同时正式开放图像核验 API。两种信号可并列查看，没检出不代表内容未经 AI 处理。",
+          "sourceName": "Google",
+          "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "sourceDateLabel": "2026-12-10",
+          "company": "Google",
+          "topicCluster": "synthid-c2pa-content-credentials",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Xinference 5.0 为判断模型增加统一接口",
+          "description": "Xinference 5.0 新增 Decision API，可让判断模型直接返回多选、是非与评分结果及其置信信息。应用可读取结构化值，不必再从模型生成的解释里提取结果。",
+          "sourceName": "Xinference / GitHub",
+          "sourceUrl": "https://github.com/xorbitsai/inference/releases/tag/v5.0.0",
+          "sourceDateLabel": "2026-12-05",
+          "company": "Xinference",
+          "topicCluster": "xinference-v5-decision-api",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}

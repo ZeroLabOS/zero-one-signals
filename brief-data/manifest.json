@@ -1,10 +1,26 @@
 {
   "publication": "The AI Industry Brief",
   "publisher": "坐标原点研究室",
-  "generatedAt": "2026-12-09T22:05:24.457Z",
-  "latest": "2026-12-10",
-  "issueCount": 172,
+  "generatedAt": "2026-12-10T22:06:38.820Z",
+  "latest": "2026-12-11",
+  "issueCount": 173,
   "issues": [
+    {
+      "date": "2026-12-11",
+      "weekday": "星期五",
+      "headline": "Gemini 智能眼镜开售，TaskUs 试点实时翻译客服",
+      "summary": "Google 合作推出的 Gemini 智能眼镜开售，TaskUs 试点语音互译客服，Exa 获 5 亿美元 D 轮融资。",
+      "opening": "Gemini 智能眼镜开售，TaskUs 试点实时翻译客服。",
+      "sections": [
+        "AI 产品前线",
+        "AI 行业现场",
+        "AI 资本与牌局",
+        "AI 能力底座"
+      ],
+      "itemCount": 12,
+      "dataUrl": "brief-data/2026-12-11.json",
+      "legacyUrl": "briefs/2026-12-11.html"
+    },
     {
       "date": "2026-12-10",
       "weekday": "星期四",
