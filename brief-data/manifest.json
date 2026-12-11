@@ -1,10 +1,26 @@
 {
   "publication": "The AI Industry Brief",
   "publisher": "坐标原点研究室",
-  "generatedAt": "2026-12-10T22:06:38.820Z",
-  "latest": "2026-12-11",
-  "issueCount": 173,
+  "generatedAt": "2026-12-11T22:06:01.060Z",
+  "latest": "2026-12-12",
+  "issueCount": 174,
   "issues": [
+    {
+      "date": "2026-12-12",
+      "weekday": "星期六",
+      "headline": "ChatGPT Work 上线视频分析，三星拟收购数据中心冷却商",
+      "summary": "ChatGPT Work 可分析上传的视频，Rapidus 建设晶圆厂数字孪生，三星拟以约 145 亿美元收购 Modexus。",
+      "opening": "ChatGPT Work 上线视频分析，三星拟收购数据中心冷却商。",
+      "sections": [
+        "AI 产品前线",
+        "AI 行业现场",
+        "AI 资本与牌局",
+        "AI 能力底座"
+      ],
+      "itemCount": 12,
+      "dataUrl": "brief-data/2026-12-12.json",
+      "legacyUrl": "briefs/2026-12-12.html"
+    },
     {
       "date": "2026-12-11",
       "weekday": "星期五",
