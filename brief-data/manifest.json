@@ -1,10 +1,26 @@
 {
   "publication": "The AI Industry Brief",
   "publisher": "坐标原点研究室",
-  "generatedAt": "2026-12-11T22:06:01.060Z",
-  "latest": "2026-12-12",
-  "issueCount": 174,
+  "generatedAt": "2026-12-12T22:10:55.724Z",
+  "latest": "2026-12-13",
+  "issueCount": 175,
   "issues": [
+    {
+      "date": "2026-12-13",
+      "weekday": "星期日",
+      "headline": "Canva 推出 Cora，中国建材用 AI 给出水泥配料建议",
+      "summary": "Canva 推出可编辑设计助手 Cora，MDIRI 披露中国建材的水泥配料应用，LSEG 领投 Reflexivity。",
+      "opening": "Canva 推出 Cora，中国建材用 AI 给出水泥配料建议。",
+      "sections": [
+        "AI 产品前线",
+        "AI 行业现场",
+        "AI 资本与牌局",
+        "AI 能力底座"
+      ],
+      "itemCount": 12,
+      "dataUrl": "brief-data/2026-12-13.json",
+      "legacyUrl": "briefs/2026-12-13.html"
+    },
     {
       "date": "2026-12-12",
       "weekday": "星期六",

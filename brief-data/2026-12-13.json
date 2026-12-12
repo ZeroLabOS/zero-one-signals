@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-13",
+  "weekday": "星期日",
+  "opening": "Canva 推出 Cora，中国建材用 AI 给出水泥配料建议。",
+  "insight": "QuickBooks 把入账决定留给用户，中国建材只把获批的调整发往工厂控制系统。两个场景的风险并不相同，但都说明一件事：当 AI 的建议能写进账本或改变现场设备，验收就要检查谁能批准、什么情况下可以执行。",
+  "methodNote": "收录 12 月 7 日至 11 日的 12 条一手信息。QuickBooks 是独立账务插件，与上期桌面助手 Duet 的开放无关。GPJ 与 UniCredit 为企业使用案例；Qwen-SVG 为研究论文。",
+  "homepage": {
+    "headline": "Canva 推出 Cora，中国建材用 AI 给出水泥配料建议",
+    "summary": "Canva 推出可编辑设计助手 Cora，MDIRI 披露中国建材的水泥配料应用，LSEG 领投 Reflexivity。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Editable Design · Conversational Bookkeeping · Campaign Drafts"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Banking App · Cement Production · Event Previsualization"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Robotics Data · Investment Research · Workplace Agents"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Speech Transcription · Dataset Transfer · Editable Media Code"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Editable Design · Conversational Bookkeeping · Campaign Drafts",
+      "items": [
+        {
+          "title": "Canva 推出可生成原生设计的助手 Cora",
+          "description": "Canva 用 Cora 接替原有 AI 入口，用户可在同一对话里起草演示、文档和网页。生成结果仍是原生设计，团队可以单独修改元素，不必为一个细节重做整页。",
+          "sourceName": "Canva",
+          "sourceUrl": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/",
+          "sourceDateLabel": "2026-12-08",
+          "company": "Canva",
+          "topicCluster": "canva-cora-editable-design-workspace",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Intuit 在 Claude 中上线 QuickBooks 插件",
+          "description": "Intuit 的新插件让小企业在 Claude 对话中整理交易、核对银行流水并处理账单。插件把问答和实际账务操作连在一起，是否将建议写入账本仍由用户批准。",
+          "sourceName": "Intuit",
+          "sourceUrl": "https://investors.intuit.com/news-events/press-releases/detail/1336/intuit-and-anthropic-announce-quickbooks-in-claude-frontier-ai-meets-the-trusted-financial-platform-behind-millions-of-businesses",
+          "sourceDateLabel": "2026-12-08",
+          "company": "Intuit",
+          "topicCluster": "intuit-quickbooks-claude-plugin-launch",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Runway 允许在对话中起草 Meta 广告活动",
+          "description": "Runway Ads Agent 可在同一段对话里拟定广告目标、预算、受众及投放时段，并生成待批准的活动。素材与投放设置能一起迭代，是否上线仍由操作人员决定。",
+          "sourceName": "Runway",
+          "sourceUrl": "https://runway.com/changelog",
+          "sourceDateLabel": "2026-12-07",
+          "company": "Runway",
+          "topicCluster": "runway-ads-agent-meta-campaign-drafts",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Banking App · Cement Production · Event Previsualization",
+      "items": [
+        {
+          "title": "UniCredit 把语音和文字助手带进波兰手机银行",
+          "description": "UniCredit 在波兰手机银行内接入 ElevenAgents，用户可问产品和流程，银行也可用它介绍适合的服务。助手出现在客户已办理业务的入口，而不是另开一个客服渠道。",
+          "sourceName": "ElevenLabs",
+          "sourceUrl": "https://elevenlabs.io/blog/unicredit",
+          "sourceDateLabel": "2026-12-11",
+          "company": "UniCredit",
+          "topicCluster": "unicredit-poland-mobile-banking-agents",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "中国建材用 AI 建议配料并执行获批调整",
+          "description": "MDIRI 披露，中国建材用工厂和质检记录预测水泥强度，并据此提出配料建议。符合工况的获批调整才交给原控制系统执行，设备或传感器出现异常时仍按现场流程处理。",
+          "sourceName": "MDIRI / MarketersMEDIA",
+          "sourceUrl": "https://wgem.marketminute.com/article/marketersmedia-2026-12-11-mdiri-outlines-industrial-ai-deployment-at-cnbm-from-production-recommendations-to-approved-control-adjustments",
+          "sourceDateLabel": "2026-12-11",
+          "company": "中国建材",
+          "topicCluster": "cnbm-mdiri-approved-cement-mix-adjustments",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "活动公司 GPJ 用 Runway 提前演示现场方案",
+          "description": "GPJ 创意团队把文字构想、图片和视频串成可重复运行的流程，用于现场活动的前期预演。下一场活动可以复用这条流程，但新方案仍需要设计人员逐项调整。",
+          "sourceName": "Runway",
+          "sourceUrl": "https://runway.com/news/customers/gpj",
+          "sourceDateLabel": "2026-12-07",
+          "company": "GPJ",
+          "topicCluster": "gpj-runway-event-previsualization-workflows",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Robotics Data · Investment Research · Workplace Agents",
+      "items": [
+        {
+          "title": "LatentWorlds 获 3100 万美元种子轮融资",
+          "description": "Northzone 宣布领投 LatentWorlds，后者为机器人团队提供处理和管理现场数据的工具。投资瞄准的是把客户已有的原始记录变成训练可用数据，不是单纯出售数据集。",
+          "sourceName": "Northzone",
+          "sourceUrl": "https://www.northzone.com/insights/partnering-with-latentworlds-to-build-the-data-infrastructure-for-physical-ai",
+          "sourceDateLabel": "2026-12-09",
+          "company": "LatentWorlds",
+          "topicCluster": "latentworlds-seed-robotics-data-infrastructure",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "LSEG 领投 Reflexivity 的 5200 万美元融资",
+          "description": "Reflexivity 将 LSEG 的金融数据与知识图谱、研究 Agent 结合，供投资机构分析公司和市场事件。这次领投延续了双方已有的数据合作，并把应用开发推进到客户自己的研究流程。",
+          "sourceName": "Reflexivity",
+          "sourceUrl": "https://reflexivity.com/en/blog/lseg-partnership",
+          "sourceDateLabel": "2026-12-08",
+          "company": "Reflexivity",
+          "topicCluster": "reflexivity-lseg-financial-research-funding",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Viktor 获 1 亿美元融资扩展工作群 AI 同事",
+          "description": "Viktor 宣布获 DST Global 领投的 1 亿美元 B 轮融资，估值 20 亿美元。它把 Agent 放进团队日常使用的聊天渠道，让成员在原讨论里交任务，不必另开一个工作台。",
+          "sourceName": "Viktor",
+          "sourceUrl": "https://viktor.com/blog/viktor-series-b",
+          "sourceDateLabel": "2026-12-07",
+          "company": "Viktor",
+          "topicCluster": "viktor-series-b-workplace-chat-agent",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Speech Transcription · Dataset Transfer · Editable Media Code",
+      "items": [
+        {
+          "title": "Google 发布分别面向实时与批量的转录模型",
+          "description": "Gemini Transcribe Live 1 面向电话等实时语音，另一款面向最长八小时的录音批量转写。开发者可以按场景选型，也能加入专用词表减少人名、术语的识别错误。",
+          "sourceName": "Google",
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "sourceDateLabel": "2026-12-10",
+          "company": "Google",
+          "topicCluster": "gemini-transcribe-1-streaming-and-batch",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Hugging Face 开源 S3 到 Hub 的数据复制工具",
+          "description": "Hugging Face 推出 hf-s3ream，可将 Amazon S3 中的文件流式复制到其存储桶。团队搬运大批训练数据时不再需要先下载到本地，也不必为中转预留整份磁盘空间。",
+          "sourceName": "Hugging Face",
+          "sourceUrl": "https://huggingface.co/blog/hf-s3ream",
+          "sourceDateLabel": "2026-12-11",
+          "company": "Hugging Face",
+          "topicCluster": "hf-s3ream-s3-to-hub-bucket-copy",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "阿里千问团队提出用结构化代码生成图像与音频",
+          "description": "Qwen-SVG 论文把图形、动画和声音都表示为可渲染的代码，图形路径和声音参数可分开修改。研究展示了编辑生成结果的一种方法，尚不能据此判断已适合商业制作。",
+          "sourceName": "Qwen / arXiv",
+          "sourceUrl": "https://arxiv.org/abs/2612.15631",
+          "sourceDateLabel": "2026-12-09",
+          "company": "Alibaba Qwen",
+          "topicCluster": "qwen-svg-editable-multimodal-code-paper",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}
