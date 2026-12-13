@@ -1,10 +1,26 @@
 {
   "publication": "The AI Industry Brief",
   "publisher": "坐标原点研究室",
-  "generatedAt": "2026-12-12T22:10:55.724Z",
-  "latest": "2026-12-13",
-  "issueCount": 175,
+  "generatedAt": "2026-12-13T22:03:54.453Z",
+  "latest": "2026-12-14",
+  "issueCount": 176,
   "issues": [
+    {
+      "date": "2026-12-14",
+      "weekday": "星期一",
+      "headline": "Aleph Alpha 开放英德模型，Slip Robotics 融资扩展自动装车",
+      "summary": "Aleph Alpha 发布英德双语权重，Figma Agent 可接线做原型，Slip Robotics 获 6000 万美元融资。",
+      "opening": "Aleph Alpha 开放英德模型，Slip Robotics 融资扩展自动装车。",
+      "sections": [
+        "AI 产品前线",
+        "AI 行业现场",
+        "AI 资本与牌局",
+        "AI 能力底座"
+      ],
+      "itemCount": 12,
+      "dataUrl": "brief-data/2026-12-14.json",
+      "legacyUrl": "briefs/2026-12-14.html"
+    },
     {
       "date": "2026-12-13",
       "weekday": "星期日",

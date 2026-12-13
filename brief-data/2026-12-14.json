@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-14",
+  "weekday": "星期一",
+  "opening": "Aleph Alpha 开放英德模型，Slip Robotics 融资扩展自动装车。",
+  "insight": "Figma 把 AI 产出的跳转留在设计师能逐项改动的画布里，Acorn 则把紧急电话交回有权限的团队。衡量这类工具时，除了看它能独立完成多少，也要看人工能否在具体步骤上接手。",
+  "methodNote": "收录 12 月 7 日至 12 日的 12 条一手信息。Phunware 为签约待部署，日立与 Sakana AI 为合作验证计划；Inkling 2 Mini Base 是研究用基础权重。",
+  "homepage": {
+    "headline": "Aleph Alpha 开放英德模型，Slip Robotics 融资扩展自动装车",
+    "summary": "Aleph Alpha 发布英德双语权重，Figma Agent 可接线做原型，Slip Robotics 获 6000 万美元融资。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Prototyping · Image Generation · Cloud Workspaces"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Insurance Support · Hotel Rollout · Industrial Validation"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Spatial Positioning · Freight Automation · Dealer Service"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Bilingual Models · Base Checkpoints · Edge Inference"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Prototyping · Image Generation · Cloud Workspaces",
+      "items": [
+        {
+          "title": "Figma Agent 可以给设计稿加上原型连线",
+          "description": "Figma Agent 可在设计画布上连接页面、修改已有跳转并创建交互组件集。设计师能先把多张静态画面变成可点击的流程，再手动检查链接是否符合预期。",
+          "sourceName": "Figma",
+          "sourceUrl": "https://help.figma.com/hc/en-us/articles/24004778051479-Prototype-with-the-Figma-agent",
+          "sourceDateLabel": "2026-12-10",
+          "company": "Figma",
+          "topicCluster": "figma-agent-wired-prototyping",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Midjourney 把 V9 设为默认图像版本",
+          "description": "Midjourney 将 V9 设为默认，加入可输出 4096 像素的新放大器，也允许输入更长的提示。生成和编辑仍有版本差异：修改 V9 图像时使用的是更新后的 V8.2 编辑模型。",
+          "sourceName": "Midjourney",
+          "sourceUrl": "https://www.midjourney.com/updates/version-9/",
+          "sourceDateLabel": "2026-12-09",
+          "company": "Midjourney",
+          "topicCluster": "midjourney-v9-default-image-workflow",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Runta 更新 Fennec 的云端 Agent 启用流程",
+          "description": "Fennec 在 macOS 新版中把云端电脑设置和助手同步进度放进同一处。编程助手的任务可在持续运行的远端环境中处理，这次更新减少的是启用时来回切换的步骤。",
+          "sourceName": "Runta / GitHub",
+          "sourceUrl": "https://github.com/runta-dev/fennec/releases/tag/v0.5.57",
+          "sourceDateLabel": "2026-12-11",
+          "company": "Runta",
+          "topicCluster": "fennec-0-5-57-cloud-setup",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Insurance Support · Hotel Rollout · Industrial Validation",
+      "items": [
+        {
+          "title": "Acorn Insurance 用语音助手处理下班后电话",
+          "description": "Acorn 将非工作时间来电交给基于 ElevenAgents 的语音助手 Alex。它可把新报案和道路救援转给相应团队，让部分紧急来电不用等次日再处理。",
+          "sourceName": "ElevenLabs",
+          "sourceUrl": "https://elevenlabs.io/blog/acorn-insurance",
+          "sourceDateLabel": "2026-12-10",
+          "company": "Acorn Insurance",
+          "topicCluster": "acorn-after-hours-insurance-call-routing",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Phunware 签约将 AI 住客服务扩展到酒店品牌",
+          "description": "Phunware 与一家未具名酒店集团签约，将原先覆盖两家酒店的合作扩大到整个品牌。移动端住客服务预计在 2027 年一季度开始部署，公告不是全量上线结果。",
+          "sourceName": "Phunware",
+          "sourceUrl": "https://investors.phunware.com/news-events/press-releases/detail/361/phunware-signs-landmark-brand-wide-agreement-to-deploy-its",
+          "sourceDateLabel": "2026-12-07",
+          "company": "Phunware",
+          "topicCluster": "phunware-hotel-brand-rollout-agreement",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "日立与 Sakana AI 将在工业现场验证本土 AI",
+          "description": "日立与 Sakana AI 达成合作，计划在铁路、能源和制造等环境验证相关技术，并采用在日本开发和维护的模型。Sawara 小型模型预计明春发布，项目仍处于验证计划阶段。",
+          "sourceName": "Sakana AI",
+          "sourceUrl": "https://sakana.ai/hitachi-sakanaai/",
+          "sourceDateLabel": "2026-12-11",
+          "company": "Hitachi / Sakana AI",
+          "topicCluster": "hitachi-sakana-domestic-industrial-ai-validation",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Spatial Positioning · Freight Automation · Dealer Service",
+      "items": [
+        {
+          "title": "ZaiNar 获 1.9 亿美元融资扩展工业定位",
+          "description": "ZaiNar 宣布完成 1.9 亿美元 A2 轮，投后估值 35 亿美元。它用无线信号提供三维位置，瞄准仓库设备等需要知道自身位置、却不一定能依赖卫星定位的场景。",
+          "sourceName": "ZaiNar",
+          "sourceUrl": "https://zainartech.com/news/series-a2",
+          "sourceDateLabel": "2026-12-10",
+          "company": "ZaiNar",
+          "topicCluster": "zainar-series-a2-industrial-positioning",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Slip Robotics 融资 6000 万美元扩展自动装车",
+          "description": "Slip Robotics 完成 Event Horizon Capital 领投的 6000 万美元 C 轮。公司把自动化集中在装卸月台，让重货搬运可以作为单独环节部署，不必先改造整座仓库。",
+          "sourceName": "Slip Robotics",
+          "sourceUrl": "https://www.sliprobotics.com/resources/articles/slip-robotics-series-c-60-million",
+          "sourceDateLabel": "2026-12-10",
+          "company": "Slip Robotics",
+          "topicCluster": "slip-robotics-series-c-truck-loading",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "DealerCopilot 获 500 万美元融资拓展经销商售后",
+          "description": "DealerCopilot 完成 Autotech Ventures 领投的 500 万美元种子轮，并称 WriteIQ 已在近 50 家门店使用。它先从经销商反复处理的维修工单入手，再拓展同一类门店。",
+          "sourceName": "DealerCopilot / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/dealercopilot-closes-oversubscribed-5-million-seed-round-led-by-autotech-ventures-to-bring-ai-to-the-dealership-service-lane-302962495.html",
+          "sourceDateLabel": "2026-12-09",
+          "company": "DealerCopilot",
+          "topicCluster": "dealercopilot-seed-dealership-service",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Bilingual Models · Base Checkpoints · Edge Inference",
+      "items": [
+        {
+          "title": "Aleph Alpha 开放英德双语模型 Bienenelfe-Mini",
+          "description": "Aleph Alpha 开放 Bienenelfe-Mini 权重，模型共有约 119 亿参数，每次处理只激活约 6.5 亿。它提供了英德双语的本地部署选项，实际效果仍需按任务评估。",
+          "sourceName": "Aleph Alpha / Hugging Face",
+          "sourceUrl": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+          "sourceDateLabel": "2026-12-12",
+          "company": "Aleph Alpha",
+          "topicCluster": "aleph-alpha-bienenelfe-mini-bilingual-weights",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Thinking Machines 开放 Inkling 2 Mini 的基础权重",
+          "description": "Inkling 2 Mini Base 是未经后训练的检查点，可接收文本与图像并输出文本。研究者可用同一个起点比较不同后训练方法，但它不是可直接上岗的对话助手。",
+          "sourceName": "Thinking Machines Lab / Hugging Face",
+          "sourceUrl": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+          "sourceDateLabel": "2026-12-11",
+          "company": "Thinking Machines Lab",
+          "topicCluster": "thinking-machines-inkling-2-mini-base-checkpoint",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "英特尔更新 Open Edge Platform 的端侧模型支持",
+          "description": "英特尔在 Open Edge Platform 2026.3 中纳入 OpenVINO 2026.5，扩展端侧语音、光学字符识别和嵌入模型的覆盖。团队可按设备选择运行硬件，但不同模型的兼容性仍需单独确认。",
+          "sourceName": "Intel",
+          "sourceUrl": "https://docs.openedgeplatform.intel.com/2026.3/OEP-articles/release-notes.html",
+          "sourceDateLabel": "2026-12-10",
+          "company": "Intel",
+          "topicCluster": "intel-open-edge-platform-2026-3-runtime",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}
