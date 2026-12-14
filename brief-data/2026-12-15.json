@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-15",
+  "weekday": "星期二",
+  "opening": "Chipotle 推广 AI 备料工具，ClickHouse 获 5 亿美元融资。",
+  "insight": "Solid 想把指标定义和验证放进同一个工具，Chipotle 则把预测直接变成每种食材的备料建议。两者提醒团队：模型答得快并不够，数据口径要能复查，输出也要对应一项具体工作。",
+  "methodNote": "收录 12 月 9 日至 14 日的 12 条一手信息。越南能源项目为签约计划，Solid 尚待开放；LG 认证范围限于相关软件与流程。",
+  "homepage": {
+    "headline": "Chipotle 推广 AI 备料工具，ClickHouse 获 5 亿美元融资",
+    "summary": "Chipotle 在美国推广备料指引，Google 开放个人 Gemini Agent，ClickHouse 获 5 亿美元 E 轮融资。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Personal Assistant · Phone Intake · Data Modeling"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Restaurant Prep · Energy Operations · Executive Education"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Analytical Databases · Private Markets · Surgical Video"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Model Serving · Reference Video · Robot Certification"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Personal Assistant · Phone Intake · Data Modeling",
+      "items": [
+        {
+          "title": "Google 向四国用户逐步开放个人 Gemini Agent",
+          "description": "Google 在 Gemini 新增 Agent 标签，合资格用户可用它整理日程、起草邮件或跟进任务。首批覆盖美国、加拿大、澳大利亚和韩国，发送消息等重要操作仍需用户确认。",
+          "sourceName": "Google",
+          "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "sourceDateLabel": "2026-12-14",
+          "company": "Google",
+          "topicCluster": "gemini-consumer-agent-tab-rollout",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "AI Answering 上线电话接待并与 Berry Virtual 合作",
+          "description": "AI Answering 的语音助手接听来电、收集预约信息，Berry Virtual 提供人员跟进线索。这个组合把接电话和后续销售分开，小企业不用为了及时应答而让销售人员一直守线。",
+          "sourceName": "AI Answering / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/ai-answering-and-berry-virtual-pair-247-ai-call-handling-with-dedicated-virtual-sales-staff-302964585.html",
+          "sourceDateLabel": "2026-12-14",
+          "company": "AI Answering",
+          "topicCluster": "ai-answering-berry-virtual-phone-intake",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Solid 公布维护企业数据口径的对话式助手",
+          "description": "Solid 的 Modeling Agent 能建议如何定义字段与指标，并用实际业务问题检验改动。对于多个助手共用报表口径的团队，这提供了一个统一检查点；产品预计 12 月底开放。",
+          "sourceName": "Solid / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/solid-introduces-ai-modeling-agent-to-accelerate-reliable-enterprise-ai-302960704.html",
+          "sourceDateLabel": "2026-12-10",
+          "company": "Solid",
+          "topicCluster": "solid-modeling-agent-business-metrics",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Restaurant Prep · Energy Operations · Executive Education",
+      "items": [
+        {
+          "title": "Chipotle 在美国推广 AI 备料指引",
+          "description": "Chipotle 把历史需求、餐饮预订和当日销量转为逐种食材的备料建议，并在美国门店推广。员工不用逐项手填预测数据，但试点和全国部署的实际效果仍要分开看。",
+          "sourceName": "Chipotle",
+          "sourceUrl": "https://newsroom.chipotle.com/2026-12-14-CHIPOTLE-INTRODUCES-AI-POWERED-PREP-TECHNOLOGY-AND-NAMES-FIRST-VP-OF-AI",
+          "sourceDateLabel": "2026-12-14",
+          "company": "Chipotle",
+          "topicCluster": "chipotle-cook-to-needs-us-rollout",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Aitomatic 与越南能源运营商签署工业 AI 协议",
+          "description": "Aitomatic 与 PQPOC 签署协议，拟在越南本地基础设施上部署面向产量预测与设备状态的助手。公告说明了部署地点和目标，但没有公布系统已投产或实际运行成效。",
+          "sourceName": "Aitomatic / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/aitomatic-to-bring-advanced-ai-to-vietnams-energy-sector-as-usvietnam-trade-ties-deepen-302966477.html",
+          "sourceDateLabel": "2026-12-14",
+          "company": "Aitomatic / PQPOC",
+          "topicCluster": "aitomatic-pqpoc-energy-ai-agreement",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "哥大工程继续教育与 Simplilearn 开设 Agent 应用课程",
+          "description": "Simplilearn 与哥大工程继续教育推出面向管理者的课程，把 Agent 项目放进生产率、决策和客户创新等场景练习。它让课程讨论更贴近立项，但不能替代企业自己的落地验证。",
+          "sourceName": "Simplilearn / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/simplilearn-and-columbia-engineering-executive-education-introduce-agentic-ai-business-strategy--adoption-offering-for-senior-business-leaders-302966564.html",
+          "sourceDateLabel": "2026-12-14",
+          "company": "Simplilearn / Columbia Engineering",
+          "topicCluster": "simplilearn-columbia-agentic-ai-executive-program",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Analytical Databases · Private Markets · Surgical Video",
+      "items": [
+        {
+          "title": "ClickHouse 获 5 亿美元 E 轮融资",
+          "description": "ClickHouse 宣布由高盛旗下成长股权团队领投 5 亿美元，估值 250 亿美元。资金将支持分析数据库和相关数据服务的扩展，目标是应对大量 Agent 查询，而非训练通用模型。",
+          "sourceName": "ClickHouse",
+          "sourceUrl": "https://clickhouse.com/blog/clickhouse-raises-500-million-series-e",
+          "sourceDateLabel": "2026-12-14",
+          "company": "ClickHouse",
+          "topicCluster": "clickhouse-series-e-data-platform",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Great Hill 向私募市场数据平台 Gain 投资约 1.5 亿美元",
+          "description": "Great Hill Partners 向 Gain 提供约 1.5 亿美元成长投资，支持其扩大美国业务和开发 AI 功能。投资押注的是私募公司数据与研究流程的结合，不只是增加一个问答入口。",
+          "sourceName": "Great Hill Partners / PublicNow",
+          "sourceUrl": "https://www.publicnow.com/view/77C2F5FCDC2EDB9B70BA52D73AD976BB0B2DE481",
+          "sourceDateLabel": "2026-12-14",
+          "company": "Gain",
+          "topicCluster": "gain-great-hill-private-market-data-investment",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Scialytics 获 500 万欧元推进手术视频分析",
+          "description": "斯特拉斯堡大学医院研究所披露，Scialytics 获 400 万欧元股权融资及 100 万欧元非稀释资金。团队研究实时分析术中视频；首项人体试验不等于获批商用。",
+          "sourceName": "IHU Strasbourg",
+          "sourceUrl": "https://www.ihu-strasbourg.eu/scialytics-fundraising-surgical-ai-ihu-strasbourg/?lang=en",
+          "sourceDateLabel": "2026-12-10",
+          "company": "Scialytics",
+          "topicCluster": "scialytics-seed-surgical-video-research",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Model Serving · Reference Video · Robot Certification",
+      "items": [
+        {
+          "title": "DeepSeek 更新 V4.1 Flash 并保留现有 API 调用方式",
+          "description": "深度求索把 V4.1 Flash 更新到 1214 版本，网页、应用和 API 同步提供新版，并称部分任务可并行调用工具。接口不变降低了升级成本，但旧应用仍应复测关键输出。",
+          "sourceName": "DeepSeek",
+          "sourceUrl": "https://api-docs.deepseek.com/news/news261214/",
+          "sourceDateLabel": "2026-12-14",
+          "company": "DeepSeek",
+          "topicCluster": "deepseek-v4-1-flash-1214-update",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Black Forest Labs 开放 FLUX 3.1 Video 接口",
+          "description": "FLUX 3.1 Video 可把图片、现有短片和音频放进同一次请求，生成带声音的视频，也能编辑原片。制作团队因此可以复用已有素材，不必把构图、动作和音轨都改写成文字提示。",
+          "sourceName": "Black Forest Labs",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1-video",
+          "sourceDateLabel": "2026-12-09",
+          "company": "Black Forest Labs",
+          "topicCluster": "flux-3-1-video-reference-api",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "LG 工业机器人 AI 软件获得 UL 3115 认证",
+          "description": "LG 的视觉语言动作软件通过 UL Solutions 评估，证据包括田纳西工厂的早期产线测试。认证针对指定软件和相关流程，不意味着整机在所有使用场景都已获得认证。",
+          "sourceName": "LG",
+          "sourceUrl": "https://www.lgcorp.com/media/release/30891",
+          "sourceDateLabel": "2026-12-14",
+          "company": "LG Electronics",
+          "topicCluster": "lg-robot-vla-ul3115-certification",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}

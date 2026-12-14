@@ -1,10 +1,26 @@
 {
   "publication": "The AI Industry Brief",
   "publisher": "坐标原点研究室",
-  "generatedAt": "2026-12-13T22:03:54.453Z",
-  "latest": "2026-12-14",
-  "issueCount": 176,
+  "generatedAt": "2026-12-14T22:01:34.445Z",
+  "latest": "2026-12-15",
+  "issueCount": 177,
   "issues": [
+    {
+      "date": "2026-12-15",
+      "weekday": "星期二",
+      "headline": "Chipotle 推广 AI 备料工具，ClickHouse 获 5 亿美元融资",
+      "summary": "Chipotle 在美国推广备料指引，Google 开放个人 Gemini Agent，ClickHouse 获 5 亿美元 E 轮融资。",
+      "opening": "Chipotle 推广 AI 备料工具，ClickHouse 获 5 亿美元融资。",
+      "sections": [
+        "AI 产品前线",
+        "AI 行业现场",
+        "AI 资本与牌局",
+        "AI 能力底座"
+      ],
+      "itemCount": 12,
+      "dataUrl": "brief-data/2026-12-15.json",
+      "legacyUrl": "briefs/2026-12-15.html"
+    },
     {
       "date": "2026-12-14",
       "weekday": "星期一",
