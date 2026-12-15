@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-16",
+  "weekday": "星期三",
+  "opening": "Skydive 开放 Mac 语音操作，HF Helios 交付施工机器人数据。",
+  "insight": "Oracle 把部分算力容量提前交给客户，Neuralwatt 则把注意力放在既有机房的电力余量上。扩算力的两种路线考验不同：新建看交付时间，挖掘余量则要同时核算任务吞吐和能耗。",
+  "methodNote": "收录 12 月 12 日至 15 日的 12 条一手信息。Kling 为网页端预览，Luma 年度处理量为企业自报，施工机器人条目仅确认数据验收。",
+  "homepage": {
+    "headline": "Skydive 开放 Mac 语音操作，HF Helios 交付施工机器人数据",
+    "summary": "OpenAI 推出 Mac 语音操作，HF Helios 完成首批施工机器人数据交付，Oracle 披露云基础设施收入。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Voice Desktop Control · Video Preview · Household Finance"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Robot Training Data · Healthcare Operations · Customer Engagement"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Cloud Earnings · Power Management · Customer Service M&A"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Full-Duplex Voice · Draft Decoding · 3D Generation"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Voice Desktop Control · Video Preview · Household Finance",
+      "items": [
+        {
+          "title": "OpenAI 在 Mac 版 ChatGPT 推出语音操作 Skydive",
+          "description": "Skydive 可在 Mac 上边听语音指令边操作桌面，用户移动鼠标即可接管。它先向合资格的 Pro 和 Business Premium 用户开放，发送消息等部分动作前会暂停供人复核。",
+          "sourceName": "OpenAI",
+          "sourceUrl": "https://openai.com/index/meet-skydive/",
+          "sourceDateLabel": "2026-12-14",
+          "company": "OpenAI",
+          "topicCluster": "chatgpt-skydive-mac-voice-desktop",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "可灵在网页端开放 Kling 4.5 视频预览",
+          "description": "可灵向订阅用户开放 Kling 4.5 Preview，单条视频最长可生成 45 秒，并提供较低分辨率的样片模式。创作者可以先确认镜头和节奏，再决定是否投入高清制作。",
+          "sourceName": "Kling AI",
+          "sourceUrl": "https://klingai.com/release-note/release-notes/Kling_4_5_Preview",
+          "sourceDateLabel": "2026-12-15",
+          "company": "Kuaishou",
+          "topicCluster": "kling-4-5-web-video-preview",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Monarch 推出家庭财务助手 Goldi",
+          "description": "Monarch 推出 Goldi，从连接的家庭财务账户里识别可能被忽略的节省机会。它将分散在不同账户的线索放进一个视图，但产品建议不等于实际节省。",
+          "sourceName": "Monarch / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/monarch-launches-goldi-an-ai-financial-assistant-that-finds-money-youre-missing-and-helps-you-act-on-it-302968229.html",
+          "sourceDateLabel": "2026-12-15",
+          "company": "Monarch",
+          "topicCluster": "monarch-goldi-household-finance-assistant",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Robot Training Data · Healthcare Operations · Customer Engagement",
+      "items": [
+        {
+          "title": "HF Helios 完成施工机器人数据首批交付",
+          "description": "恒峰科技称，旗下 HF Helios 向客户 Advance JV Group 交付首批施工机器人训练数据并获验收。验收的是数据，不意味着客户已把机器人部署到工地。",
+          "sourceName": "FOFO / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/fofo-gains-traction-in-physical-ai-first-robot-training-data-delivery-accepted-as-nasdaq-listed-u-power-leads-customer-base-302967899.html",
+          "sourceDateLabel": "2026-12-15",
+          "company": "HF Helios",
+          "topicCluster": "hf-helios-construction-robot-data-accepted",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Luma Health 披露医院用 AI 处理结果传真",
+          "description": "Luma Health 称，客户在 2026 年用其 AI 处理了 180 万份传真，并把检查结果关联到下一步跟进。这个数字反映了文书处理规模，不代表 AI 独立作出了临床判断。",
+          "sourceName": "Luma Health / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/luma-celebrates-year-of-ai-platform-growth-and-expanded-customer-impact-302967133.html",
+          "sourceDateLabel": "2026-12-15",
+          "company": "Luma Health",
+          "topicCluster": "luma-health-fax-transform-annual-adoption",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Firstsource 与 MoEngage 合作接入客户触达工具",
+          "description": "Firstsource 将把 MoEngage 的客户分群和触达工具纳入其外包运营服务，由运营团队参与执行。公告只确认双方合作，尚未披露上线客户或实际转化率变化。",
+          "sourceName": "Firstsource / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/firstsource-and-moengage-partner-to-bring-ai-powered-customer-engagement-into-enterprise-operations-302967960.html",
+          "sourceDateLabel": "2026-12-15",
+          "company": "Firstsource / MoEngage",
+          "topicCluster": "firstsource-moengage-engagement-operations",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Cloud Earnings · Power Management · Customer Service M&A",
+      "items": [
+        {
+          "title": "Oracle 披露季度云基础设施收入达到 100 亿美元",
+          "description": "Oracle 财报显示，云基础设施季度收入同比增长 146%，达到 100 亿美元，并披露得州 Abilene 算力园区完工。部分容量提前交付推高本季收入，不能直接外推下季增速。",
+          "sourceName": "Oracle",
+          "sourceUrl": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
+          "sourceDateLabel": "2026-12-14",
+          "company": "Oracle",
+          "topicCluster": "oracle-fy27-q2-iaas-capacity-earnings",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Neuralwatt 获 700 万美元种子轮融资管理 GPU 用电",
+          "description": "Neuralwatt 获 Blue Bear Capital 领投的 700 万美元种子轮，产品可按任务统计能耗并调节 GPU 用电。投资重点是让既有机房利用闲置电力，不是新建数据中心。",
+          "sourceName": "Neuralwatt / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/neuralwatt-secures-7m-seed-round-to-take-on-ais-power-crisis-by-unlocking-capacity-in-existing-data-centers-302967098.html",
+          "sourceDateLabel": "2026-12-15",
+          "company": "Neuralwatt",
+          "topicCluster": "neuralwatt-seed-gpu-power-management",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "yoummday 收购客服平台 Limitless",
+          "description": "yoummday 宣布收购 Limitless Technology Group，把后者的弹性客服人员和运营系统纳入业务。交易聚焦 AI 与人工坐席的分工，公告未披露金额。",
+          "sourceName": "yoummday / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/yoummday-acquires-limitless-technology-group-to-accelerate-the-international-growth-of-its-customer-service-platform-302967644.html",
+          "sourceDateLabel": "2026-12-15",
+          "company": "yoummday",
+          "topicCluster": "yoummday-limitless-customer-service-acquisition",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Full-Duplex Voice · Draft Decoding · 3D Generation",
+      "items": [
+        {
+          "title": "Fish Audio 开放实时语音模型 Realtime1-Mini 权重",
+          "description": "Fish Audio 开放能在听用户说话时同步处理语音的模型权重，本地方案还需搭配流式语音合成。托管接口使用不同的语音层，其公开成绩不能直接当作本地部署表现。",
+          "sourceName": "Fish Audio",
+          "sourceUrl": "https://fish.audio/blog/fish-audio-realtime1-mini/",
+          "sourceDateLabel": "2026-12-14",
+          "company": "Fish Audio",
+          "topicCluster": "fish-audio-realtime1-mini-weights",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "英伟达为 Qwen3.8-27B 开放 SoloSpec 加速适配器",
+          "description": "英伟达发布 SoloSpec 适配器，让 Qwen3.8-27B 先草拟一组词元，再由同一个模型验证。部署时可少维护一个独立草稿模型，实际提速仍取决于负载和推理环境。",
+          "sourceName": "NVIDIA / Hugging Face",
+          "sourceUrl": "https://huggingface.co/nvidia/Qwen3.8-27B-SoloSpec",
+          "sourceDateLabel": "2026-12-12",
+          "company": "NVIDIA",
+          "topicCluster": "nvidia-qwen38-27b-solospec-adapter",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "商汤发布可生成 3D 内容的 SenseNova 6.9 Flash",
+          "description": "商汤发布 SenseNova 6.9 Flash，把图文理解、三维内容生成和代码转视频放进同一个模型。开发者可在一个接口串起素材理解和生成，成品是否可直接使用仍需复核。",
+          "sourceName": "SenseTime",
+          "sourceUrl": "https://www.sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902",
+          "sourceDateLabel": "2026-12-14",
+          "company": "SenseTime",
+          "topicCluster": "sensenova-69-flash-multimodal-release",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}

@@ -1,10 +1,26 @@
 {
   "publication": "The AI Industry Brief",
   "publisher": "坐标原点研究室",
-  "generatedAt": "2026-12-14T22:01:34.445Z",
-  "latest": "2026-12-15",
-  "issueCount": 177,
+  "generatedAt": "2026-12-15T22:03:04.197Z",
+  "latest": "2026-12-16",
+  "issueCount": 178,
   "issues": [
+    {
+      "date": "2026-12-16",
+      "weekday": "星期三",
+      "headline": "Skydive 开放 Mac 语音操作，HF Helios 交付施工机器人数据",
+      "summary": "OpenAI 推出 Mac 语音操作，HF Helios 完成首批施工机器人数据交付，Oracle 披露云基础设施收入。",
+      "opening": "Skydive 开放 Mac 语音操作，HF Helios 交付施工机器人数据。",
+      "sections": [
+        "AI 产品前线",
+        "AI 行业现场",
+        "AI 资本与牌局",
+        "AI 能力底座"
+      ],
+      "itemCount": 12,
+      "dataUrl": "brief-data/2026-12-16.json",
+      "legacyUrl": "briefs/2026-12-16.html"
+    },
     {
       "date": "2026-12-15",
       "weekday": "星期二",
