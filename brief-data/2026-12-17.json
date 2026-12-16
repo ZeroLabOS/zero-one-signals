@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-17",
+  "weekday": "星期四",
+  "opening": "Adobe 公布购物助手分析工具，Halter 完成 2.55 亿美元融资。",
+  "insight": "Adobe 想帮品牌看见购物助手在网站上做了什么，Phia 则追踪用户聊完后自己打开商品页的访问。两种口径回答不同的问题，评估 AI 渠道时，最好把直接访问和辅助访问分开算。",
+  "methodNote": "收录 12 月 10 日至 16 日的 12 条一手信息。Phia 为自有样本，GraceX 的扩募尚在交割，华为条目为参考架构。",
+  "homepage": {
+    "headline": "Adobe 公布购物助手分析工具，Halter 完成 2.55 亿美元融资",
+    "summary": "Adobe 公布购物助手流量分析工具，Phia 调查假日 AI 辅助购物，Halter 完成 2.55 亿美元融资。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Agent Traffic · Music Editing · Appointment Booking"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Construction Reporting · Shopping Attribution · Retail Support"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Farm Automation · Revenue Planning · Private Memory"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Model Routing · Local Speech · Agent Infrastructure"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Agent Traffic · Music Editing · Appointment Booking",
+      "items": [
+        {
+          "title": "Adobe 公布面向购物助手的流量分析工具",
+          "description": "Adobe 公布 Personal Agent Optimization，帮助品牌查看购物助手问了什么、如何找到网站。品牌也能决定向助手提供哪些商品信息和操作入口。",
+          "sourceName": "Adobe",
+          "sourceUrl": "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools",
+          "sourceDateLabel": "2026-12-16",
+          "company": "Adobe",
+          "topicCluster": "adobe-personal-agent-optimization-shopping-traffic",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Google Flow Music 支持围绕原有音轨继续创作",
+          "description": "Google DeepMind 将 Lyria 4 带入 Flow Music。创作者可以上传鼓点或吉他音轨，在它的基础上生成配乐，也可以只修改其中一段。",
+          "sourceName": "Google DeepMind",
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+          "sourceDateLabel": "2026-12-15",
+          "company": "Google DeepMind",
+          "topicCluster": "flow-music-lyria-4-audio-editing",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Perspecta 推出语音就诊预约助手",
+          "description": "Care Concierge 用语音帮用户查找医疗服务提供者并安排预约，也可供负责协调的工作人员使用。它处理的是就诊安排，不提供诊断或治疗建议。",
+          "sourceName": "Perspecta / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/perspecta-launches-care-concierge-an-ai-powered-care-navigation--scheduling-assistant-302969415.html",
+          "sourceDateLabel": "2026-12-16",
+          "company": "Perspecta",
+          "topicCluster": "perspecta-care-concierge-voice-scheduling",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Construction Reporting · Shopping Attribution · Retail Support",
+      "items": [
+        {
+          "title": "Raken 披露施工团队用现场记录生成报表",
+          "description": "Raken 称，客户可用 AI 助手读取平台已有的施工现场记录，生成摘要和自定义报表。对项目团队来说，这省掉了从多条日报里手工汇总信息的步骤。",
+          "sourceName": "Raken / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/raken-delivers-ai-driven-intelligence-based-on-industry-leading-field-data-302969850.html",
+          "sourceDateLabel": "2026-12-16",
+          "company": "Raken",
+          "topicCluster": "raken-field-data-project-reporting",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Phia 用十分钟窗口追踪 AI 辅助购物访问",
+          "description": "Phia 的假日购物报告把使用 AI 助手后十分钟内到达商品页的访问计入样本，包括用户切换标签页的情况。这个口径可观察直接点击之外的访问，但不能证明 AI 促成了购买。",
+          "sourceName": "Phia / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/phia-launches-phia-intelligence-debuting-with-a-report-on-how-ai-assistants-drove-holiday-shopping-302968612.html",
+          "sourceDateLabel": "2026-12-16",
+          "company": "Phia",
+          "topicCluster": "phia-holiday-ai-assisted-shopping-attribution",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Cognizant 与 Google Cloud 合作开发零售客服 Agent",
+          "description": "双方计划把行业知识和评测方法用到客服 Agent，零售场景包括回答商品问题和处理退货。公告披露了合作方向，没有公布具体上线客户或服务成效。",
+          "sourceName": "Cognizant / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/cognizant-collaborates-with-google-cloud-to-bring-industry-specific-intelligence-to-customer-experience-ai-agents-302969101.html",
+          "sourceDateLabel": "2026-12-16",
+          "company": "Cognizant",
+          "topicCluster": "cognizant-google-cloud-industry-customer-agents",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Farm Automation · Revenue Planning · Private Memory",
+      "items": [
+        {
+          "title": "Halter 完成 2.55 亿美元融资扩张牧场自动化",
+          "description": "Halter 完成 2.55 亿美元 F 轮，估值达 53 亿美元。牧场通过太阳能项圈和手机划定虚拟围栏、管理牛群，公司计划用新资金扩大市场和产品覆盖。",
+          "sourceName": "Halter",
+          "sourceUrl": "https://www.halterhq.com/series-f",
+          "sourceDateLabel": "2026-12-15",
+          "company": "Halter",
+          "topicCluster": "halter-series-f-virtual-fencing",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Fullcast 融资 3400 万美元扩张销售规划平台",
+          "description": "Fullcast 将把新资金用于扩大工程团队和寻找并购机会。其平台把销售区域、配额和运营数据放在一起，让销售团队在相同数据上调整规划。",
+          "sourceName": "Fullcast",
+          "sourceUrl": "https://www.fullcast.ai/content/fullcast-raises-34m-to-accelerate-ai-native-revenue-platform-strategy-and-strategic-acquisitions/",
+          "sourceDateLabel": "2026-12-15",
+          "company": "Fullcast",
+          "topicCluster": "fullcast-34m-revenue-planning",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "GraceX 披露企业 AI 记忆工具的种子前融资",
+          "description": "GraceX 称已完成 570 万欧元融资，另有 200 万欧元扩募正在交割。其工具把已有的企业信息整理成可供多个助手重复使用的知识。",
+          "sourceName": "GraceX",
+          "sourceUrl": "https://gracex.ai/resources/gracex-over7million-preseed-round",
+          "sourceDateLabel": "2026-12-15",
+          "company": "GraceX",
+          "topicCluster": "gracex-preseed-enterprise-memory",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Model Routing · Local Speech · Agent Infrastructure",
+      "items": [
+        {
+          "title": "NVIDIA 发布面向 Agent 路由的 8B 决策模型",
+          "description": "Nemotron 3.5 Decision 面向分类和路由任务，可判断一条请求下一步应交给哪个模型。它输出简短的决策结果，适合放在主模型前面做分流。",
+          "sourceName": "NVIDIA Developer",
+          "sourceUrl": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+          "sourceDateLabel": "2026-12-15",
+          "company": "NVIDIA",
+          "topicCluster": "nemotron-3-5-decision-agent-routing",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Tether AI Research 开放两款本地语音转写模型",
+          "description": "Transcribepsy 2 的 6 亿参数版本覆盖 25 种欧洲语言，2.54 亿参数版本覆盖 8 种。设备端可以按需要的语言和可用算力选模型，而不必把音频发到云端。",
+          "sourceName": "Tether AI Research / Hugging Face",
+          "sourceUrl": "https://huggingface.co/blog/qvac/transcribepsy2",
+          "sourceDateLabel": "2026-12-10",
+          "company": "Tether AI Research",
+          "topicCluster": "qvac-transcribepsy2-local-speech",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "华为展示 AI Infra 1+3+5 企业 Agent 架构",
+          "description": "华为在 GITEX 展示参考架构，让企业 Agent 共用计算和存储资源，并在应用层隔离各自的运行环境。展出的是架构方案，公告未给出生产部署数据。",
+          "sourceName": "Huawei / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/huawei-introduces-ai-infra-135-an-open-architecture-with-built-in-security-for-agentic-ai-302969175.html",
+          "sourceDateLabel": "2026-12-16",
+          "company": "Huawei",
+          "topicCluster": "huawei-gitex-ai-infra-135-agent-architecture",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}

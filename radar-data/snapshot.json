@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T23:59:00+08:00",
-  "latestBriefDate": "2026-12-16",
+  "generatedAt": "2026-12-17T23:59:00+08:00",
+  "latestBriefDate": "2026-12-17",
   "window": {
-    "from": "2026-12-03",
-    "to": "2026-12-16",
+    "from": "2026-12-04",
+    "to": "2026-12-17",
     "days": 14
   },
   "mode": "brief-observed",
   "modeNote": "当前快照来自已收录简报，用于验证编辑工作流；实时来源抓取尚未启用。",
   "metrics": {
     "signalCount": 168,
-    "sourceCount": 109,
+    "sourceCount": 106,
     "strongCount": 0,
-    "agentCount": 29
+    "agentCount": 32
   },
   "pipeline": [
     {
@@ -56,11 +56,11 @@
   "sources": [
     {
       "id": "prnewswire.com",
-      "name": "Simplilearn / PR Newswire",
+      "name": "Cognizant / PR Newswire",
       "domain": "prnewswire.com",
-      "latestPublishedAt": "2026-12-15",
-      "lastIncludedAt": "2026-12-16",
-      "signalCount": 21,
+      "latestPublishedAt": "2026-12-16",
+      "lastIncludedAt": "2026-12-17",
+      "signalCount": 25,
       "sections": [
         "AI 产品前线",
         "AI 行业现场",
@@ -73,11 +73,11 @@
       "monitorMode": "brief-observed"
     },
     {
-      "id": "klingai.com",
-      "name": "Kling AI",
-      "domain": "klingai.com",
-      "latestPublishedAt": "2026-12-15",
-      "lastIncludedAt": "2026-12-16",
+      "id": "news.adobe.com",
+      "name": "Adobe",
+      "domain": "news.adobe.com",
+      "latestPublishedAt": "2026-12-16",
+      "lastIncludedAt": "2026-12-17",
       "signalCount": 1,
       "sections": [
         "AI 产品前线"
@@ -91,12 +91,87 @@
       "id": "blog.google",
       "name": "Google",
       "domain": "blog.google",
-      "latestPublishedAt": "2026-12-14",
-      "lastIncludedAt": "2026-12-15",
+      "latestPublishedAt": "2026-12-15",
+      "lastIncludedAt": "2026-12-17",
       "signalCount": 9,
       "sections": [
         "AI 产品前线",
         "AI 能力底座"
+      ],
+      "sourceTier": "primary",
+      "ageDays": 2,
+      "freshness": "fresh",
+      "monitorMode": "brief-observed"
+    },
+    {
+      "id": "developer.nvidia.com",
+      "name": "NVIDIA Developer",
+      "domain": "developer.nvidia.com",
+      "latestPublishedAt": "2026-12-15",
+      "lastIncludedAt": "2026-12-17",
+      "signalCount": 1,
+      "sections": [
+        "AI 能力底座"
+      ],
+      "sourceTier": "primary",
+      "ageDays": 2,
+      "freshness": "fresh",
+      "monitorMode": "brief-observed"
+    },
+    {
+      "id": "halterhq.com",
+      "name": "Halter",
+      "domain": "halterhq.com",
+      "latestPublishedAt": "2026-12-15",
+      "lastIncludedAt": "2026-12-17",
+      "signalCount": 1,
+      "sections": [
+        "AI 资本与牌局"
+      ],
+      "sourceTier": "primary",
+      "ageDays": 2,
+      "freshness": "fresh",
+      "monitorMode": "brief-observed"
+    },
+    {
+      "id": "fullcast.ai",
+      "name": "Fullcast",
+      "domain": "fullcast.ai",
+      "latestPublishedAt": "2026-12-15",
+      "lastIncludedAt": "2026-12-17",
+      "signalCount": 1,
+      "sections": [
+        "AI 资本与牌局"
+      ],
+      "sourceTier": "primary",
+      "ageDays": 2,
+      "freshness": "fresh",
+      "monitorMode": "brief-observed"
+    },
+    {
+      "id": "gracex.ai",
+      "name": "GraceX",
+      "domain": "gracex.ai",
+      "latestPublishedAt": "2026-12-15",
+      "lastIncludedAt": "2026-12-17",
+      "signalCount": 1,
+      "sections": [
+        "AI 资本与牌局"
+      ],
+      "sourceTier": "primary",
+      "ageDays": 2,
+      "freshness": "fresh",
+      "monitorMode": "brief-observed"
+    },
+    {
+      "id": "klingai.com",
+      "name": "Kling AI",
+      "domain": "klingai.com",
+      "latestPublishedAt": "2026-12-15",
+      "lastIncludedAt": "2026-12-16",
+      "signalCount": 1,
+      "sections": [
+        "AI 产品前线"
       ],
       "sourceTier": "primary",
       "ageDays": 2,
@@ -115,8 +190,8 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 2,
-      "freshness": "fresh",
+      "ageDays": 3,
+      "freshness": "watch",
       "monitorMode": "brief-observed"
     },
     {
@@ -130,8 +205,8 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 2,
-      "freshness": "fresh",
+      "ageDays": 3,
+      "freshness": "watch",
       "monitorMode": "brief-observed"
     },
     {
@@ -145,8 +220,8 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 2,
-      "freshness": "fresh",
+      "ageDays": 3,
+      "freshness": "watch",
       "monitorMode": "brief-observed"
     },
     {
@@ -160,8 +235,8 @@
         "AI 能力底座"
       ],
       "sourceTier": "primary",
-      "ageDays": 2,
-      "freshness": "fresh",
+      "ageDays": 3,
+      "freshness": "watch",
       "monitorMode": "brief-observed"
     },
     {
@@ -175,8 +250,8 @@
         "AI 能力底座"
       ],
       "sourceTier": "primary",
-      "ageDays": 2,
-      "freshness": "fresh",
+      "ageDays": 3,
+      "freshness": "watch",
       "monitorMode": "brief-observed"
     },
     {
@@ -190,8 +265,8 @@
         "AI 行业现场"
       ],
       "sourceTier": "primary",
-      "ageDays": 2,
-      "freshness": "fresh",
+      "ageDays": 3,
+      "freshness": "watch",
       "monitorMode": "brief-observed"
     },
     {
@@ -205,8 +280,8 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 2,
-      "freshness": "fresh",
+      "ageDays": 3,
+      "freshness": "watch",
       "monitorMode": "brief-observed"
     },
     {
@@ -220,8 +295,8 @@
         "AI 能力底座"
       ],
       "sourceTier": "primary",
-      "ageDays": 2,
-      "freshness": "fresh",
+      "ageDays": 3,
+      "freshness": "watch",
       "monitorMode": "brief-observed"
     },
     {
@@ -235,8 +310,8 @@
         "AI 能力底座"
       ],
       "sourceTier": "primary",
-      "ageDays": 2,
-      "freshness": "fresh",
+      "ageDays": 3,
+      "freshness": "watch",
       "monitorMode": "brief-observed"
     },
     {
@@ -244,13 +319,13 @@
       "name": "NVIDIA / Hugging Face",
       "domain": "huggingface.co",
       "latestPublishedAt": "2026-12-12",
-      "lastIncludedAt": "2026-12-16",
-      "signalCount": 9,
+      "lastIncludedAt": "2026-12-17",
+      "signalCount": 10,
       "sections": [
         "AI 能力底座"
       ],
       "sourceTier": "primary",
-      "ageDays": 4,
+      "ageDays": 5,
       "freshness": "watch",
       "monitorMode": "brief-observed"
     },
@@ -266,7 +341,7 @@
         "AI 能力底座"
       ],
       "sourceTier": "primary",
-      "ageDays": 5,
+      "ageDays": 6,
       "freshness": "watch",
       "monitorMode": "brief-observed"
     },
@@ -282,7 +357,7 @@
         "AI 行业现场"
       ],
       "sourceTier": "primary",
-      "ageDays": 5,
+      "ageDays": 6,
       "freshness": "watch",
       "monitorMode": "brief-observed"
     },
@@ -297,7 +372,7 @@
         "AI 行业现场"
       ],
       "sourceTier": "primary",
-      "ageDays": 5,
+      "ageDays": 6,
       "freshness": "watch",
       "monitorMode": "brief-observed"
     },
@@ -312,7 +387,7 @@
         "AI 行业现场"
       ],
       "sourceTier": "primary",
-      "ageDays": 5,
+      "ageDays": 6,
       "freshness": "watch",
       "monitorMode": "brief-observed"
     },
@@ -327,7 +402,7 @@
         "AI 产品前线"
       ],
       "sourceTier": "primary",
-      "ageDays": 5,
+      "ageDays": 6,
       "freshness": "watch",
       "monitorMode": "brief-observed"
     },
@@ -342,7 +417,7 @@
         "AI 能力底座"
       ],
       "sourceTier": "primary",
-      "ageDays": 5,
+      "ageDays": 6,
       "freshness": "watch",
       "monitorMode": "brief-observed"
     },
@@ -357,7 +432,7 @@
         "AI 产品前线"
       ],
       "sourceTier": "primary",
-      "ageDays": 6,
+      "ageDays": 7,
       "freshness": "watch",
       "monitorMode": "brief-observed"
     },
@@ -372,7 +447,7 @@
         "AI 产品前线"
       ],
       "sourceTier": "primary",
-      "ageDays": 6,
+      "ageDays": 7,
       "freshness": "watch",
       "monitorMode": "brief-observed"
     },
@@ -387,7 +462,7 @@
         "AI 能力底座"
       ],
       "sourceTier": "primary",
-      "ageDays": 6,
+      "ageDays": 7,
       "freshness": "watch",
       "monitorMode": "brief-observed"
     },
@@ -402,7 +477,7 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 6,
+      "ageDays": 7,
       "freshness": "watch",
       "monitorMode": "brief-observed"
     },
@@ -417,7 +492,7 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 6,
+      "ageDays": 7,
       "freshness": "watch",
       "monitorMode": "brief-observed"
     },
@@ -432,7 +507,7 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 6,
+      "ageDays": 7,
       "freshness": "watch",
       "monitorMode": "brief-observed"
     },
@@ -447,7 +522,7 @@
         "AI 能力底座"
       ],
       "sourceTier": "primary",
-      "ageDays": 6,
+      "ageDays": 7,
       "freshness": "watch",
       "monitorMode": "brief-observed"
     },
@@ -462,7 +537,7 @@
         "AI 产品前线"
       ],
       "sourceTier": "primary",
-      "ageDays": 6,
+      "ageDays": 7,
       "freshness": "watch",
       "monitorMode": "brief-observed"
     },
@@ -477,7 +552,7 @@
         "AI 行业现场"
       ],
       "sourceTier": "primary",
-      "ageDays": 6,
+      "ageDays": 7,
       "freshness": "watch",
       "monitorMode": "brief-observed"
     },
@@ -492,7 +567,7 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 6,
+      "ageDays": 7,
       "freshness": "watch",
       "monitorMode": "brief-observed"
     },
@@ -507,7 +582,7 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 6,
+      "ageDays": 7,
       "freshness": "watch",
       "monitorMode": "brief-observed"
     },
@@ -522,7 +597,7 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 6,
+      "ageDays": 7,
       "freshness": "watch",
       "monitorMode": "brief-observed"
     },
@@ -537,8 +612,8 @@
         "AI 能力底座"
       ],
       "sourceTier": "primary",
-      "ageDays": 7,
-      "freshness": "watch",
+      "ageDays": 8,
+      "freshness": "stale",
       "monitorMode": "brief-observed"
     },
     {
@@ -552,8 +627,8 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 7,
-      "freshness": "watch",
+      "ageDays": 8,
+      "freshness": "stale",
       "monitorMode": "brief-observed"
     },
     {
@@ -567,8 +642,8 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 7,
-      "freshness": "watch",
+      "ageDays": 8,
+      "freshness": "stale",
       "monitorMode": "brief-observed"
     },
     {
@@ -582,8 +657,8 @@
         "AI 能力底座"
       ],
       "sourceTier": "primary",
-      "ageDays": 7,
-      "freshness": "watch",
+      "ageDays": 8,
+      "freshness": "stale",
       "monitorMode": "brief-observed"
     },
     {
@@ -597,8 +672,8 @@
         "AI 产品前线"
       ],
       "sourceTier": "primary",
-      "ageDays": 7,
-      "freshness": "watch",
+      "ageDays": 8,
+      "freshness": "stale",
       "monitorMode": "brief-observed"
     },
     {
@@ -612,8 +687,8 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 7,
-      "freshness": "watch",
+      "ageDays": 8,
+      "freshness": "stale",
       "monitorMode": "brief-observed"
     },
     {
@@ -627,8 +702,8 @@
         "AI 行业现场"
       ],
       "sourceTier": "primary",
-      "ageDays": 7,
-      "freshness": "watch",
+      "ageDays": 8,
+      "freshness": "stale",
       "monitorMode": "brief-observed"
     },
     {
@@ -642,8 +717,8 @@
         "AI 行业现场"
       ],
       "sourceTier": "primary",
-      "ageDays": 7,
-      "freshness": "watch",
+      "ageDays": 8,
+      "freshness": "stale",
       "monitorMode": "brief-observed"
     },
     {
@@ -657,8 +732,8 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 7,
-      "freshness": "watch",
+      "ageDays": 8,
+      "freshness": "stale",
       "monitorMode": "brief-observed"
     },
     {
@@ -672,8 +747,8 @@
         "AI 能力底座"
       ],
       "sourceTier": "primary",
-      "ageDays": 7,
-      "freshness": "watch",
+      "ageDays": 8,
+      "freshness": "stale",
       "monitorMode": "brief-observed"
     },
     {
@@ -687,7 +762,7 @@
         "AI 产品前线"
       ],
       "sourceTier": "primary",
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -703,7 +778,7 @@
         "AI 能力底座"
       ],
       "sourceTier": "primary",
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -718,7 +793,7 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -733,7 +808,7 @@
         "AI 产品前线"
       ],
       "sourceTier": "primary",
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -748,7 +823,7 @@
         "AI 产品前线"
       ],
       "sourceTier": "primary",
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -763,7 +838,7 @@
         "AI 产品前线"
       ],
       "sourceTier": "primary",
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -778,7 +853,7 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -793,7 +868,7 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -808,7 +883,7 @@
         "AI 产品前线"
       ],
       "sourceTier": "primary",
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -823,7 +898,7 @@
         "AI 行业现场"
       ],
       "sourceTier": "primary",
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -838,7 +913,7 @@
         "AI 行业现场"
       ],
       "sourceTier": "primary",
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -853,7 +928,7 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -869,23 +944,7 @@
         "AI 行业现场"
       ],
       "sourceTier": "primary",
-      "ageDays": 9,
-      "freshness": "stale",
-      "monitorMode": "brief-observed"
-    },
-    {
-      "id": "aws.amazon.com",
-      "name": "CNX Resources / AWS",
-      "domain": "aws.amazon.com",
-      "latestPublishedAt": "2026-12-07",
-      "lastIncludedAt": "2026-12-10",
-      "signalCount": 2,
-      "sections": [
-        "AI 行业现场",
-        "AI 能力底座"
-      ],
-      "sourceTier": "primary",
-      "ageDays": 9,
+      "ageDays": 10,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -900,7 +959,7 @@
         "AI 产品前线"
       ],
       "sourceTier": "primary",
-      "ageDays": 9,
+      "ageDays": 10,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -915,7 +974,7 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 9,
+      "ageDays": 10,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -930,7 +989,22 @@
         "AI 行业现场"
       ],
       "sourceTier": "primary",
-      "ageDays": 9,
+      "ageDays": 10,
+      "freshness": "stale",
+      "monitorMode": "brief-observed"
+    },
+    {
+      "id": "aws.amazon.com",
+      "name": "CNX Resources / AWS",
+      "domain": "aws.amazon.com",
+      "latestPublishedAt": "2026-12-07",
+      "lastIncludedAt": "2026-12-10",
+      "signalCount": 1,
+      "sections": [
+        "AI 行业现场"
+      ],
+      "sourceTier": "primary",
+      "ageDays": 10,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -945,7 +1019,7 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 9,
+      "ageDays": 10,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -960,7 +1034,7 @@
         "AI 行业现场"
       ],
       "sourceTier": "primary",
-      "ageDays": 9,
+      "ageDays": 10,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -975,7 +1049,7 @@
         "AI 行业现场"
       ],
       "sourceTier": "primary",
-      "ageDays": 9,
+      "ageDays": 10,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -990,7 +1064,7 @@
         "AI 产品前线"
       ],
       "sourceTier": "primary",
-      "ageDays": 12,
+      "ageDays": 13,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1005,7 +1079,7 @@
         "AI 行业现场"
       ],
       "sourceTier": "primary",
-      "ageDays": 12,
+      "ageDays": 13,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1020,7 +1094,7 @@
         "AI 产品前线"
       ],
       "sourceTier": "primary",
-      "ageDays": 12,
+      "ageDays": 13,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1035,7 +1109,7 @@
         "AI 能力底座"
       ],
       "sourceTier": "primary",
-      "ageDays": 12,
+      "ageDays": 13,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1050,7 +1124,7 @@
         "AI 行业现场"
       ],
       "sourceTier": "primary",
-      "ageDays": 12,
+      "ageDays": 13,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1065,7 +1139,7 @@
         "AI 能力底座"
       ],
       "sourceTier": "primary",
-      "ageDays": 12,
+      "ageDays": 13,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1080,7 +1154,7 @@
         "AI 行业现场"
       ],
       "sourceTier": "primary",
-      "ageDays": 12,
+      "ageDays": 13,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1095,7 +1169,7 @@
         "AI 能力底座"
       ],
       "sourceTier": "primary",
-      "ageDays": 12,
+      "ageDays": 13,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1105,14 +1179,13 @@
       "domain": "salesforce.com",
       "latestPublishedAt": "2026-12-03",
       "lastIncludedAt": "2026-12-07",
-      "signalCount": 3,
+      "signalCount": 2,
       "sections": [
-        "AI 产品前线",
         "AI 行业现场",
         "AI 能力底座"
       ],
       "sourceTier": "primary",
-      "ageDays": 13,
+      "ageDays": 14,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1127,7 +1200,7 @@
         "AI 行业现场"
       ],
       "sourceTier": "primary",
-      "ageDays": 13,
+      "ageDays": 14,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1142,7 +1215,7 @@
         "AI 产品前线"
       ],
       "sourceTier": "primary",
-      "ageDays": 13,
+      "ageDays": 14,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1157,7 +1230,7 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 13,
+      "ageDays": 14,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1172,7 +1245,7 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 13,
+      "ageDays": 14,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1187,7 +1260,7 @@
         "AI 行业现场"
       ],
       "sourceTier": "primary",
-      "ageDays": 13,
+      "ageDays": 14,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1202,7 +1275,7 @@
         "AI 产品前线"
       ],
       "sourceTier": "primary",
-      "ageDays": 13,
+      "ageDays": 14,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1217,7 +1290,7 @@
         "AI 行业现场"
       ],
       "sourceTier": "primary",
-      "ageDays": 13,
+      "ageDays": 14,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1232,7 +1305,7 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 13,
+      "ageDays": 14,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1247,7 +1320,7 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 13,
+      "ageDays": 14,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1262,7 +1335,7 @@
         "AI 能力底座"
       ],
       "sourceTier": "primary",
-      "ageDays": 13,
+      "ageDays": 14,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1277,7 +1350,7 @@
         "AI 产品前线"
       ],
       "sourceTier": "primary",
-      "ageDays": 13,
+      "ageDays": 14,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1292,7 +1365,7 @@
         "AI 行业现场"
       ],
       "sourceTier": "primary",
-      "ageDays": 13,
+      "ageDays": 14,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1307,7 +1380,7 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 13,
+      "ageDays": 14,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1322,7 +1395,7 @@
         "AI 能力底座"
       ],
       "sourceTier": "primary",
-      "ageDays": 13,
+      "ageDays": 14,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1337,7 +1410,7 @@
         "AI 能力底座"
       ],
       "sourceTier": "primary",
-      "ageDays": 13,
+      "ageDays": 14,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1352,7 +1425,7 @@
         "AI 行业现场"
       ],
       "sourceTier": "primary",
-      "ageDays": 13,
+      "ageDays": 14,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1368,7 +1441,7 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 14,
+      "ageDays": 15,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1383,7 +1456,7 @@
         "AI 能力底座"
       ],
       "sourceTier": "primary",
-      "ageDays": 14,
+      "ageDays": 15,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1398,7 +1471,7 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 14,
+      "ageDays": 15,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1413,22 +1486,7 @@
         "AI 能力底座"
       ],
       "sourceTier": "primary",
-      "ageDays": 14,
-      "freshness": "stale",
-      "monitorMode": "brief-observed"
-    },
-    {
-      "id": "news.cognizant.com",
-      "name": "Cognizant",
-      "domain": "news.cognizant.com",
-      "latestPublishedAt": "2026-12-02",
-      "lastIncludedAt": "2026-12-03",
-      "signalCount": 1,
-      "sections": [
-        "AI 资本与牌局"
-      ],
-      "sourceTier": "primary",
-      "ageDays": 14,
+      "ageDays": 15,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1443,7 +1501,7 @@
         "AI 产品前线"
       ],
       "sourceTier": "primary",
-      "ageDays": 14,
+      "ageDays": 15,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1458,7 +1516,7 @@
         "AI 能力底座"
       ],
       "sourceTier": "primary",
-      "ageDays": 14,
+      "ageDays": 15,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1473,7 +1531,7 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 14,
+      "ageDays": 15,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1488,7 +1546,7 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 14,
+      "ageDays": 15,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1503,67 +1561,7 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 14,
-      "freshness": "stale",
-      "monitorMode": "brief-observed"
-    },
-    {
-      "id": "bostondynamics.com",
-      "name": "波士顿动力",
-      "domain": "bostondynamics.com",
-      "latestPublishedAt": "2026-12-02",
-      "lastIncludedAt": "2026-12-03",
-      "signalCount": 1,
-      "sections": [
-        "AI 行业现场"
-      ],
-      "sourceTier": "primary",
-      "ageDays": 14,
-      "freshness": "stale",
-      "monitorMode": "brief-observed"
-    },
-    {
-      "id": "cuny.edu",
-      "name": "纽约市立大学",
-      "domain": "cuny.edu",
-      "latestPublishedAt": "2026-12-02",
-      "lastIncludedAt": "2026-12-03",
-      "signalCount": 1,
-      "sections": [
-        "AI 行业现场"
-      ],
-      "sourceTier": "primary",
-      "ageDays": 14,
-      "freshness": "stale",
-      "monitorMode": "brief-observed"
-    },
-    {
-      "id": "aboutamazon.com",
-      "name": "Amazon",
-      "domain": "aboutamazon.com",
-      "latestPublishedAt": "2026-12-02",
-      "lastIncludedAt": "2026-12-03",
-      "signalCount": 1,
-      "sections": [
-        "AI 行业现场"
-      ],
-      "sourceTier": "primary",
-      "ageDays": 14,
-      "freshness": "stale",
-      "monitorMode": "brief-observed"
-    },
-    {
-      "id": "discoveryloop.com",
-      "name": "Discovery Loop",
-      "domain": "discoveryloop.com",
-      "latestPublishedAt": "2026-12-02",
-      "lastIncludedAt": "2026-12-03",
-      "signalCount": 1,
-      "sections": [
-        "AI 资本与牌局"
-      ],
-      "sourceTier": "primary",
-      "ageDays": 14,
+      "ageDays": 15,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1578,7 +1576,7 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 15,
+      "ageDays": 16,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1593,7 +1591,7 @@
         "AI 产品前线"
       ],
       "sourceTier": "primary",
-      "ageDays": 15,
+      "ageDays": 16,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1608,7 +1606,7 @@
         "AI 行业现场"
       ],
       "sourceTier": "primary",
-      "ageDays": 15,
+      "ageDays": 16,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1623,7 +1621,7 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 15,
+      "ageDays": 16,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1638,22 +1636,7 @@
         "AI 资本与牌局"
       ],
       "sourceTier": "primary",
-      "ageDays": 15,
-      "freshness": "stale",
-      "monitorMode": "brief-observed"
-    },
-    {
-      "id": "stepfun.com",
-      "name": "阶跃星辰",
-      "domain": "stepfun.com",
-      "latestPublishedAt": "2026-12-01",
-      "lastIncludedAt": "2026-12-03",
-      "signalCount": 1,
-      "sections": [
-        "AI 能力底座"
-      ],
-      "sourceTier": "primary",
-      "ageDays": 15,
+      "ageDays": 16,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     },
@@ -1668,42 +1651,222 @@
         "AI 行业现场"
       ],
       "sourceTier": "primary",
-      "ageDays": 16,
-      "freshness": "stale",
-      "monitorMode": "brief-observed"
-    },
-    {
-      "id": "belfortlabs.com",
-      "name": "Belfort Labs",
-      "domain": "belfortlabs.com",
-      "latestPublishedAt": "2026-11-30",
-      "lastIncludedAt": "2026-12-03",
-      "signalCount": 1,
-      "sections": [
-        "AI 产品前线"
-      ],
-      "sourceTier": "primary",
-      "ageDays": 16,
-      "freshness": "stale",
-      "monitorMode": "brief-observed"
-    },
-    {
-      "id": "research.google",
-      "name": "Google Research",
-      "domain": "research.google",
-      "latestPublishedAt": "2026-11-30",
-      "lastIncludedAt": "2026-12-03",
-      "signalCount": 1,
-      "sections": [
-        "AI 能力底座"
-      ],
-      "sourceTier": "primary",
-      "ageDays": 16,
+      "ageDays": 17,
       "freshness": "stale",
       "monitorMode": "brief-observed"
     }
   ],
   "signals": [
+    {
+      "id": "2026-12-17-1-1",
+      "title": "Adobe 公布面向购物助手的流量分析工具",
+      "description": "Adobe 公布 Personal Agent Optimization，帮助品牌查看购物助手问了什么、如何找到网站。品牌也能决定向助手提供哪些商品信息和操作入口。",
+      "company": "Adobe",
+      "topicCluster": "adobe-personal-agent-optimization-shopping-traffic",
+      "productFamily": null,
+      "section": "AI 产品前线",
+      "sourceName": "Adobe",
+      "sourceUrl": "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools",
+      "sourceTier": "primary",
+      "discoverySource": "web-search",
+      "domain": "news.adobe.com",
+      "publishedAt": "2026-12-16",
+      "discoveredAt": "2026-12-17",
+      "briefDate": "2026-12-17",
+      "workflowStatus": "published",
+      "score": {
+        "total": 76,
+        "factors": {
+          "freshness": 30,
+          "evidence": 16,
+          "metadata": 6,
+          "agentRelevance": 10,
+          "resonance": 0,
+          "editorial": 14
+        },
+        "strength": "medium"
+      }
+    },
+    {
+      "id": "2026-12-17-2-3",
+      "title": "Cognizant 与 Google Cloud 合作开发零售客服 Agent",
+      "description": "双方计划把行业知识和评测方法用到客服 Agent，零售场景包括回答商品问题和处理退货。公告披露了合作方向，没有公布具体上线客户或服务成效。",
+      "company": "Cognizant",
+      "topicCluster": "cognizant-google-cloud-industry-customer-agents",
+      "productFamily": null,
+      "section": "AI 行业现场",
+      "sourceName": "Cognizant / PR Newswire",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/cognizant-collaborates-with-google-cloud-to-bring-industry-specific-intelligence-to-customer-experience-ai-agents-302969101.html",
+      "sourceTier": "primary",
+      "discoverySource": "web-search",
+      "domain": "prnewswire.com",
+      "publishedAt": "2026-12-16",
+      "discoveredAt": "2026-12-17",
+      "briefDate": "2026-12-17",
+      "workflowStatus": "published",
+      "score": {
+        "total": 76,
+        "factors": {
+          "freshness": 30,
+          "evidence": 16,
+          "metadata": 6,
+          "agentRelevance": 10,
+          "resonance": 0,
+          "editorial": 14
+        },
+        "strength": "medium"
+      }
+    },
+    {
+      "id": "2026-12-17-4-3",
+      "title": "华为展示 AI Infra 1+3+5 企业 Agent 架构",
+      "description": "华为在 GITEX 展示参考架构，让企业 Agent 共用计算和存储资源，并在应用层隔离各自的运行环境。展出的是架构方案，公告未给出生产部署数据。",
+      "company": "Huawei",
+      "topicCluster": "huawei-gitex-ai-infra-135-agent-architecture",
+      "productFamily": null,
+      "section": "AI 能力底座",
+      "sourceName": "Huawei / PR Newswire",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/huawei-introduces-ai-infra-135-an-open-architecture-with-built-in-security-for-agentic-ai-302969175.html",
+      "sourceTier": "primary",
+      "discoverySource": "web-search",
+      "domain": "prnewswire.com",
+      "publishedAt": "2026-12-16",
+      "discoveredAt": "2026-12-17",
+      "briefDate": "2026-12-17",
+      "workflowStatus": "published",
+      "score": {
+        "total": 76,
+        "factors": {
+          "freshness": 30,
+          "evidence": 16,
+          "metadata": 6,
+          "agentRelevance": 10,
+          "resonance": 0,
+          "editorial": 14
+        },
+        "strength": "medium"
+      }
+    },
+    {
+      "id": "2026-12-17-4-1",
+      "title": "NVIDIA 发布面向 Agent 路由的 8B 决策模型",
+      "description": "Nemotron 3.5 Decision 面向分类和路由任务，可判断一条请求下一步应交给哪个模型。它输出简短的决策结果，适合放在主模型前面做分流。",
+      "company": "NVIDIA",
+      "topicCluster": "nemotron-3-5-decision-agent-routing",
+      "productFamily": null,
+      "section": "AI 能力底座",
+      "sourceName": "NVIDIA Developer",
+      "sourceUrl": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "sourceTier": "primary",
+      "discoverySource": "web-search",
+      "domain": "developer.nvidia.com",
+      "publishedAt": "2026-12-15",
+      "discoveredAt": "2026-12-17",
+      "briefDate": "2026-12-17",
+      "workflowStatus": "published",
+      "score": {
+        "total": 72,
+        "factors": {
+          "freshness": 26,
+          "evidence": 16,
+          "metadata": 6,
+          "agentRelevance": 10,
+          "resonance": 0,
+          "editorial": 14
+        },
+        "strength": "medium"
+      }
+    },
+    {
+      "id": "2026-12-17-1-3",
+      "title": "Perspecta 推出语音就诊预约助手",
+      "description": "Care Concierge 用语音帮用户查找医疗服务提供者并安排预约，也可供负责协调的工作人员使用。它处理的是就诊安排，不提供诊断或治疗建议。",
+      "company": "Perspecta",
+      "topicCluster": "perspecta-care-concierge-voice-scheduling",
+      "productFamily": null,
+      "section": "AI 产品前线",
+      "sourceName": "Perspecta / PR Newswire",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/perspecta-launches-care-concierge-an-ai-powered-care-navigation--scheduling-assistant-302969415.html",
+      "sourceTier": "primary",
+      "discoverySource": "web-search",
+      "domain": "prnewswire.com",
+      "publishedAt": "2026-12-16",
+      "discoveredAt": "2026-12-17",
+      "briefDate": "2026-12-17",
+      "workflowStatus": "published",
+      "score": {
+        "total": 71,
+        "factors": {
+          "freshness": 30,
+          "evidence": 16,
+          "metadata": 6,
+          "agentRelevance": 5,
+          "resonance": 0,
+          "editorial": 14
+        },
+        "strength": "medium"
+      }
+    },
+    {
+      "id": "2026-12-17-2-1",
+      "title": "Raken 披露施工团队用现场记录生成报表",
+      "description": "Raken 称，客户可用 AI 助手读取平台已有的施工现场记录，生成摘要和自定义报表。对项目团队来说，这省掉了从多条日报里手工汇总信息的步骤。",
+      "company": "Raken",
+      "topicCluster": "raken-field-data-project-reporting",
+      "productFamily": null,
+      "section": "AI 行业现场",
+      "sourceName": "Raken / PR Newswire",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/raken-delivers-ai-driven-intelligence-based-on-industry-leading-field-data-302969850.html",
+      "sourceTier": "primary",
+      "discoverySource": "web-search",
+      "domain": "prnewswire.com",
+      "publishedAt": "2026-12-16",
+      "discoveredAt": "2026-12-17",
+      "briefDate": "2026-12-17",
+      "workflowStatus": "published",
+      "score": {
+        "total": 71,
+        "factors": {
+          "freshness": 30,
+          "evidence": 16,
+          "metadata": 6,
+          "agentRelevance": 5,
+          "resonance": 0,
+          "editorial": 14
+        },
+        "strength": "medium"
+      }
+    },
+    {
+      "id": "2026-12-17-2-2",
+      "title": "Phia 用十分钟窗口追踪 AI 辅助购物访问",
+      "description": "Phia 的假日购物报告把使用 AI 助手后十分钟内到达商品页的访问计入样本，包括用户切换标签页的情况。这个口径可观察直接点击之外的访问，但不能证明 AI 促成了购买。",
+      "company": "Phia",
+      "topicCluster": "phia-holiday-ai-assisted-shopping-attribution",
+      "productFamily": null,
+      "section": "AI 行业现场",
+      "sourceName": "Phia / PR Newswire",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/phia-launches-phia-intelligence-debuting-with-a-report-on-how-ai-assistants-drove-holiday-shopping-302968612.html",
+      "sourceTier": "primary",
+      "discoverySource": "web-search",
+      "domain": "prnewswire.com",
+      "publishedAt": "2026-12-16",
+      "discoveredAt": "2026-12-17",
+      "briefDate": "2026-12-17",
+      "workflowStatus": "published",
+      "score": {
+        "total": 71,
+        "factors": {
+          "freshness": 30,
+          "evidence": 16,
+          "metadata": 6,
+          "agentRelevance": 5,
+          "resonance": 0,
+          "editorial": 14
+        },
+        "strength": "medium"
+      }
+    },
     {
       "id": "2026-12-15-1-1",
       "title": "Google 向四国用户逐步开放个人 Gemini Agent",
@@ -1722,9 +1885,9 @@
       "briefDate": "2026-12-15",
       "workflowStatus": "published",
       "score": {
-        "total": 72,
+        "total": 68,
         "factors": {
-          "freshness": 26,
+          "freshness": 22,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 10,
@@ -1752,9 +1915,9 @@
       "briefDate": "2026-12-15",
       "workflowStatus": "published",
       "score": {
-        "total": 72,
+        "total": 68,
         "factors": {
-          "freshness": 26,
+          "freshness": 22,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 10,
@@ -1782,12 +1945,132 @@
       "briefDate": "2026-12-15",
       "workflowStatus": "published",
       "score": {
-        "total": 72,
+        "total": 68,
+        "factors": {
+          "freshness": 22,
+          "evidence": 16,
+          "metadata": 6,
+          "agentRelevance": 10,
+          "resonance": 0,
+          "editorial": 14
+        },
+        "strength": "medium"
+      }
+    },
+    {
+      "id": "2026-12-17-1-2",
+      "title": "Google Flow Music 支持围绕原有音轨继续创作",
+      "description": "Google DeepMind 将 Lyria 4 带入 Flow Music。创作者可以上传鼓点或吉他音轨，在它的基础上生成配乐，也可以只修改其中一段。",
+      "company": "Google DeepMind",
+      "topicCluster": "flow-music-lyria-4-audio-editing",
+      "productFamily": null,
+      "section": "AI 产品前线",
+      "sourceName": "Google DeepMind",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "sourceTier": "primary",
+      "discoverySource": "web-search",
+      "domain": "blog.google",
+      "publishedAt": "2026-12-15",
+      "discoveredAt": "2026-12-17",
+      "briefDate": "2026-12-17",
+      "workflowStatus": "published",
+      "score": {
+        "total": 67,
         "factors": {
           "freshness": 26,
           "evidence": 16,
           "metadata": 6,
-          "agentRelevance": 10,
+          "agentRelevance": 5,
+          "resonance": 0,
+          "editorial": 14
+        },
+        "strength": "medium"
+      }
+    },
+    {
+      "id": "2026-12-17-3-1",
+      "title": "Halter 完成 2.55 亿美元融资扩张牧场自动化",
+      "description": "Halter 完成 2.55 亿美元 F 轮，估值达 53 亿美元。牧场通过太阳能项圈和手机划定虚拟围栏、管理牛群，公司计划用新资金扩大市场和产品覆盖。",
+      "company": "Halter",
+      "topicCluster": "halter-series-f-virtual-fencing",
+      "productFamily": null,
+      "section": "AI 资本与牌局",
+      "sourceName": "Halter",
+      "sourceUrl": "https://www.halterhq.com/series-f",
+      "sourceTier": "primary",
+      "discoverySource": "web-search",
+      "domain": "halterhq.com",
+      "publishedAt": "2026-12-15",
+      "discoveredAt": "2026-12-17",
+      "briefDate": "2026-12-17",
+      "workflowStatus": "published",
+      "score": {
+        "total": 67,
+        "factors": {
+          "freshness": 26,
+          "evidence": 16,
+          "metadata": 6,
+          "agentRelevance": 5,
+          "resonance": 0,
+          "editorial": 14
+        },
+        "strength": "medium"
+      }
+    },
+    {
+      "id": "2026-12-17-3-2",
+      "title": "Fullcast 融资 3400 万美元扩张销售规划平台",
+      "description": "Fullcast 将把新资金用于扩大工程团队和寻找并购机会。其平台把销售区域、配额和运营数据放在一起，让销售团队在相同数据上调整规划。",
+      "company": "Fullcast",
+      "topicCluster": "fullcast-34m-revenue-planning",
+      "productFamily": null,
+      "section": "AI 资本与牌局",
+      "sourceName": "Fullcast",
+      "sourceUrl": "https://www.fullcast.ai/content/fullcast-raises-34m-to-accelerate-ai-native-revenue-platform-strategy-and-strategic-acquisitions/",
+      "sourceTier": "primary",
+      "discoverySource": "web-search",
+      "domain": "fullcast.ai",
+      "publishedAt": "2026-12-15",
+      "discoveredAt": "2026-12-17",
+      "briefDate": "2026-12-17",
+      "workflowStatus": "published",
+      "score": {
+        "total": 67,
+        "factors": {
+          "freshness": 26,
+          "evidence": 16,
+          "metadata": 6,
+          "agentRelevance": 5,
+          "resonance": 0,
+          "editorial": 14
+        },
+        "strength": "medium"
+      }
+    },
+    {
+      "id": "2026-12-17-3-3",
+      "title": "GraceX 披露企业 AI 记忆工具的种子前融资",
+      "description": "GraceX 称已完成 570 万欧元融资，另有 200 万欧元扩募正在交割。其工具把已有的企业信息整理成可供多个助手重复使用的知识。",
+      "company": "GraceX",
+      "topicCluster": "gracex-preseed-enterprise-memory",
+      "productFamily": null,
+      "section": "AI 资本与牌局",
+      "sourceName": "GraceX",
+      "sourceUrl": "https://gracex.ai/resources/gracex-over7million-preseed-round",
+      "sourceTier": "primary",
+      "discoverySource": "web-search",
+      "domain": "gracex.ai",
+      "publishedAt": "2026-12-15",
+      "discoveredAt": "2026-12-17",
+      "briefDate": "2026-12-17",
+      "workflowStatus": "published",
+      "score": {
+        "total": 67,
+        "factors": {
+          "freshness": 26,
+          "evidence": 16,
+          "metadata": 6,
+          "agentRelevance": 5,
           "resonance": 0,
           "editorial": 14
         },
@@ -1812,9 +2095,9 @@
       "briefDate": "2026-12-16",
       "workflowStatus": "published",
       "score": {
-        "total": 71,
+        "total": 67,
         "factors": {
-          "freshness": 30,
+          "freshness": 26,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -1842,9 +2125,9 @@
       "briefDate": "2026-12-16",
       "workflowStatus": "published",
       "score": {
-        "total": 71,
+        "total": 67,
         "factors": {
-          "freshness": 30,
+          "freshness": 26,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -1872,9 +2155,9 @@
       "briefDate": "2026-12-16",
       "workflowStatus": "published",
       "score": {
-        "total": 71,
+        "total": 67,
         "factors": {
-          "freshness": 30,
+          "freshness": 26,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -1902,9 +2185,9 @@
       "briefDate": "2026-12-16",
       "workflowStatus": "published",
       "score": {
-        "total": 71,
+        "total": 67,
         "factors": {
-          "freshness": 30,
+          "freshness": 26,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -1932,9 +2215,9 @@
       "briefDate": "2026-12-16",
       "workflowStatus": "published",
       "score": {
-        "total": 71,
+        "total": 67,
         "factors": {
-          "freshness": 30,
+          "freshness": 26,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -1962,9 +2245,9 @@
       "briefDate": "2026-12-16",
       "workflowStatus": "published",
       "score": {
-        "total": 71,
+        "total": 67,
         "factors": {
-          "freshness": 30,
+          "freshness": 26,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -1992,9 +2275,9 @@
       "briefDate": "2026-12-16",
       "workflowStatus": "published",
       "score": {
-        "total": 71,
+        "total": 67,
         "factors": {
-          "freshness": 30,
+          "freshness": 26,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -2022,9 +2305,9 @@
       "briefDate": "2026-12-16",
       "workflowStatus": "published",
       "score": {
-        "total": 67,
+        "total": 63,
         "factors": {
-          "freshness": 26,
+          "freshness": 22,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -2052,9 +2335,9 @@
       "briefDate": "2026-12-16",
       "workflowStatus": "published",
       "score": {
-        "total": 67,
+        "total": 63,
         "factors": {
-          "freshness": 26,
+          "freshness": 22,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -2082,9 +2365,9 @@
       "briefDate": "2026-12-16",
       "workflowStatus": "published",
       "score": {
-        "total": 67,
+        "total": 63,
         "factors": {
-          "freshness": 26,
+          "freshness": 22,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -2112,9 +2395,9 @@
       "briefDate": "2026-12-16",
       "workflowStatus": "published",
       "score": {
-        "total": 67,
+        "total": 63,
         "factors": {
-          "freshness": 26,
+          "freshness": 22,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -2142,9 +2425,9 @@
       "briefDate": "2026-12-15",
       "workflowStatus": "published",
       "score": {
-        "total": 67,
+        "total": 63,
         "factors": {
-          "freshness": 26,
+          "freshness": 22,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -2172,9 +2455,9 @@
       "briefDate": "2026-12-15",
       "workflowStatus": "published",
       "score": {
-        "total": 67,
+        "total": 63,
         "factors": {
-          "freshness": 26,
+          "freshness": 22,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -2202,9 +2485,9 @@
       "briefDate": "2026-12-15",
       "workflowStatus": "published",
       "score": {
-        "total": 67,
+        "total": 63,
         "factors": {
-          "freshness": 26,
+          "freshness": 22,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -2232,9 +2515,9 @@
       "briefDate": "2026-12-15",
       "workflowStatus": "published",
       "score": {
-        "total": 67,
+        "total": 63,
         "factors": {
-          "freshness": 26,
+          "freshness": 22,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -2262,9 +2545,9 @@
       "briefDate": "2026-12-15",
       "workflowStatus": "published",
       "score": {
-        "total": 67,
+        "total": 63,
         "factors": {
-          "freshness": 26,
+          "freshness": 22,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -2292,9 +2575,9 @@
       "briefDate": "2026-12-15",
       "workflowStatus": "published",
       "score": {
-        "total": 67,
+        "total": 63,
         "factors": {
-          "freshness": 26,
+          "freshness": 22,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -2322,9 +2605,9 @@
       "briefDate": "2026-12-14",
       "workflowStatus": "published",
       "score": {
-        "total": 60,
+        "total": 56,
         "factors": {
-          "freshness": 14,
+          "freshness": 10,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 10,
@@ -2352,9 +2635,9 @@
       "briefDate": "2026-12-13",
       "workflowStatus": "published",
       "score": {
-        "total": 60,
+        "total": 56,
         "factors": {
-          "freshness": 14,
+          "freshness": 10,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 10,
@@ -2382,9 +2665,9 @@
       "briefDate": "2026-12-16",
       "workflowStatus": "published",
       "score": {
-        "total": 59,
+        "total": 55,
         "factors": {
-          "freshness": 18,
+          "freshness": 14,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -2412,9 +2695,9 @@
       "briefDate": "2026-12-14",
       "workflowStatus": "published",
       "score": {
-        "total": 59,
+        "total": 55,
         "factors": {
-          "freshness": 18,
+          "freshness": 14,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -2442,9 +2725,9 @@
       "briefDate": "2026-12-15",
       "workflowStatus": "published",
       "score": {
-        "total": 56,
+        "total": 54,
         "factors": {
-          "freshness": 10,
+          "freshness": 8,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 10,
@@ -2472,9 +2755,9 @@
       "briefDate": "2026-12-14",
       "workflowStatus": "published",
       "score": {
-        "total": 56,
+        "total": 54,
         "factors": {
-          "freshness": 10,
+          "freshness": 8,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 10,
@@ -2502,9 +2785,9 @@
       "briefDate": "2026-12-14",
       "workflowStatus": "published",
       "score": {
-        "total": 56,
+        "total": 54,
         "factors": {
-          "freshness": 10,
+          "freshness": 8,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 10,
@@ -2532,9 +2815,9 @@
       "briefDate": "2026-12-12",
       "workflowStatus": "published",
       "score": {
-        "total": 56,
+        "total": 54,
         "factors": {
-          "freshness": 10,
+          "freshness": 8,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 10,
@@ -2562,192 +2845,12 @@
       "briefDate": "2026-12-12",
       "workflowStatus": "published",
       "score": {
-        "total": 56,
+        "total": 54,
         "factors": {
-          "freshness": 10,
+          "freshness": 8,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 10,
-          "resonance": 0,
-          "editorial": 14
-        },
-        "strength": "weak"
-      }
-    },
-    {
-      "id": "2026-12-14-2-3",
-      "title": "日立与 Sakana AI 将在工业现场验证本土 AI",
-      "description": "日立与 Sakana AI 达成合作，计划在铁路、能源和制造等环境验证相关技术，并采用在日本开发和维护的模型。Sawara 小型模型预计明春发布，项目仍处于验证计划阶段。",
-      "company": "Hitachi / Sakana AI",
-      "topicCluster": "hitachi-sakana-domestic-industrial-ai-validation",
-      "productFamily": null,
-      "section": "AI 行业现场",
-      "sourceName": "Sakana AI",
-      "sourceUrl": "https://sakana.ai/hitachi-sakanaai/",
-      "sourceTier": "primary",
-      "discoverySource": "web-search",
-      "domain": "sakana.ai",
-      "publishedAt": "2026-12-11",
-      "discoveredAt": "2026-12-14",
-      "briefDate": "2026-12-14",
-      "workflowStatus": "published",
-      "score": {
-        "total": 55,
-        "factors": {
-          "freshness": 14,
-          "evidence": 16,
-          "metadata": 6,
-          "agentRelevance": 5,
-          "resonance": 0,
-          "editorial": 14
-        },
-        "strength": "weak"
-      }
-    },
-    {
-      "id": "2026-12-14-4-2",
-      "title": "Thinking Machines 开放 Inkling 2 Mini 的基础权重",
-      "description": "Inkling 2 Mini Base 是未经后训练的检查点，可接收文本与图像并输出文本。研究者可用同一个起点比较不同后训练方法，但它不是可直接上岗的对话助手。",
-      "company": "Thinking Machines Lab",
-      "topicCluster": "thinking-machines-inkling-2-mini-base-checkpoint",
-      "productFamily": null,
-      "section": "AI 能力底座",
-      "sourceName": "Thinking Machines Lab / Hugging Face",
-      "sourceUrl": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
-      "sourceTier": "primary",
-      "discoverySource": "web-search",
-      "domain": "huggingface.co",
-      "publishedAt": "2026-12-11",
-      "discoveredAt": "2026-12-14",
-      "briefDate": "2026-12-14",
-      "workflowStatus": "published",
-      "score": {
-        "total": 55,
-        "factors": {
-          "freshness": 14,
-          "evidence": 16,
-          "metadata": 6,
-          "agentRelevance": 5,
-          "resonance": 0,
-          "editorial": 14
-        },
-        "strength": "weak"
-      }
-    },
-    {
-      "id": "2026-12-13-2-2",
-      "title": "中国建材用 AI 建议配料并执行获批调整",
-      "description": "MDIRI 披露，中国建材用工厂和质检记录预测水泥强度，并据此提出配料建议。符合工况的获批调整才交给原控制系统执行，设备或传感器出现异常时仍按现场流程处理。",
-      "company": "中国建材",
-      "topicCluster": "cnbm-mdiri-approved-cement-mix-adjustments",
-      "productFamily": null,
-      "section": "AI 行业现场",
-      "sourceName": "MDIRI / MarketersMEDIA",
-      "sourceUrl": "https://wgem.marketminute.com/article/marketersmedia-2026-12-11-mdiri-outlines-industrial-ai-deployment-at-cnbm-from-production-recommendations-to-approved-control-adjustments",
-      "sourceTier": "primary",
-      "discoverySource": "web-search",
-      "domain": "wgem.marketminute.com",
-      "publishedAt": "2026-12-11",
-      "discoveredAt": "2026-12-13",
-      "briefDate": "2026-12-13",
-      "workflowStatus": "published",
-      "score": {
-        "total": 55,
-        "factors": {
-          "freshness": 14,
-          "evidence": 16,
-          "metadata": 6,
-          "agentRelevance": 5,
-          "resonance": 0,
-          "editorial": 14
-        },
-        "strength": "weak"
-      }
-    },
-    {
-      "id": "2026-12-13-4-2",
-      "title": "Hugging Face 开源 S3 到 Hub 的数据复制工具",
-      "description": "Hugging Face 推出 hf-s3ream，可将 Amazon S3 中的文件流式复制到其存储桶。团队搬运大批训练数据时不再需要先下载到本地，也不必为中转预留整份磁盘空间。",
-      "company": "Hugging Face",
-      "topicCluster": "hf-s3ream-s3-to-hub-bucket-copy",
-      "productFamily": null,
-      "section": "AI 能力底座",
-      "sourceName": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog/hf-s3ream",
-      "sourceTier": "primary",
-      "discoverySource": "web-search",
-      "domain": "huggingface.co",
-      "publishedAt": "2026-12-11",
-      "discoveredAt": "2026-12-13",
-      "briefDate": "2026-12-13",
-      "workflowStatus": "published",
-      "score": {
-        "total": 55,
-        "factors": {
-          "freshness": 14,
-          "evidence": 16,
-          "metadata": 6,
-          "agentRelevance": 5,
-          "resonance": 0,
-          "editorial": 14
-        },
-        "strength": "weak"
-      }
-    },
-    {
-      "id": "2026-12-12-1-1",
-      "title": "ChatGPT Work 和 Codex 可分析上传的视频",
-      "description": "OpenAI 为 ChatGPT Work 和 Codex 开放视频理解，用户可上传录屏并让 GPT-6.3 Astra 找到关键片段。模型抽取画面分析，短暂闪过的细节仍需回看原片。",
-      "company": "OpenAI",
-      "topicCluster": "openai-work-codex-uploaded-video-analysis",
-      "productFamily": null,
-      "section": "AI 产品前线",
-      "sourceName": "OpenAI",
-      "sourceUrl": "https://help.openai.com/en/articles/20001708-analyze-uploaded-videos-with-video-understanding",
-      "sourceTier": "primary",
-      "discoverySource": "web-search",
-      "domain": "help.openai.com",
-      "publishedAt": "2026-12-11",
-      "discoveredAt": "2026-12-12",
-      "briefDate": "2026-12-12",
-      "workflowStatus": "published",
-      "score": {
-        "total": 55,
-        "factors": {
-          "freshness": 14,
-          "evidence": 16,
-          "metadata": 6,
-          "agentRelevance": 5,
-          "resonance": 0,
-          "editorial": 14
-        },
-        "strength": "weak"
-      }
-    },
-    {
-      "id": "2026-12-12-4-1",
-      "title": "Cloudflare 开源 Rust 推理引擎 Infire",
-      "description": "Infire 将处理输入和逐个生成输出词元分配给不同服务，两边可根据各自负载扩容。Cloudflare 开放的是研究实现，尚未建议直接用于生产环境。",
-      "company": "Cloudflare",
-      "topicCluster": "cloudflare-infire-disaggregated-inference-open-source",
-      "productFamily": null,
-      "section": "AI 能力底座",
-      "sourceName": "Cloudflare",
-      "sourceUrl": "https://blog.cloudflare.com/open-sourcing-infire/",
-      "sourceTier": "primary",
-      "discoverySource": "web-search",
-      "domain": "blog.cloudflare.com",
-      "publishedAt": "2026-12-11",
-      "discoveredAt": "2026-12-12",
-      "briefDate": "2026-12-12",
-      "workflowStatus": "published",
-      "score": {
-        "total": 55,
-        "factors": {
-          "freshness": 14,
-          "evidence": 16,
-          "metadata": 6,
-          "agentRelevance": 5,
           "resonance": 0,
           "editorial": 14
         },
@@ -3295,29 +3398,209 @@
       }
     },
     {
-      "id": "2026-12-03-3-2",
-      "title": "Cognizant 完成收购保险管理服务商 illumifin",
-      "description": "Cognizant 宣布完成对 illumifin 的收购，接手其保单及理赔管理软件与服务。它计划把 Agent 接入现有保险运营流程，而不是从零建立客户和业务入口。",
-      "company": "Cognizant",
-      "topicCluster": "insurance-administration-acquisition",
+      "id": "2026-12-14-2-3",
+      "title": "日立与 Sakana AI 将在工业现场验证本土 AI",
+      "description": "日立与 Sakana AI 达成合作，计划在铁路、能源和制造等环境验证相关技术，并采用在日本开发和维护的模型。Sawara 小型模型预计明春发布，项目仍处于验证计划阶段。",
+      "company": "Hitachi / Sakana AI",
+      "topicCluster": "hitachi-sakana-domestic-industrial-ai-validation",
       "productFamily": null,
-      "section": "AI 资本与牌局",
-      "sourceName": "Cognizant",
-      "sourceUrl": "https://news.cognizant.com/2026-12-02-Cognizant-Acquires-illumifin%2C-Extending-its-AI-Builder-Strategy-into-Agentic-Operations-for-Long-Term-Care-and-Insurance-Administration",
+      "section": "AI 行业现场",
+      "sourceName": "Sakana AI",
+      "sourceUrl": "https://sakana.ai/hitachi-sakanaai/",
       "sourceTier": "primary",
       "discoverySource": "web-search",
-      "domain": "news.cognizant.com",
-      "publishedAt": "2026-12-02",
-      "discoveredAt": "2026-12-03",
-      "briefDate": "2026-12-03",
+      "domain": "sakana.ai",
+      "publishedAt": "2026-12-11",
+      "discoveredAt": "2026-12-14",
+      "briefDate": "2026-12-14",
       "workflowStatus": "published",
       "score": {
-        "total": 54,
+        "total": 51,
+        "factors": {
+          "freshness": 10,
+          "evidence": 16,
+          "metadata": 6,
+          "agentRelevance": 5,
+          "resonance": 0,
+          "editorial": 14
+        },
+        "strength": "weak"
+      }
+    },
+    {
+      "id": "2026-12-14-4-2",
+      "title": "Thinking Machines 开放 Inkling 2 Mini 的基础权重",
+      "description": "Inkling 2 Mini Base 是未经后训练的检查点，可接收文本与图像并输出文本。研究者可用同一个起点比较不同后训练方法，但它不是可直接上岗的对话助手。",
+      "company": "Thinking Machines Lab",
+      "topicCluster": "thinking-machines-inkling-2-mini-base-checkpoint",
+      "productFamily": null,
+      "section": "AI 能力底座",
+      "sourceName": "Thinking Machines Lab / Hugging Face",
+      "sourceUrl": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+      "sourceTier": "primary",
+      "discoverySource": "web-search",
+      "domain": "huggingface.co",
+      "publishedAt": "2026-12-11",
+      "discoveredAt": "2026-12-14",
+      "briefDate": "2026-12-14",
+      "workflowStatus": "published",
+      "score": {
+        "total": 51,
+        "factors": {
+          "freshness": 10,
+          "evidence": 16,
+          "metadata": 6,
+          "agentRelevance": 5,
+          "resonance": 0,
+          "editorial": 14
+        },
+        "strength": "weak"
+      }
+    },
+    {
+      "id": "2026-12-13-2-2",
+      "title": "中国建材用 AI 建议配料并执行获批调整",
+      "description": "MDIRI 披露，中国建材用工厂和质检记录预测水泥强度，并据此提出配料建议。符合工况的获批调整才交给原控制系统执行，设备或传感器出现异常时仍按现场流程处理。",
+      "company": "中国建材",
+      "topicCluster": "cnbm-mdiri-approved-cement-mix-adjustments",
+      "productFamily": null,
+      "section": "AI 行业现场",
+      "sourceName": "MDIRI / MarketersMEDIA",
+      "sourceUrl": "https://wgem.marketminute.com/article/marketersmedia-2026-12-11-mdiri-outlines-industrial-ai-deployment-at-cnbm-from-production-recommendations-to-approved-control-adjustments",
+      "sourceTier": "primary",
+      "discoverySource": "web-search",
+      "domain": "wgem.marketminute.com",
+      "publishedAt": "2026-12-11",
+      "discoveredAt": "2026-12-13",
+      "briefDate": "2026-12-13",
+      "workflowStatus": "published",
+      "score": {
+        "total": 51,
+        "factors": {
+          "freshness": 10,
+          "evidence": 16,
+          "metadata": 6,
+          "agentRelevance": 5,
+          "resonance": 0,
+          "editorial": 14
+        },
+        "strength": "weak"
+      }
+    },
+    {
+      "id": "2026-12-13-4-2",
+      "title": "Hugging Face 开源 S3 到 Hub 的数据复制工具",
+      "description": "Hugging Face 推出 hf-s3ream，可将 Amazon S3 中的文件流式复制到其存储桶。团队搬运大批训练数据时不再需要先下载到本地，也不必为中转预留整份磁盘空间。",
+      "company": "Hugging Face",
+      "topicCluster": "hf-s3ream-s3-to-hub-bucket-copy",
+      "productFamily": null,
+      "section": "AI 能力底座",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/hf-s3ream",
+      "sourceTier": "primary",
+      "discoverySource": "web-search",
+      "domain": "huggingface.co",
+      "publishedAt": "2026-12-11",
+      "discoveredAt": "2026-12-13",
+      "briefDate": "2026-12-13",
+      "workflowStatus": "published",
+      "score": {
+        "total": 51,
+        "factors": {
+          "freshness": 10,
+          "evidence": 16,
+          "metadata": 6,
+          "agentRelevance": 5,
+          "resonance": 0,
+          "editorial": 14
+        },
+        "strength": "weak"
+      }
+    },
+    {
+      "id": "2026-12-12-1-1",
+      "title": "ChatGPT Work 和 Codex 可分析上传的视频",
+      "description": "OpenAI 为 ChatGPT Work 和 Codex 开放视频理解，用户可上传录屏并让 GPT-6.3 Astra 找到关键片段。模型抽取画面分析，短暂闪过的细节仍需回看原片。",
+      "company": "OpenAI",
+      "topicCluster": "openai-work-codex-uploaded-video-analysis",
+      "productFamily": null,
+      "section": "AI 产品前线",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://help.openai.com/en/articles/20001708-analyze-uploaded-videos-with-video-understanding",
+      "sourceTier": "primary",
+      "discoverySource": "web-search",
+      "domain": "help.openai.com",
+      "publishedAt": "2026-12-11",
+      "discoveredAt": "2026-12-12",
+      "briefDate": "2026-12-12",
+      "workflowStatus": "published",
+      "score": {
+        "total": 51,
+        "factors": {
+          "freshness": 10,
+          "evidence": 16,
+          "metadata": 6,
+          "agentRelevance": 5,
+          "resonance": 0,
+          "editorial": 14
+        },
+        "strength": "weak"
+      }
+    },
+    {
+      "id": "2026-12-12-4-1",
+      "title": "Cloudflare 开源 Rust 推理引擎 Infire",
+      "description": "Infire 将处理输入和逐个生成输出词元分配给不同服务，两边可根据各自负载扩容。Cloudflare 开放的是研究实现，尚未建议直接用于生产环境。",
+      "company": "Cloudflare",
+      "topicCluster": "cloudflare-infire-disaggregated-inference-open-source",
+      "productFamily": null,
+      "section": "AI 能力底座",
+      "sourceName": "Cloudflare",
+      "sourceUrl": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "sourceTier": "primary",
+      "discoverySource": "web-search",
+      "domain": "blog.cloudflare.com",
+      "publishedAt": "2026-12-11",
+      "discoveredAt": "2026-12-12",
+      "briefDate": "2026-12-12",
+      "workflowStatus": "published",
+      "score": {
+        "total": 51,
+        "factors": {
+          "freshness": 10,
+          "evidence": 16,
+          "metadata": 6,
+          "agentRelevance": 5,
+          "resonance": 0,
+          "editorial": 14
+        },
+        "strength": "weak"
+      }
+    },
+    {
+      "id": "2026-12-17-4-2",
+      "title": "Tether AI Research 开放两款本地语音转写模型",
+      "description": "Transcribepsy 2 的 6 亿参数版本覆盖 25 种欧洲语言，2.54 亿参数版本覆盖 8 种。设备端可以按需要的语言和可用算力选模型，而不必把音频发到云端。",
+      "company": "Tether AI Research",
+      "topicCluster": "qvac-transcribepsy2-local-speech",
+      "productFamily": null,
+      "section": "AI 能力底座",
+      "sourceName": "Tether AI Research / Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "sourceTier": "primary",
+      "discoverySource": "web-search",
+      "domain": "huggingface.co",
+      "publishedAt": "2026-12-10",
+      "discoveredAt": "2026-12-17",
+      "briefDate": "2026-12-17",
+      "workflowStatus": "published",
+      "score": {
+        "total": 49,
         "factors": {
           "freshness": 8,
           "evidence": 16,
           "metadata": 6,
-          "agentRelevance": 10,
+          "agentRelevance": 5,
           "resonance": 0,
           "editorial": 14
         },
@@ -3342,9 +3625,9 @@
       "briefDate": "2026-12-15",
       "workflowStatus": "published",
       "score": {
-        "total": 51,
+        "total": 49,
         "factors": {
-          "freshness": 10,
+          "freshness": 8,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -3372,9 +3655,9 @@
       "briefDate": "2026-12-14",
       "workflowStatus": "published",
       "score": {
-        "total": 51,
+        "total": 49,
         "factors": {
-          "freshness": 10,
+          "freshness": 8,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -3402,9 +3685,9 @@
       "briefDate": "2026-12-14",
       "workflowStatus": "published",
       "score": {
-        "total": 51,
+        "total": 49,
         "factors": {
-          "freshness": 10,
+          "freshness": 8,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -3432,9 +3715,9 @@
       "briefDate": "2026-12-14",
       "workflowStatus": "published",
       "score": {
-        "total": 51,
+        "total": 49,
         "factors": {
-          "freshness": 10,
+          "freshness": 8,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -3462,9 +3745,9 @@
       "briefDate": "2026-12-13",
       "workflowStatus": "published",
       "score": {
-        "total": 51,
+        "total": 49,
         "factors": {
-          "freshness": 10,
+          "freshness": 8,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -3492,9 +3775,9 @@
       "briefDate": "2026-12-12",
       "workflowStatus": "published",
       "score": {
-        "total": 51,
+        "total": 49,
         "factors": {
-          "freshness": 10,
+          "freshness": 8,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -3522,9 +3805,9 @@
       "briefDate": "2026-12-12",
       "workflowStatus": "published",
       "score": {
-        "total": 51,
+        "total": 49,
         "factors": {
-          "freshness": 10,
+          "freshness": 8,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -3552,9 +3835,9 @@
       "briefDate": "2026-12-12",
       "workflowStatus": "published",
       "score": {
-        "total": 51,
+        "total": 49,
         "factors": {
-          "freshness": 10,
+          "freshness": 8,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -3582,9 +3865,9 @@
       "briefDate": "2026-12-12",
       "workflowStatus": "published",
       "score": {
-        "total": 51,
+        "total": 49,
         "factors": {
-          "freshness": 10,
+          "freshness": 8,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -3612,9 +3895,9 @@
       "briefDate": "2026-12-11",
       "workflowStatus": "published",
       "score": {
-        "total": 51,
+        "total": 49,
         "factors": {
-          "freshness": 10,
+          "freshness": 8,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -3642,9 +3925,9 @@
       "briefDate": "2026-12-11",
       "workflowStatus": "published",
       "score": {
-        "total": 51,
+        "total": 49,
         "factors": {
-          "freshness": 10,
+          "freshness": 8,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -3672,9 +3955,9 @@
       "briefDate": "2026-12-11",
       "workflowStatus": "published",
       "score": {
-        "total": 51,
+        "total": 49,
         "factors": {
-          "freshness": 10,
+          "freshness": 8,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -3702,9 +3985,9 @@
       "briefDate": "2026-12-11",
       "workflowStatus": "published",
       "score": {
-        "total": 51,
+        "total": 49,
         "factors": {
-          "freshness": 10,
+          "freshness": 8,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -3732,9 +4015,9 @@
       "briefDate": "2026-12-11",
       "workflowStatus": "published",
       "score": {
-        "total": 51,
+        "total": 49,
         "factors": {
-          "freshness": 10,
+          "freshness": 8,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -3762,9 +4045,9 @@
       "briefDate": "2026-12-11",
       "workflowStatus": "published",
       "score": {
-        "total": 51,
+        "total": 49,
         "factors": {
-          "freshness": 10,
+          "freshness": 8,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -3792,9 +4075,9 @@
       "briefDate": "2026-12-11",
       "workflowStatus": "published",
       "score": {
-        "total": 51,
+        "total": 49,
         "factors": {
-          "freshness": 10,
+          "freshness": 8,
           "evidence": 16,
           "metadata": 6,
           "agentRelevance": 5,
@@ -6145,126 +6428,6 @@
       }
     },
     {
-      "id": "2026-12-03-2-1",
-      "title": "波士顿动力披露 Stretch 累计卸货超 5000 万箱",
-      "description": "波士顿动力称，Stretch 已在 DHL、Gap 等商业站点累计卸下超过 5000 万箱货物。固定在卸车这道工序上的机器人，已有跨客户、跨仓库的运行记录。",
-      "company": "Boston Dynamics",
-      "topicCluster": "commercial-robot-unloading-milestone",
-      "productFamily": null,
-      "section": "AI 行业现场",
-      "sourceName": "波士顿动力",
-      "sourceUrl": "https://bostondynamics.com/blog/50-million-boxes-unloaded-and-counting/",
-      "sourceTier": "primary",
-      "discoverySource": "web-search",
-      "domain": "bostondynamics.com",
-      "publishedAt": "2026-12-02",
-      "discoveredAt": "2026-12-03",
-      "briefDate": "2026-12-03",
-      "workflowStatus": "published",
-      "score": {
-        "total": 49,
-        "factors": {
-          "freshness": 8,
-          "evidence": 16,
-          "metadata": 6,
-          "agentRelevance": 5,
-          "resonance": 0,
-          "editorial": 14
-        },
-        "strength": "weak"
-      }
-    },
-    {
-      "id": "2026-12-03-2-2",
-      "title": "纽约市立大学资助 78 项教师主导的 AI 试点",
-      "description": "纽约市立大学公布第二轮 AI 创新基金，向 78 项教师主导项目拨款 200 万美元，覆盖新生 AI 素养和学生服务。先在具体课程和岗位试，再决定怎样推广。",
-      "company": "CUNY",
-      "topicCluster": "faculty-led-campus-ai-pilots",
-      "productFamily": null,
-      "section": "AI 行业现场",
-      "sourceName": "纽约市立大学",
-      "sourceUrl": "https://www.cuny.edu/news/cuny-awards-2-million-for-second-round-of-artificial-intelligence-initiatives-brings-year-total-to-5-million/",
-      "sourceTier": "primary",
-      "discoverySource": "web-search",
-      "domain": "cuny.edu",
-      "publishedAt": "2026-12-02",
-      "discoveredAt": "2026-12-03",
-      "briefDate": "2026-12-03",
-      "workflowStatus": "published",
-      "score": {
-        "total": 49,
-        "factors": {
-          "freshness": 8,
-          "evidence": 16,
-          "metadata": 6,
-          "agentRelevance": 5,
-          "resonance": 0,
-          "editorial": 14
-        },
-        "strength": "weak"
-      }
-    },
-    {
-      "id": "2026-12-03-2-3",
-      "title": "土耳其 Akbank 探索在自有机房运行 Claude",
-      "description": "AWS 披露 Akbank 等机构在探索通过 AI Factories 在自有机房运行 Claude。对受数据驻留约束的银行来说，模型部署位置会影响哪些客服和风控流程能接入。",
-      "company": "Akbank",
-      "topicCluster": "bank-model-on-premises-evaluation",
-      "productFamily": null,
-      "section": "AI 行业现场",
-      "sourceName": "Amazon",
-      "sourceUrl": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
-      "sourceTier": "primary",
-      "discoverySource": "web-search",
-      "domain": "aboutamazon.com",
-      "publishedAt": "2026-12-02",
-      "discoveredAt": "2026-12-03",
-      "briefDate": "2026-12-03",
-      "workflowStatus": "published",
-      "score": {
-        "total": 49,
-        "factors": {
-          "freshness": 8,
-          "evidence": 16,
-          "metadata": 6,
-          "agentRelevance": 5,
-          "resonance": 0,
-          "editorial": 14
-        },
-        "strength": "weak"
-      }
-    },
-    {
-      "id": "2026-12-03-3-1",
-      "title": "Discovery Loop 完成 12 亿美元种子轮融资",
-      "description": "Discovery Loop 宣布完成 12 亿美元种子轮，由 Radical Ventures 与 Khosla Ventures 领投。公司把 AI 用于科研和工程问题，但本次公告没有给出产品开放时间。",
-      "company": "Discovery Loop",
-      "topicCluster": "automated-research-company-seed",
-      "productFamily": null,
-      "section": "AI 资本与牌局",
-      "sourceName": "Discovery Loop",
-      "sourceUrl": "https://www.discoveryloop.com/blog/our-seed-round/",
-      "sourceTier": "primary",
-      "discoverySource": "web-search",
-      "domain": "discoveryloop.com",
-      "publishedAt": "2026-12-02",
-      "discoveredAt": "2026-12-03",
-      "briefDate": "2026-12-03",
-      "workflowStatus": "published",
-      "score": {
-        "total": 49,
-        "factors": {
-          "freshness": 8,
-          "evidence": 16,
-          "metadata": 6,
-          "agentRelevance": 5,
-          "resonance": 0,
-          "editorial": 14
-        },
-        "strength": "weak"
-      }
-    },
-    {
       "id": "2026-12-08-1-2",
       "title": "Anthropic 将 Claude 语音对话带到 Apple Watch",
       "description": "Claude 上线 Apple Watch，用户可以从手表发起语音对话或确认操作，仍需 iPhone 在附近。轻量交互有了随身入口，但企业账户默认不开放，需要管理员启用。",
@@ -6505,96 +6668,6 @@
       }
     },
     {
-      "id": "2026-12-03-3-3",
-      "title": "Petual 融资 2500 万美元扩展内审测试",
-      "description": "Petual 完成 ICONIQ 领投的 2500 万美元 A 轮，将扩展内部控制测试的自动化平台。它切入的是审计人员反复查证据、记录异常的环节，不是代签审计结论。",
-      "company": "Petual",
-      "topicCluster": "internal-audit-testing-financing",
-      "productFamily": null,
-      "section": "AI 资本与牌局",
-      "sourceName": "Petual / PR Newswire",
-      "sourceUrl": "https://www.prnewswire.com/news-releases/petual-raises-25m-series-a-led-by-iconiq-to-scale-automated-control-testing-for-internal-audit-302953591.html",
-      "sourceTier": "primary",
-      "discoverySource": "web-search",
-      "domain": "prnewswire.com",
-      "publishedAt": "2026-12-01",
-      "discoveredAt": "2026-12-03",
-      "briefDate": "2026-12-03",
-      "workflowStatus": "published",
-      "score": {
-        "total": 49,
-        "factors": {
-          "freshness": 8,
-          "evidence": 16,
-          "metadata": 6,
-          "agentRelevance": 5,
-          "resonance": 0,
-          "editorial": 14
-        },
-        "strength": "weak"
-      }
-    },
-    {
-      "id": "2026-12-03-4-1",
-      "title": "阶跃星辰通过 API 发布 Step 5 正式版",
-      "description": "阶跃星辰把面向编程和多模态任务的 Step 5 正式版接入自家 API，价格与预览版相同。已有团队可以按原费率重新跑测试，不必先调整调用预算。",
-      "company": "StepFun",
-      "topicCluster": "step5-production-api",
-      "productFamily": null,
-      "section": "AI 能力底座",
-      "sourceName": "阶跃星辰",
-      "sourceUrl": "https://www.stepfun.com/step-5/",
-      "sourceTier": "primary",
-      "discoverySource": "web-search",
-      "domain": "stepfun.com",
-      "publishedAt": "2026-12-01",
-      "discoveredAt": "2026-12-03",
-      "briefDate": "2026-12-03",
-      "workflowStatus": "published",
-      "score": {
-        "total": 49,
-        "factors": {
-          "freshness": 8,
-          "evidence": 16,
-          "metadata": 6,
-          "agentRelevance": 5,
-          "resonance": 0,
-          "editorial": 14
-        },
-        "strength": "weak"
-      }
-    },
-    {
-      "id": "2026-12-03-4-2",
-      "title": "AWS 正式开放搭载 Vera Rubin 的 EC2 实例",
-      "description": "AWS 宣布搭载 NVIDIA Rubin GPU 的 P7 实例与 Vera Rubin UltraServers 正式可用。训练和推理团队可以在支持区域比较租用成本及迁移开销，而不必先采购整柜硬件。",
-      "company": "AWS",
-      "topicCluster": "verarubin-cloud-instance-ga",
-      "productFamily": null,
-      "section": "AI 能力底座",
-      "sourceName": "AWS",
-      "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
-      "sourceTier": "primary",
-      "discoverySource": "web-search",
-      "domain": "aws.amazon.com",
-      "publishedAt": "2026-12-01",
-      "discoveredAt": "2026-12-03",
-      "briefDate": "2026-12-03",
-      "workflowStatus": "published",
-      "score": {
-        "total": 49,
-        "factors": {
-          "freshness": 8,
-          "evidence": 16,
-          "metadata": 6,
-          "agentRelevance": 5,
-          "resonance": 0,
-          "editorial": 14
-        },
-        "strength": "weak"
-      }
-    },
-    {
       "id": "2026-12-06-2-2",
       "title": "釜山港与两家企业签约试点仓库自动化",
       "description": "釜山港务局与两家入驻企业签署协议，拟在仓库引入 AI 货架、自动出入库设备和统一管理系统。项目先在两家仓库验证系统能否接起来，还不是全港推广。",
@@ -6610,126 +6683,6 @@
       "publishedAt": "2026-11-30",
       "discoveredAt": "2026-12-06",
       "briefDate": "2026-12-06",
-      "workflowStatus": "published",
-      "score": {
-        "total": 49,
-        "factors": {
-          "freshness": 8,
-          "evidence": 16,
-          "metadata": 6,
-          "agentRelevance": 5,
-          "resonance": 0,
-          "editorial": 14
-        },
-        "strength": "weak"
-      }
-    },
-    {
-      "id": "2026-12-03-1-1",
-      "title": "Google 将搜索记录和 AI 训练授权分开",
-      "description": "Google 宣布逐步推出新的训练开关，用户可保留搜索记录，同时不让未来的搜索、地图和购物活动用于生成式 AI 训练。保留个性化功能，不再必须接受同一项授权。",
-      "company": "Google",
-      "topicCluster": "search-history-training-opt-out",
-      "productFamily": null,
-      "section": "AI 产品前线",
-      "sourceName": "Google",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "sourceTier": "primary",
-      "discoverySource": "web-search",
-      "domain": "blog.google",
-      "publishedAt": "2026-11-30",
-      "discoveredAt": "2026-12-03",
-      "briefDate": "2026-12-03",
-      "workflowStatus": "published",
-      "score": {
-        "total": 49,
-        "factors": {
-          "freshness": 8,
-          "evidence": 16,
-          "metadata": 6,
-          "agentRelevance": 5,
-          "resonance": 0,
-          "editorial": 14
-        },
-        "strength": "weak"
-      }
-    },
-    {
-      "id": "2026-12-03-1-2",
-      "title": "Slack Code 接入 Kiro 编程助手",
-      "description": "Salesforce 宣布 Kiro 已可在 Slack Code 频道使用，团队能在同一个频道查看、讨论和修改助手提交的代码。工程经理仍可在发布前审阅和批准。",
-      "company": "Salesforce",
-      "topicCluster": "slack-shared-kiro-review",
-      "productFamily": null,
-      "section": "AI 产品前线",
-      "sourceName": "Salesforce",
-      "sourceUrl": "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/",
-      "sourceTier": "primary",
-      "discoverySource": "web-search",
-      "domain": "salesforce.com",
-      "publishedAt": "2026-11-30",
-      "discoveredAt": "2026-12-03",
-      "briefDate": "2026-12-03",
-      "workflowStatus": "published",
-      "score": {
-        "total": 49,
-        "factors": {
-          "freshness": 8,
-          "evidence": 16,
-          "metadata": 6,
-          "agentRelevance": 5,
-          "resonance": 0,
-          "editorial": 14
-        },
-        "strength": "weak"
-      }
-    },
-    {
-      "id": "2026-12-03-1-3",
-      "title": "Belfort 开放加密聊天 Bel-0 研究预览",
-      "description": "Belfort 开放可在密文上运行推理的 Bel-0 网页预览，提示词在离开设备前加密。预览仍使用共享密钥，只适合试验，不能把它当作处理敏感资料的工具。",
-      "company": "Belfort Labs",
-      "topicCluster": "encrypted-chat-research-preview",
-      "productFamily": null,
-      "section": "AI 产品前线",
-      "sourceName": "Belfort Labs",
-      "sourceUrl": "https://belfortlabs.com/blog/bel-0",
-      "sourceTier": "primary",
-      "discoverySource": "web-search",
-      "domain": "belfortlabs.com",
-      "publishedAt": "2026-11-30",
-      "discoveredAt": "2026-12-03",
-      "briefDate": "2026-12-03",
-      "workflowStatus": "published",
-      "score": {
-        "total": 49,
-        "factors": {
-          "freshness": 8,
-          "evidence": 16,
-          "metadata": 6,
-          "agentRelevance": 5,
-          "resonance": 0,
-          "editorial": 14
-        },
-        "strength": "weak"
-      }
-    },
-    {
-      "id": "2026-12-03-4-3",
-      "title": "Google Research 公开 GenFocal 地区气候模拟工具",
-      "description": "Google Research 介绍并公开 GenFocal 代码，把约 150 公里的气候模拟细化为约 25 公里网格的天气序列。它用来估计地区长期风险，并非预报某一天会下多大的雨。",
-      "company": "Google Research",
-      "topicCluster": "regional-climate-probabilistic-downscaling",
-      "productFamily": null,
-      "section": "AI 能力底座",
-      "sourceName": "Google Research",
-      "sourceUrl": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
-      "sourceTier": "primary",
-      "discoverySource": "web-search",
-      "domain": "research.google",
-      "publishedAt": "2026-11-30",
-      "discoveredAt": "2026-12-03",
-      "briefDate": "2026-12-03",
       "workflowStatus": "published",
       "score": {
         "total": 49,

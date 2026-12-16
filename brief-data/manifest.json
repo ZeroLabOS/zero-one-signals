@@ -1,10 +1,26 @@
 {
   "publication": "The AI Industry Brief",
   "publisher": "坐标原点研究室",
-  "generatedAt": "2026-12-15T22:03:04.197Z",
-  "latest": "2026-12-16",
-  "issueCount": 178,
+  "generatedAt": "2026-12-16T22:06:19.630Z",
+  "latest": "2026-12-17",
+  "issueCount": 179,
   "issues": [
+    {
+      "date": "2026-12-17",
+      "weekday": "星期四",
+      "headline": "Adobe 公布购物助手分析工具，Halter 完成 2.55 亿美元融资",
+      "summary": "Adobe 公布购物助手流量分析工具，Phia 调查假日 AI 辅助购物，Halter 完成 2.55 亿美元融资。",
+      "opening": "Adobe 公布购物助手分析工具，Halter 完成 2.55 亿美元融资。",
+      "sections": [
+        "AI 产品前线",
+        "AI 行业现场",
+        "AI 资本与牌局",
+        "AI 能力底座"
+      ],
+      "itemCount": 12,
+      "dataUrl": "brief-data/2026-12-17.json",
+      "legacyUrl": "briefs/2026-12-17.html"
+    },
     {
       "date": "2026-12-16",
       "weekday": "星期三",
