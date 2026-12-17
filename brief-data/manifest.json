@@ -1,10 +1,26 @@
 {
   "publication": "The AI Industry Brief",
   "publisher": "坐标原点研究室",
-  "generatedAt": "2026-12-16T22:06:19.630Z",
-  "latest": "2026-12-17",
-  "issueCount": 179,
+  "generatedAt": "2026-12-17T22:09:32.159Z",
+  "latest": "2026-12-18",
+  "issueCount": 180,
   "issues": [
+    {
+      "date": "2026-12-18",
+      "weekday": "星期五",
+      "headline": "Muse 加入多场景视频，Databricks 宣布融资 40 亿美元",
+      "summary": "Meta 为 Muse 加入多场景视频，德国电信把翻译接入通话，Databricks 宣布 40 亿美元战略融资。",
+      "opening": "Muse 加入多场景视频，Databricks 宣布融资 40 亿美元。",
+      "sections": [
+        "AI 产品前线",
+        "AI 行业现场",
+        "AI 资本与牌局",
+        "AI 能力底座"
+      ],
+      "itemCount": 12,
+      "dataUrl": "brief-data/2026-12-18.json",
+      "legacyUrl": "briefs/2026-12-18.html"
+    },
     {
       "date": "2026-12-17",
       "weekday": "星期四",

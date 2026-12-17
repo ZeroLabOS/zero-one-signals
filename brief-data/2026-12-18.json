@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-18",
+  "weekday": "星期五",
+  "opening": "Muse 加入多场景视频，Databricks 宣布融资 40 亿美元。",
+  "insight": "德国电信把翻译接进通话，影像中心把预约接进日常调度。两者都把 AI 放到了用户原本就在用的入口。接下来值得比较的是，遇到口音、改约等例外时，系统能否让人顺利接手。",
+  "methodNote": "收录 12 月 16 日至 17 日的 12 条一手信息。影像预约和品牌活动为厂商披露的客户案例，不能外推到其他机构。",
+  "homepage": {
+    "headline": "Muse 加入多场景视频，Databricks 宣布融资 40 亿美元",
+    "summary": "Meta 为 Muse 加入多场景视频，德国电信把翻译接入通话，Databricks 宣布 40 亿美元战略融资。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Video Editing · Office Add-ins · Internal Apps"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Call Translation · Imaging Schedules · Campaign Operations"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Data Platforms · Spend Management · Patient Outreach"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Agent Evaluation · Research Models · Japanese Speech"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Video Editing · Office Add-ins · Internal Apps",
+      "items": [
+        {
+          "title": "Meta 为 Muse 加入多场景视频制作",
+          "description": "Meta 的 Muse 可把多个带同步声音的片段拼成一段故事，并在原片段后继续生成画面。创作者有了在同一个工具里接着改镜头、续故事的入口。",
+          "sourceName": "Meta",
+          "sourceUrl": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/amp/",
+          "sourceDateLabel": "2026-12-16",
+          "company": "Meta",
+          "topicCluster": "meta-muse-video-2-multiscene-editor",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Anthropic 向全部付费用户开放 Outlook 插件",
+          "description": "Claude for Outlook 向所有付费计划开放，可根据未读邮件起草回复，也能记住用户对草稿长短和语气的反馈。用户可以在邮箱内修正写法，不必每次从头说明偏好。",
+          "sourceName": "Anthropic",
+          "sourceUrl": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+          "sourceDateLabel": "2026-12-16",
+          "company": "Anthropic",
+          "topicCluster": "claude-outlook-paid-general-availability",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "CollectivIQ 推出企业内部应用搭建器",
+          "description": "CollectivIQ 的 Apps Builder 能把自然语言需求做成托管应用，并连接企业已有数据。以员工排班为例，同一个应用可以让员工换班，也能保留经理的排班权限。",
+          "sourceName": "CollectivIQ / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/collectiviq-launches-apps-builder-giving-employees-the-power-to-create-secure-hosted-business-applications-simply-by-describing-what-they-need-302970873.html",
+          "sourceDateLabel": "2026-12-17",
+          "company": "CollectivIQ",
+          "topicCluster": "collectiviq-apps-builder-role-based-internal-workflows",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Call Translation · Imaging Schedules · Campaign Operations",
+      "items": [
+        {
+          "title": "德国电信把实时翻译接入手机通话",
+          "description": "德国电信在十二月启用联网实时通话翻译，将语音识别与翻译接进运营商网络。功能不依赖额外应用或专用手机，把翻译入口放到了原本就会拨打的电话里。",
+          "sourceName": "OpenAI / Deutsche Telekom",
+          "sourceUrl": "https://openai.com/business/customer-stories/deutsche-telekom-iaw/",
+          "sourceDateLabel": "2026-12-16",
+          "company": "Deutsche Telekom",
+          "topicCluster": "deutsche-telekom-network-live-translation",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Diagnostic Imaging Centers 披露影像预约自动化结果",
+          "description": "AbbaDox 称，Diagnostic Imaging Centers 上线四周后，常规工作日约 51% 的检查无需调度员即可预约。这个比例反映单一机构的流程变化，不是通用效率基准。",
+          "sourceName": "AbbaDox / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/diagnostic-imaging-centers-automates-51-of-scheduling-four-weeks-after-abbadox-careflow-go-live-302970795.html",
+          "sourceDateLabel": "2026-12-17",
+          "company": "Diagnostic Imaging Centers",
+          "topicCluster": "diagnostic-imaging-centers-abbadox-careflow-scheduling",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "PerfectTed 披露用 AI 协助品牌活动制作",
+          "description": "PerfectTed 用 ChatGPT 把活动陈列构想转成可供制作的设计，并尝试将重复任务自动化。品牌方的案例展示了小团队怎样把创意初稿和部分执行工作留在内部。",
+          "sourceName": "OpenAI / PerfectTed",
+          "sourceUrl": "https://openai.com/business/customer-stories/perfectted/",
+          "sourceDateLabel": "2026-12-17",
+          "company": "PerfectTed",
+          "topicCluster": "perfectted-ai-campaign-event-production",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Data Platforms · Spend Management · Patient Outreach",
+      "items": [
+        {
+          "title": "Databricks 宣布 40 亿美元战略融资",
+          "description": "Databricks 宣布 40 亿美元战略融资，对应估值为 2360 亿美元，并披露年化收入运行率已超过 80 亿美元。融资与收入指标放在一起，有助于区分资本定价和公司已公布的经营规模。",
+          "sourceName": "Databricks",
+          "sourceUrl": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year",
+          "sourceDateLabel": "2026-12-16",
+          "company": "Databricks",
+          "topicCluster": "databricks-december-4b-strategic-funding-236b",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Ramp 融资 30 亿美元发展企业支出自动化",
+          "description": "Ramp 宣布以 780 亿美元估值融资 30 亿美元，计划继续投入财务自动化。它已有企业支出平台，新增工具可以沿着账单、审批和报销这些既有入口进入客户流程。",
+          "sourceName": "Ramp",
+          "sourceUrl": "https://ramp.com/blog/ramp-at-78-billion",
+          "sourceDateLabel": "2026-12-16",
+          "company": "Ramp",
+          "topicCluster": "ramp-december-3b-primary-financing",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Ellipsis Health 完成 7000 万美元 B 轮融资",
+          "description": "Ellipsis Health 宣布融资 7000 万美元，计划将 Sage 用于更多出院回访和患者联系场景。持续联络有别于一次性的自动语音通知，仍要能把需要处理的问题转给医护人员。",
+          "sourceName": "Ellipsis Health / Business Wire",
+          "sourceUrl": "https://fwnbc.marketminute.com/article/bizwire-2026-12-17-ellipsis-health-raises-70-million-series-b-to-build-the-ai-clinical-operating-system-for-continuous-care",
+          "sourceDateLabel": "2026-12-17",
+          "company": "Ellipsis Health",
+          "topicCluster": "ellipsis-health-70m-series-b-sage-outreach",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Agent Evaluation · Research Models · Japanese Speech",
+      "items": [
+        {
+          "title": "LangChain 发布评测 Agent 执行过程的 raven-1",
+          "description": "raven-1 可读取包含用户消息与工具调用的长流程日志，并为评测结论指明对应步骤。团队除了知道 Agent 没完成任务，还能回到具体调用检查它在哪里卡住。",
+          "sourceName": "LangChain",
+          "sourceUrl": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+          "sourceDateLabel": "2026-12-16",
+          "company": "LangChain",
+          "topicCluster": "langchain-raven-1-trace-evidence-evaluation",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Perplexity 开放网页调研模型 Hydra 1 Flash 权重",
+          "description": "Hydra 让多个 Agent 并行查找资料、交叉核对来源，Perplexity 同时提供模型权重和运行框架。研究团队可以在同一套题目上比较单个 Agent 和多 Agent 的取舍。",
+          "sourceName": "Perplexity",
+          "sourceUrl": "https://www.perplexity.ai/uk/hub/blog/hydra-multi-agent-rl-for-research",
+          "sourceDateLabel": "2026-12-16",
+          "company": "Perplexity",
+          "topicCluster": "perplexity-open-weight-hydra-1-flash-research",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "DeNA 开放日语语音合成的两步和四步模型",
+          "description": "DeNA 发布 Irodori-TTS 的两步及四步蒸馏版本，减少生成语音所需的计算步骤。部署者可以用同一批日语文本比较延迟和读音准确性，不必只凭生成速度选版本。",
+          "sourceName": "DeNA Engineering",
+          "sourceUrl": "https://engineering.dena.com/blog/2026/12/irodori-tts-pdd-distillation/",
+          "sourceDateLabel": "2026-12-16",
+          "company": "DeNA",
+          "topicCluster": "dena-irodori-tts-two-four-step-distillation",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}
