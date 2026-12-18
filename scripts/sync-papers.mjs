@@ -17,7 +17,7 @@ const config = JSON.parse(fs.readFileSync(configPath, "utf8"));
 const previousManifest = fs.existsSync(manifestPath) ? JSON.parse(fs.readFileSync(manifestPath, "utf8")) : null;
 const now = new Date();
 const nowIso = now.toISOString();
-const userAgent = "AI-Industry-Brief-Paper-Observatory/1.0 (https://github.com/mondaylab/ai-industry-brief)";
+const userAgent = "AI-Industry-Brief-Paper-Observatory/1.0 (https://github.com/ZeroLabOS/zero-one-signals)";
 const categoryArgument = process.argv.find((argument) => argument.startsWith("--categories="));
 const requestedCategories = categoryArgument ? categoryArgument.slice("--categories=".length).split(",").map((item) => item.trim()).filter(Boolean) : null;
 

@@ -12,14 +12,14 @@ description: 创建、初始化并维护可追溯来源的每日行业简报和 
 当用户要求从 GitHub 安装这个 Skill 时，优先使用标准 Skills 安装器：
 
 ```bash
-npx skills add mondaylab/zero-one-signals -y -g
+npx skills add ZeroLabOS/zero-one-signals -y -g
 ```
 
 安装后，如果宿主环境需要重新发现 Skill，提醒用户重启或开启新会话。随后继续完成用户要求的初始化或第一期简报生成。
 
 以下用户话术都应该触发本 Skill：
 
-- `请帮我安装 mondaylab/zero-one-signals 这个行业简报 Skill，并初始化一个行业简报项目。`
+- `请帮我安装 ZeroLabOS/zero-one-signals 这个行业简报 Skill，并初始化一个行业简报项目。`
 - `请用 ai-industry-brief Skill 生成第一期跨境电商简报。`
 - `基于这个 Skill 搭一个出海印尼日报，不要让我手动配。`
 

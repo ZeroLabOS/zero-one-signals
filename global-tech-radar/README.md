@@ -2,7 +2,7 @@
 
 用中文追踪中国与海外的 AI 模型、评测、新产品和技术架构。每条动态附原文、日期、影响和验证条件。
 
-[在线归档](https://mondaylab.github.io/ai-industry-brief/global-tech-radar/) · [Agent 定义](../skills/global-tech-radar/SKILL.md) · [发布流程](../skills/global-tech-radar/references/publish.md)
+[在线归档](https://zerolabos.github.io/zero-one-signals/global-tech-radar/) · [Agent 定义](../skills/global-tech-radar/SKILL.md) · [发布流程](../skills/global-tech-radar/references/publish.md)
 
 在 Codex 加载 Agent 后，可用 `$global-tech-radar` 生成一期。例如「出一期今天的全球技术简报」或「追踪这周长上下文推理的进展，重点看国内模型和独立实测」。Agent 校验本期稿件后默认提交到本仓库，GitHub Pages 从 `main` 发布。
 
