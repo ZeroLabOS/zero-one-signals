@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-19",
+  "weekday": "星期六",
+  "opening": "Inkling 开放实时交互预览，LionsBot 宣布融资 8440 万美元。",
+  "insight": "Adobe 把关闭生成式 AI 的选择交给创作者，PSI Bench 则把助手是否该先询问列入评估。工具越贴近日常工作，何时不执行，也越需要让用户能设定、让团队能检验。",
+  "methodNote": "收录 12 月 16 日至 18 日的 12 条一手信息。Inkling 和 Roblox 属有限预览，Helport 的部署数为公司自报。",
+  "homepage": {
+    "headline": "Inkling 开放实时交互预览，LionsBot 宣布融资 8440 万美元",
+    "summary": "Inkling 开放实时交互预览，Adobe 增设生成式 AI 开关，LionsBot 宣布融资 8440 万美元。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Live Interaction · Game Rendering · Creative Controls"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Enterprise Operations · Financial Servicing · Medical Imaging"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Cleaning Robotics · Legal AI M&A · Search Visibility"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Agent Evaluation · Document Accuracy · Device Standards"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Live Interaction · Game Rendering · Creative Controls",
+      "items": [
+        {
+          "title": "Thinking Machines 开放 Inkling 实时交互网页预览",
+          "description": "Inkling Interaction 可一边接收语音和画面，一边回答并处理后台任务。网页预览先面向美国成年用户，制作的内容仅在当前会话保留。",
+          "sourceName": "Thinking Machines Lab",
+          "sourceUrl": "https://thinkingmachines.ai/news/inkling-interaction/",
+          "sourceDateLabel": "2026-12-17",
+          "company": "Thinking Machines Lab",
+          "topicCluster": "inkling-interaction-public-playground",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Roblox 向部分玩家开放写实画面预览",
+          "description": "Roblox Reality 在部分热门游戏中实时生成写实画面，但仍由原有引擎处理物理和多人规则。首轮仅向美国部分 Roblox Plus 用户开放。",
+          "sourceName": "Roblox",
+          "sourceUrl": "https://about.roblox.com/newsroom/2026/12/inside-roblox-realitys-first-player-preview",
+          "sourceDateLabel": "2026-12-16",
+          "company": "Roblox",
+          "topicCluster": "roblox-reality-player-visual-preview",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Adobe 为 Photoshop 和 Lightroom 增加生成式 AI 开关",
+          "description": "Adobe 在 Photoshop 和 Lightroom 的设置里加入生成式 AI 总开关。需要遵守交付规范的创作者可以关掉相关功能，不必逐个判断工具是否会生成内容。",
+          "sourceName": "Adobe Creative Cloud",
+          "sourceUrl": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+          "sourceDateLabel": "2026-12-16",
+          "company": "Adobe Creative Cloud",
+          "topicCluster": "adobe-creative-cloud-generative-ai-toggle",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Enterprise Operations · Financial Servicing · Medical Imaging",
+      "items": [
+        {
+          "title": "Kyndryl 在内部业务流程试用 SAP 的 AI 助手",
+          "description": "Kyndryl 已在自身运营中采用 SAP Autonomous Enterprise，开始评估嵌入业务应用的助手和 Agent。公司尚未公布收益，当前是用真实流程检验工具。",
+          "sourceName": "Kyndryl / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/kyndryl-accelerates-agentic-ai-innovation-with-the-autonomous-enterprise-302971006.html",
+          "sourceDateLabel": "2026-12-17",
+          "company": "Kyndryl",
+          "topicCluster": "kyndryl-sap-autonomous-enterprise-adoption",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Helport AI 披露东南亚金融科技客户部署",
+          "description": "Helport AI 称，一家未具名的东南亚金融科技客户已上线超过 300 个 Agent 单元，用来联系借款人和跟进还款。这里披露的是部署规模，不是回款成效。",
+          "sourceName": "Helport AI / GlobeNewswire",
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/12/17/3424084/0/en/helport-ai-deploys-over-300-autonomous-ai-workforce-units-for-southeast-asian-fintech-customer.html",
+          "sourceDateLabel": "2026-12-17",
+          "company": "Helport AI",
+          "topicCluster": "helport-southeast-asia-fintech-live-deployment",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Subtle Medical 的两款影像工具获准在巴西销售",
+          "description": "Subtle Medical 称，两款处理 PET 和 MRI 影像的软件获得巴西监管机构批准，现已可在当地销售。此次公告确认的是产品准入，不是当地医院的实际使用率。",
+          "sourceName": "Subtle Medical / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/subtle-medical-expands-ai-imaging-portfolio-in-brazil-with-anvisa-approval-of-subtlehdpet-and-subtlesynth-302970437.html",
+          "sourceDateLabel": "2026-12-17",
+          "company": "Subtle Medical",
+          "topicCluster": "subtle-medical-brazil-anvisa-imaging-availability",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Cleaning Robotics · Legal AI M&A · Search Visibility",
+      "items": [
+        {
+          "title": "LionsBot 宣布融资 8440 万美元扩充清洁机器人产品线",
+          "description": "新加坡清洁机器人公司 LionsBot 获 Freudenberg 支持，宣布 8440 万美元 B2 轮融资。公司计划扩充自主清洁设备产品线，覆盖更多商用场所。",
+          "sourceName": "LionsBot",
+          "sourceUrl": "https://www.lionsbot.com/de/news/series-b2-freudenberg-2026",
+          "sourceDateLabel": "2026-12-18",
+          "company": "LionsBot",
+          "topicCluster": "lionsbot-series-b2-freudenberg",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Wolters Kluwer 完成对法律 AI 公司 Zeno 的收购",
+          "description": "Wolters Kluwer 以首付 2000 万欧元完成收购，另有最高 1000 万欧元取决于业绩。它计划把 Zeno 的法律检索能力整合进 Libra 工作台。",
+          "sourceName": "Wolters Kluwer / 公司公告",
+          "sourceUrl": "https://via.ritzau.dk/files/90446/15361225/647707/en#page=1",
+          "sourceDateLabel": "2026-12-18",
+          "company": "Wolters Kluwer",
+          "topicCluster": "wolters-kluwer-zeno-libra-acquisition",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "KIME 融资 580 万欧元发展 AI 搜索监测",
+          "description": "丹麦公司 KIME 宣布完成由 Seed Capital 领投的种子轮。它面向品牌和代理商跟踪企业在 AI 搜索回答中的表现，把监测范围从搜索结果页扩展到了助手答案。",
+          "sourceName": "KIME",
+          "sourceUrl": "https://kime.ai/dk/seed-round",
+          "sourceDateLabel": "2026-12-17",
+          "company": "KIME",
+          "topicCluster": "kime-58m-eur-seed-ai-search",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Agent Evaluation · Document Accuracy · Device Standards",
+      "items": [
+        {
+          "title": "Scale Labs 发布评估个人助手长期任务的 PSI Bench",
+          "description": "PSI Bench 把任务放在模拟的邮箱、日历等环境里，检查助手能不能根据上下文完成跨天事项。它评估的不只是一轮回答，还包括什么时候应该先向用户确认。",
+          "sourceName": "Scale Labs",
+          "sourceUrl": "https://labs.scale.com/blog/psi-bench",
+          "sourceDateLabel": "2026-12-17",
+          "company": "Scale Labs",
+          "topicCluster": "scale-psi-bench-long-horizon-personal-assistants",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Pulse 开放用企业自有文件验证识别准确率",
+          "description": "Pulse 的 Evals 开始向客户开放，可以用企业自己的表单或合同检查解析和字段提取结果。团队更换模型或配置后，可以重跑同一组样本来判断有没有退步。",
+          "sourceName": "Pulse / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/pulse-launches-evals-so-enterprises-can-measure-document-ai-accuracy-on-their-own-documents-302970965.html",
+          "sourceDateLabel": "2026-12-17",
+          "company": "Pulse",
+          "topicCluster": "pulse-evals-customer-document-regression",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Arm 公布将模型硬件标准扩展到工业设备",
+          "description": "Arm 与合作方宣布把 MHS 的适用范围扩展到机器人和工业自动化。目标是让不同厂商的设备采用统一接入方式，开放源码仍在计划中。",
+          "sourceName": "Arm Newsroom",
+          "sourceUrl": "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard",
+          "sourceDateLabel": "2026-12-16",
+          "company": "Arm",
+          "topicCluster": "arm-model-hardware-standard-industry-expansion",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}
