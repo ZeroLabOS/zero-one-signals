@@ -29,7 +29,7 @@ Authorization: Bearer <MANUAL_TRIGGER_TOKEN>
 
 ```json
 {
-  "url": "https://mondaylab.github.io/zero-one-signals/reports/2026-week-23.html",
+  "url": "https://zerolabos.github.io/zero-one-signals/reports/2026-week-23.html",
   "title": "The AI Industry Brief 周报 · 2026 W23",
   "label": "AI 行业周报",
   "id": "2026-week-23",
@@ -45,7 +45,7 @@ Authorization: Bearer <MANUAL_TRIGGER_TOKEN>
 
 ## 默认配置
 
-- 站点基址：`https://mondaylab.github.io/zero-one-signals`
+- 站点基址：`https://zerolabos.github.io/zero-one-signals`
 - 时区：`Asia/Shanghai`
 - 周报截图宽度：`1600`；截图使用整页模式，`SCREENSHOT_HEIGHT` 仅作为初始视口高度
 - 默认 Cron：`40 22 * * *`，并在失败后每 30 分钟巡逻一次
@@ -142,7 +142,7 @@ curl -X POST \
   -H "Authorization: Bearer <MANUAL_TRIGGER_TOKEN>" \
   -H "Content-Type: application/json" \
   --data '{
-    "url": "https://mondaylab.github.io/zero-one-signals/reports/2026-week-23.html",
+    "url": "https://zerolabos.github.io/zero-one-signals/reports/2026-week-23.html",
     "title": "The AI Industry Brief 周报 · 2026 W23",
     "id": "2026-week-23"
   }' \

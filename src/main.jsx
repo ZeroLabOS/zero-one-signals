@@ -501,7 +501,7 @@ function App() {
               <Menu size={19} strokeWidth={1.7} />
             </button>
             <ThemePicker theme={theme} onChange={setTheme} />
-            <a className="icon-button" href="https://github.com/mondaylab/ai-industry-brief" target="_blank" rel="noreferrer" aria-label="GitHub" title="GitHub">
+            <a className="icon-button" href="https://github.com/ZeroLabOS/zero-one-signals" target="_blank" rel="noreferrer" aria-label="GitHub" title="GitHub">
               <GitBranch size={18} strokeWidth={1.7} />
             </a>
             <span className="publisher-name">坐标原点研究室</span>

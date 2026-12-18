@@ -1,6 +1,6 @@
 import { briefItemAnchor } from "../../../shared/brief-item-anchor.mjs";
 
-const DEFAULT_SITE_BASE_URL = "https://mondaylab.github.io/zero-one-signals";
+const DEFAULT_SITE_BASE_URL = "https://zerolabos.github.io/zero-one-signals";
 const DEFAULT_TIME_ZONE = "Asia/Shanghai";
 const DEFAULT_SCREENSHOT_WIDTH = 1600;
 const DEFAULT_SCREENSHOT_HEIGHT = 2200;

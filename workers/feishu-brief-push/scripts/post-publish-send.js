@@ -4,7 +4,7 @@ import { execFileSync } from "node:child_process";
 import { parseArgs } from "node:util";
 import { setTimeout as sleep } from "node:timers/promises";
 
-const DEFAULT_SITE = "https://mondaylab.github.io/zero-one-signals";
+const DEFAULT_SITE = "https://zerolabos.github.io/zero-one-signals";
 const DEFAULT_WORKER = "https://ai-industry-brief-feishu-push.zelina-ceo-os.workers.dev";
 const WORKFLOW = "feishu-brief-push.yml";
 
@@ -64,7 +64,7 @@ async function main() {
   await waitForIssue(site, date);
 
   if (!token) {
-    const repo = process.env.GH_REPO || "mondaylab/zero-one-signals";
+    const repo = process.env.GH_REPO || "ZeroLabOS/zero-one-signals";
     const args = ["workflow", "run", WORKFLOW, "--repo", repo, "--ref", "main", "-f", `date=${date}`];
     if (values.force) args.push("-f", "force=true");
     if (process.env.FEISHU_PUSH_WORKER_URL) args.push("-f", `worker_url=${process.env.FEISHU_PUSH_WORKER_URL}`);

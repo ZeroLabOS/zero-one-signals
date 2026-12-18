@@ -149,8 +149,8 @@
 
 ## 现有站点
 
-- 仓库：`mondaylab/zero-one-signals`
-- 公开首页：`https://mondaylab.github.io/zero-one-signals/`
+- 仓库：`ZeroLabOS/zero-one-signals`
+- 公开首页：`https://zerolabos.github.io/zero-one-signals/`
 - 发布方式：从 `main` 分支通过 GitHub Pages 发布。
 
 ## 发布门槛
