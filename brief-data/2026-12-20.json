@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-20",
+  "weekday": "星期日",
+  "opening": "Comfy Cloud 开放并行工作流，Truecaller 签约收购通话助手。",
+  "insight": "ChatGPT 的营销插件开始复用品牌指南，Unity Ontology 让不同助手共享公司对指标的定义。企业接入更多 AI 工具时，值得先统一这类资料和口径，否则每多一个工具，就多一个需要单独维护的版本。",
+  "methodNote": "收录 12 月 15 日至 18 日的 12 条动态。Truecaller 为签约，阿提哈德为备忘录，Mistral 两款模型为预览。",
+  "homepage": {
+    "headline": "Comfy Cloud 开放并行工作流，Truecaller 签约收购通话助手",
+    "summary": "Comfy Cloud 开放工作流并行运行，ChatGPT 推出营销插件，Truecaller 签约收购通话助手开发商。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Marketing Workflows · Parallel Creation · Native Apps"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Airline Data · Clinical References · Workforce Learning"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Call Assistants · Software Maintenance · Ad Operations"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Open Weights · Domain Adaptation · Business Semantics"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Marketing Workflows · Parallel Creation · Native Apps",
+      "items": [
+        {
+          "title": "OpenAI 为 ChatGPT 推出营销插件",
+          "description": "营销插件可从团队已有工具读取客户研究、品牌规范和历史活动，辅助策划、制作和复盘。对小团队来说，生成初稿时不必每次重新整理同一套品牌资料。",
+          "sourceName": "OpenAI",
+          "sourceUrl": "https://openai.com/index/market-beyond-your-means/",
+          "sourceDateLabel": "2026-12-18",
+          "company": "OpenAI",
+          "topicCluster": "chatgpt-marketing-plugin-brand-context",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Comfy Cloud 开放工作流并行运行",
+          "description": "Comfy Cloud 允许用户按套餐上限并行执行多个工作流，最高可同时运行 25 个任务。团队可以并排试不同的图像或视频方案，不必等长任务结束再开始下一次。",
+          "sourceName": "Comfy",
+          "sourceUrl": "https://blog.comfy.org/p/turbocharge-creation-on-comfy-cloud",
+          "sourceDateLabel": "2026-12-18",
+          "company": "Comfy",
+          "topicCluster": "comfy-cloud-parallel-workflow-runs",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Lovable 开始支持生成原生手机应用",
+          "description": "Lovable 可通过对话生成 iOS 和 Android 应用，开发者可以在云端或真机预览。生成的应用还能提交到两大商店，但仍要走平台自己的审核流程。",
+          "sourceName": "Lovable",
+          "sourceUrl": "https://lovable.dev/en/blog/native-mobile-apps-in-lovable",
+          "sourceDateLabel": "2026-12-17",
+          "company": "Lovable",
+          "topicCluster": "lovable-native-mobile-application-builder",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Airline Data · Clinical References · Workforce Learning",
+      "items": [
+        {
+          "title": "阿提哈德航空签署扩大数据与 AI 应用的备忘录",
+          "description": "阿提哈德航空与 Databricks 签署备忘录，计划把原有财务合作扩展到航司更多业务，并将数据汇入统一平台。协议确立的是扩展方向，尚非全线部署。",
+          "sourceName": "Etihad Airways",
+          "sourceUrl": "https://www.etihad.com/en/news/etihad-airways-and-databricks-sign-mou-to-accelerate-ai-and-data-transformation-across-the-airline1",
+          "sourceDateLabel": "2026-12-15",
+          "company": "Etihad Airways",
+          "topicCluster": "etihad-databricks-airline-data-mou",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Doximity 为 Ask 接入更多医学期刊内容",
+          "description": "Doximity 扩大与威科集团合作，将更多医学期刊纳入 Ask，并启动 UpToDate Expert AI 试用。医生可在同一入口接触更多资料，但这不是诊断成效的证明。",
+          "sourceName": "Doximity / Business Wire",
+          "sourceUrl": "https://markets.ft.markitdigital.com/data/announce/detail?dockey=600-202612180600BIZWIRE_USPRX____20261218_BW212809-1",
+          "sourceDateLabel": "2026-12-18",
+          "company": "Doximity",
+          "topicCluster": "doximity-ask-journals-uptodate-trial",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Starweaver 为 Edflex 扩充法语技术课程",
+          "description": "Starweaver 继在 Edflex 上线英语和西班牙语课程后，开始制作逾 30 门课程的法语版本，覆盖应用 AI 等领域。企业培训可沿用现有学习平台，不必为语言另建入口。",
+          "sourceName": "Starweaver / EIN Presswire",
+          "sourceUrl": "https://www.modernfinanceonline.com/article/963181225-starweaver-expands-edflex-partnership-through-localizations-of-its-applied-ai-programs",
+          "sourceDateLabel": "2026-12-18",
+          "company": "Starweaver",
+          "topicCluster": "starweaver-edflex-french-course-localization",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Call Assistants · Software Maintenance · Ad Operations",
+      "items": [
+        {
+          "title": "Truecaller 签约收购通话助手开发商 TaskGenie",
+          "description": "Truecaller 签署协议，拟收购印度通话助手 hiRobin 的开发商 TaskGenie 全部股份。交易意在把来电识别扩展到代接和整理通话，签约不等于已交割。",
+          "sourceName": "Truecaller",
+          "sourceUrl": "https://corporate.truecaller.com/newsroom/press-release/truecaller-enters-into-an-agreement-to-acquire-taskgenie-pvt.-ltd-%2F-hirobin%2C-the-personal-ai-agent-for-your-calls?id=CD02231408967731",
+          "sourceDateLabel": "2026-12-18",
+          "company": "Truecaller",
+          "topicCluster": "truecaller-taskgenie-hirobin-acquisition-agreement",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "XIOS/3 披露 1200 万欧元资金支持",
+          "description": "瑞典 XIOS/3 披露获得天使投资人和家族办公室支持，资金用于研发和专利工作。公司关注生成应用之后怎么维护，而不只比谁能更快做出第一个版本。",
+          "sourceName": "Tech.eu / XIOS/3",
+          "sourceUrl": "https://tech.eu/2026/12/18/swedens-xios3-discloses-eur12m-backing-to-make-ai-generated-apps-easier-to-maintain/",
+          "sourceDateLabel": "2026-12-18",
+          "company": "XIOS/3",
+          "topicCluster": "xios3-12m-eur-maintainable-apps",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Copley 融资 500 万美元推进电商广告自动化",
+          "description": "Copley 宣布完成由 Flybridge 领投的种子轮，同步任命 Lou Orfanos 为首席执行官。公司把广告素材分析和活动执行放进同一工具，面向电商团队。",
+          "sourceName": "Asymmetric Capital Partners",
+          "sourceUrl": "https://www.acp.vc/post/copley-raises-5m-as-lou-orfanos-takes-the-helm",
+          "sourceDateLabel": "2026-12-16",
+          "company": "Copley",
+          "topicCluster": "copley-5m-seed-ad-operations",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Open Weights · Domain Adaptation · Business Semantics",
+      "items": [
+        {
+          "title": "Mistral 开放 Mistral 5 Nano 和 Flash 预览权重",
+          "description": "Mistral 发布两个不同规模的预览模型，开发者可以按硬件预算和任务复杂度选择。两款均可下载权重，但许可有适用条件，不等同于无限制开源。",
+          "sourceName": "Mistral AI",
+          "sourceUrl": "https://mistral.ai/news/mistral-5/",
+          "sourceDateLabel": "2026-12-17",
+          "company": "Mistral AI",
+          "topicCluster": "mistral-5-nano-flash-preview-weights",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Google Research 公布领域模型适配研究原型",
+          "description": "Model Specializer 用 Agent 编排数据检查、提示优化与微调，帮助领域专家比较不同适配方案。它仍是研究原型，不代表企业可以直接启用的通用服务。",
+          "sourceName": "Google Research",
+          "sourceUrl": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+          "sourceDateLabel": "2026-12-18",
+          "company": "Google Research",
+          "topicCluster": "google-model-specializer-llm-prototyping",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Databricks 宣布开放 Unity Ontology 的源码",
+          "description": "Databricks 将 Unity Ontology 纳入 Unity Catalog 开源项目，让不同助手能复用企业的业务术语和指标口径。这样同一个指标不用在每个 Agent 里重新解释。",
+          "sourceName": "Databricks",
+          "sourceUrl": "https://www.databricks.com/company/newsroom/press-releases/databricks-introduces-unity-ontology-open-governed-context-every",
+          "sourceDateLabel": "2026-12-16",
+          "company": "Databricks",
+          "topicCluster": "databricks-unity-ontology-open-source",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}
