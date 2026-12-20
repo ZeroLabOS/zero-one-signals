@@ -1,10 +1,26 @@
 {
   "publication": "The AI Industry Brief",
   "publisher": "坐标原点研究室",
-  "generatedAt": "2026-12-19T22:04:08.093Z",
-  "latest": "2026-12-20",
-  "issueCount": 182,
+  "generatedAt": "2026-12-20T22:02:29.985Z",
+  "latest": "2026-12-21",
+  "issueCount": 183,
   "issues": [
+    {
+      "date": "2026-12-21",
+      "weekday": "星期一",
+      "headline": "Dume 把文件预览放进对话，Savitar 获 4500 万美元投资",
+      "summary": "Dume 加入对话内文件预览，Savitar 获 4500 万美元投资，Andon Labs 更新自动售货经营评测。",
+      "opening": "Dume 把文件预览放进对话，Savitar 获 4500 万美元投资。",
+      "sections": [
+        "AI 产品前线",
+        "AI 行业现场",
+        "AI 资本与牌局",
+        "AI 能力底座"
+      ],
+      "itemCount": 12,
+      "dataUrl": "brief-data/2026-12-21.json",
+      "legacyUrl": "briefs/2026-12-21.html"
+    },
     {
       "date": "2026-12-20",
       "weekday": "星期日",

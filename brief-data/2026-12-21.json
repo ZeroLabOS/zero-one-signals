@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-21",
+  "weekday": "星期一",
+  "opening": "Dume 把文件预览放进对话，Savitar 获 4500 万美元投资。",
+  "insight": "家乐福的门店试点和 Andon Labs 的双 Agent 评测都把任务放回了有约束的环境。评估工具不能只看能否完成一条指令，还要看它何时提醒人、能否交接，以及出了问题谁能发现。",
+  "methodNote": "收录 12 月 16 日至 19 日的 12 条动态。家乐福的部署数由供应商披露；Aikido 为原型示范，Andon Labs 为模拟评测。",
+  "homepage": {
+    "headline": "Dume 把文件预览放进对话，Savitar 获 4500 万美元投资",
+    "summary": "Dume 加入对话内文件预览，Savitar 获 4500 万美元投资，Andon Labs 更新自动售货经营评测。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "File Previews · Audio Learning · Engineering Workspaces"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Retail Operations · In-car Chips · Offshore Compute"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Utility Software · School Management · Data Center Finance"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "High-volume Inference · Local Models · Business Simulation"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "File Previews · Audio Learning · Engineering Workspaces",
+      "items": [
+        {
+          "title": "Dume 在对话里加入生成文件预览",
+          "description": "Dume 更新桌面端和网页版，生成的图片、音频或文档可在对话内预览。用户检查一份输出时，不必先下载并切换到另一个应用。",
+          "sourceName": "Dume",
+          "sourceUrl": "https://www.dume.ai/whats-new",
+          "sourceDateLabel": "2026-12-19",
+          "company": "Dume",
+          "topicCluster": "dume-cowork-v41-inline-file-previews",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Google 为 Gemini Notebook 测试沉浸式音频概览",
+          "description": "新音频格式可为资料解读加入音乐、音效和不同说话人，原有简短版和深度版仍保留。功能会逐步开放，读者可以继续选更适合自己复习节奏的版本。",
+          "sourceName": "Google",
+          "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+          "sourceDateLabel": "2026-12-16",
+          "company": "Google",
+          "topicCluster": "gemini-notebook-immersive-audio-overviews-beta",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Perplexity 开放面向工程团队的编码工作区",
+          "description": "Perplexity for Engineering 把编码助手带到 Mac 应用和命令行。开发者在同一任务中可以换模型继续工作，不用把代码库背景和前文重新交代一遍。",
+          "sourceName": "Perplexity",
+          "sourceUrl": "https://www.perplexity.ai/ca/hub/blog/intelligence-architecture",
+          "sourceDateLabel": "2026-12-17",
+          "company": "Perplexity",
+          "topicCluster": "perplexity-engineering-multimodel-workspace",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Retail Operations · In-car Chips · Offshore Compute",
+      "items": [
+        {
+          "title": "家乐福以色列特许经营商试点门店视频分析",
+          "description": "Lumana 称，家乐福当地特许经营商已在逾 80 家门店部署其视频分析平台，日常运营提醒先在部分门店试点。平台部署范围不等于新功能的使用范围。",
+          "sourceName": "Lumana / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/il/news-releases/lumana-brings-real-time-ai-video-intelligence-to-physical-retail-with-nvidia-technologies-302969211.html",
+          "sourceDateLabel": "2026-12-16",
+          "company": "Carrefour Israel",
+          "topicCluster": "carrefour-israel-lumana-store-operations-pilot",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "地平线确认星空 6P 在奇瑞车型量产搭载",
+          "description": "地平线披露，集成座舱和驾驶辅助计算的星空 6P 已在奇瑞风云 T9L 量产搭载。该消息确认了芯片配套进展，不等于新软件已向车主交付。",
+          "sourceName": "SDV Sector / 地平线发布",
+          "sourceUrl": "https://sdvsector.com/news/2026-12-18-horizon-kkclaw-agent-os-chery-fengyun-t9l-starry-6p",
+          "sourceDateLabel": "2026-12-18",
+          "company": "Horizon Robotics",
+          "topicCluster": "horizon-starry-6p-chery-production",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Aikido 推进挪威海上风电算力原型试验",
+          "description": "美联社报道，Aikido 已在美国建成浮式数据中心原型，将在挪威近海测试接入海上风电。它目前仍是示范项目，重点是验证供电和平台能否在海上协同运行。",
+          "sourceName": "Associated Press",
+          "sourceUrl": "https://apnews.com/article/890be6683b01f580bd3e483c4ff93b82",
+          "sourceDateLabel": "2026-12-18",
+          "company": "Aikido Technologies",
+          "topicCluster": "aikido-norway-offshore-wind-compute-prototype",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Utility Software · School Management · Data Center Finance",
+      "items": [
+        {
+          "title": "Savitar 获 4500 万美元投资拓展公用事业软件",
+          "description": "Savitar 宣布获得 RMB Capitalworks 投资，将在美国和中东拓展业务，并扩大印度的工程团队。它面向能源与公用事业客户，资金同时覆盖产品开发和市场扩张。",
+          "sourceName": "Savitar Enterprises / GlobeNewswire",
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/12/18/3424367/0/en/savitar-enterprises-announces-us-45-million-investment-from-rmb-capitalworks-to-scale-its-ai-native-operating-system-for-energy-and-utilities.html",
+          "sourceDateLabel": "2026-12-18",
+          "company": "Savitar Enterprises",
+          "topicCluster": "savitar-45m-utility-software-expansion",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Kira 宣布 3500 万美元 B 轮融资",
+          "description": "Kira 公布由 NEA 和 Solari Capital 领投的新一轮融资，将扩充面向学校的团队和产品。它卖给学校的是教学及评估系统，而不只是供学生使用的聊天助手。",
+          "sourceName": "Kira / Business Wire",
+          "sourceUrl": "https://finance.yahoo.com/technology/ai/articles/kira-raises-35m-funding-series-150000551.html",
+          "sourceDateLabel": "2026-12-17",
+          "company": "Kira",
+          "topicCluster": "kira-35m-education-series-b",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Khazna 为阿联酋两座数据中心落实融资额度",
+          "description": "Khazna 达成合计最高 49 亿迪拉姆的两笔融资安排，对应阿治曼和阿布扎比的项目。资金按项目安排，有助于让融资和各机房的建设进度对应。",
+          "sourceName": "Khazna Data Centers",
+          "sourceUrl": "https://khaznadatacenters.com/press-release/khazna-closes-up-to-aed-4-9-billion-financing-to-advance-uae-ai-infrastructure/",
+          "sourceDateLabel": "2026-12-17",
+          "company": "Khazna",
+          "topicCluster": "khazna-4-9b-aed-project-financing",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "High-volume Inference · Local Models · Business Simulation",
+      "items": [
+        {
+          "title": "Google 发布面向高频任务的 Gemini Helium",
+          "description": "Helium 开始在 Gemini API 和 AI Studio 等入口推出，面向高请求量和并行子任务。团队评估它时可分别比较响应速度和任务完成质量，不必只看单个综合分。",
+          "sourceName": "Google",
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "sourceDateLabel": "2026-12-18",
+          "company": "Google",
+          "topicCluster": "gemini-helium-high-volume-inference-release",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Meta 开放本地模型 Muse Glimmer 1.5 权重",
+          "description": "Meta 以 Apache 2.0 许可发布 Muse Glimmer 1.5，并提供全精度和量化版本。开发者能在设备上比较不同版本的内存占用和输出质量，再决定是否采用。",
+          "sourceName": "Meta Research",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDateLabel": "2026-12-18",
+          "company": "Meta",
+          "topicCluster": "meta-muse-glimmer-1-5-local-weights",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Andon Labs 发布自动售货经营评测第三版",
+          "description": "Vending-Bench 3 让两名 Agent 共同经营一年的模拟售货业务，并以期末企业价值评分。相比单轮测试，它能同时观察长期计划和任务分工，但不代表真实盈利能力。",
+          "sourceName": "Andon Labs",
+          "sourceUrl": "https://andonlabs.com/evals/vending-bench-3",
+          "sourceDateLabel": "2026-12-19",
+          "company": "Andon Labs",
+          "topicCluster": "andon-vending-bench-3-team-business-simulation",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}
