@@ -1,10 +1,26 @@
 {
   "publication": "The AI Industry Brief",
   "publisher": "坐标原点研究室",
-  "generatedAt": "2026-12-20T22:02:29.985Z",
-  "latest": "2026-12-21",
-  "issueCount": 183,
+  "generatedAt": "2026-12-21T22:03:30.701Z",
+  "latest": "2026-12-22",
+  "issueCount": 184,
   "issues": [
+    {
+      "date": "2026-12-22",
+      "weekday": "星期二",
+      "headline": "Tesco Express 铺开清洁机器人，亚马逊签 20 年供电协议",
+      "summary": "Tesco Express 铺开清洁机器人，亚马逊签署长期供电协议，Google Cloud 开源代码索引工具。",
+      "opening": "Tesco Express 铺开清洁机器人，亚马逊签 20 年供电协议。",
+      "sections": [
+        "AI 产品前线",
+        "AI 行业现场",
+        "AI 资本与牌局",
+        "AI 能力底座"
+      ],
+      "itemCount": 12,
+      "dataUrl": "brief-data/2026-12-22.json",
+      "legacyUrl": "briefs/2026-12-22.html"
+    },
     {
       "date": "2026-12-21",
       "weekday": "星期一",

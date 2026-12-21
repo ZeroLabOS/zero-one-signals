@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-22",
+  "weekday": "星期二",
+  "opening": "Tesco Express 铺开清洁机器人，亚马逊签 20 年供电协议。",
+  "insight": "罗利机房保留原有楼宇系统，VELO 则让旧项目先从原仓库进入试迁移。两件事都说明，企业采用新工具时，先接上原有系统并验证结果，往往比一次性替换更容易推进。",
+  "methodNote": "收录 12 月 15 日至 21 日的 12 条动态。Tesco 数字为铺开范围，SpannerCG 节省幅度来自厂商测试，Opus 限制面向后续版本。",
+  "homepage": {
+    "headline": "Tesco Express 铺开清洁机器人，亚马逊签 20 年供电协议",
+    "summary": "Tesco Express 铺开清洁机器人，亚马逊签署长期供电协议，Google Cloud 开源代码索引工具。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Video Editing · Group Assistants · Workplace Access"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Store Cleaning · Data Center Monitoring · Dental Operations"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Power Procurement · Consumer Modeling · Imaging Operations"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Repository Indexing · Legacy Builds · Research Safeguards"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Video Editing · Group Assistants · Workplace Access",
+      "items": [
+        {
+          "title": "Descript 加入视频扩画与局部替换工具",
+          "description": "Descript 可按画布比例补齐镜头边缘，也可移除或替换画面内指定对象。制作团队能先修复部分构图问题，再决定哪些镜头仍需补拍。",
+          "sourceName": "Descript",
+          "sourceUrl": "https://www.descript.com/blog/article/descript-updates-dec-2026",
+          "sourceDateLabel": "2026-12-16",
+          "company": "Descript",
+          "topicCluster": "descript-expand-frame-erase-replace-dec2026",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "明日新程发布多角色助手小团子",
+          "description": "明日新程推出小团子，用户可让不同角色在同一任务里提供各自的建议。安卓版已上架，iOS 版仍待推出，首批读者可先体验多角色的讨论方式。",
+          "sourceName": "新浪科技 / 明日新程发布会",
+          "sourceUrl": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkeqcuf1282732.shtml",
+          "sourceDateLabel": "2026-12-18",
+          "company": "Nextie",
+          "topicCluster": "nextie-xiaotuanzi-multi-role-android-launch",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Google 让 Workspace 团队用工作账号进入 Antigravity",
+          "description": "符合条件的 Workspace 团队可用工作账号进入 Antigravity，管理员能在原有控制台管理权限和套餐。开发者不再需要为了接入工具额外切到个人账号。",
+          "sourceName": "Google Workspace Updates",
+          "sourceUrl": "https://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html",
+          "sourceDateLabel": "2026-12-15",
+          "company": "Google",
+          "topicCluster": "google-antigravity-workspace-admin-access",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Store Cleaning · Data Center Monitoring · Dental Operations",
+      "items": [
+        {
+          "title": "Gausium 向 Tesco Express 门店铺开清洁机器人",
+          "description": "Gausium 与英国合作伙伴 ICE 宣布向 1300 家 Tesco Express 门店铺开 Mira。数字指本轮覆盖规模，不表示每家门店已完成部署。",
+          "sourceName": "Gausium / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/gausium-mira-cleaning-robots-roll-out-across-1-300-tesco-express-stores-302972604.html",
+          "sourceDateLabel": "2026-12-21",
+          "company": "Gausium",
+          "topicCluster": "gausium-tesco-express-1300-cleaning-rollout",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "American Tower 在罗利机房整合设备监控",
+          "description": "Aravolta 称，罗利边缘数据中心三天内接入逾 150 项供电、制冷和电气设备。现场没有替换原楼宇管理系统，运营团队可先从统一视图发现问题。",
+          "sourceName": "Aravolta / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/aravolta-enables-american-tower-to-achieve-full-data-center-visibility-in-just-three-days-302972368.html",
+          "sourceDateLabel": "2026-12-21",
+          "company": "American Tower",
+          "topicCluster": "american-tower-raleigh-infrastructure-monitoring",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Oryx 为牙科诊所上线经营数据问答",
+          "description": "Oryx 在诊所管理软件内推出 Ori IQ，让团队用自然语言查询日常经营数据。配套语音前台仍在测试，因此经营问答和电话预约并未同时全面开放。",
+          "sourceName": "Oryx Dental Software / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/oryx-dental-software-expands-ai-powered-platform-with-ori-iq-and-ai-voice-receptionist-302970799.html",
+          "sourceDateLabel": "2026-12-17",
+          "company": "Oryx Dental Software",
+          "topicCluster": "oryx-ori-iq-dental-operations-qa",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Power Procurement · Consumer Modeling · Imaging Operations",
+      "items": [
+        {
+          "title": "亚马逊与 Vistra 签署 20 年供电协议",
+          "description": "Vistra 将从现有的 Beaver Valley 电站向亚马逊提供合计 1872 兆瓦供电及相关权益。协议从 2027 年起逐步生效，与仍在论证的新建项目是两回事。",
+          "sourceName": "Vistra / SEC 8-K",
+          "sourceUrl": "https://investor.vistracorp.com/sec-filings/all-sec-filings/content/0001140361-26-048913/ef20088225_8k.htm",
+          "sourceDateLabel": "2026-12-21",
+          "company": "Amazon",
+          "topicCluster": "amazon-vistra-beaver-valley-power-purchase",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "DALPHA 宣布获 470 亿韩元 A 轮融资",
+          "description": "韩国 DALPHA 计划将新资金用于招聘研究人员并开发消费者行为模型。产品方向是帮企业比较定价和营销方案，但能否预测真实消费仍需验证。",
+          "sourceName": "电子新闻 / DALPHA",
+          "sourceUrl": "https://www.etnews.com/20261221000383",
+          "sourceDateLabel": "2026-12-21",
+          "company": "DALPHA",
+          "topicCluster": "dalpha-47bn-krw-series-a-behavior-modeling",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Quantivly 融资 750 万美元扩展影像运营工具",
+          "description": "Quantivly 公布由 Health Enterprise Partners 领投的 A 轮，拟扩充产品和客户团队。它关注影像科设备运行与排程，融资用途不同于开发诊断模型。",
+          "sourceName": "Quantivly / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/quantivly-raises-7-5-million-series-a-to-increase-access-to-medical-imaging-302972744.html",
+          "sourceDateLabel": "2026-12-21",
+          "company": "Quantivly",
+          "topicCluster": "quantivly-75m-series-a-imaging-operations",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Repository Indexing · Legacy Builds · Research Safeguards",
+      "items": [
+        {
+          "title": "Google Cloud 开源代码图索引工具 SpannerCG",
+          "description": "SpannerCG 让编码 Agent 查询代码定义和依赖，减少逐个文件搜索。Google 在自测中报告最高节省一半 token，但收益取决于仓库和任务。",
+          "sourceName": "Google Cloud",
+          "sourceUrl": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "sourceDateLabel": "2026-12-19",
+          "company": "Google Cloud",
+          "topicCluster": "google-spannercg-code-graph-indexer",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "GAPVelocity 为 VELO 加入 GitHub 导入",
+          "description": "VELO 12.15 可从 GitHub 导入待迁移的项目，并改进旧版 Visual Basic 转换后的构建。团队可用原有仓库跑试迁移，把需要手工修复的问题提前找出来。",
+          "sourceName": "GAPVelocity AI / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/gapvelocity-ai-adds-github-import-and-cleaner-vb6-builds-to-velo-modernization-platform-302972777.html",
+          "sourceDateLabel": "2026-12-21",
+          "company": "GAPVelocity AI",
+          "topicCluster": "gapvelocity-velo-1215-legacy-builds",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Anthropic 公布下一版 Opus 的预训练研究限制",
+          "description": "Anthropic 计划让下一版 Opus 拦截部分涉及大模型预训练的研究请求，并让限制对用户可见。此举会改变研究者可使用的工具范围，不代表现版都已采用同样规则。",
+          "sourceName": "Anthropic",
+          "sourceUrl": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "sourceDateLabel": "2026-12-18",
+          "company": "Anthropic",
+          "topicCluster": "anthropic-next-opus-pretraining-research-safeguards",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}
