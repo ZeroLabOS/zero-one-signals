@@ -546,6 +546,15 @@ async function uploadFeishuImage({ tenantAccessToken, filename, imageBytes }) {
 
 
 function buildBriefTextCard({ detailUrl, date, sections }) {
+  const modelSectionName = "AI 模型底座";
+  const cardSections = sections.map(({ name, items }, readerIndex) => ({
+    name: name.trim() === "AI 能力底座" ? modelSectionName : name.trim(),
+    items,
+    readerIndex,
+  }));
+  const modelIndex = cardSections.findIndex(({ name }) => name === modelSectionName);
+  if (modelIndex > 0) cardSections.unshift(...cardSections.splice(modelIndex, 1));
+
   return {
     schema: "2.0",
     config: {
@@ -576,7 +585,7 @@ function buildBriefTextCard({ detailUrl, date, sections }) {
       padding: "12px",
       vertical_spacing: "12px",
       elements: [
-        ...sections.map((section, index) => buildBriefSection(section, index, detailUrl)),
+        ...cardSections.map((section, index) => buildBriefSection(section, index, detailUrl)),
         {
           tag: "button",
           text: { tag: "plain_text", content: "阅读完整报刊" },
@@ -588,8 +597,8 @@ function buildBriefTextCard({ detailUrl, date, sections }) {
   };
 }
 
-function buildBriefSection(section, sectionIndex, detailUrl) {
-  const number = String(sectionIndex + 1).padStart(2, "0");
+function buildBriefSection({ name, items, readerIndex }, displayIndex, detailUrl) {
+  const number = String(displayIndex + 1).padStart(2, "0");
   return {
     tag: "column_set",
     columns: [
@@ -602,9 +611,9 @@ function buildBriefSection(section, sectionIndex, detailUrl) {
         padding: "12px",
         vertical_spacing: "4px",
         elements: [
-          { tag: "markdown", content: `<text_tag color='blue'>${number}</text_tag> **${briefCardText(section.name)}**` },
-          ...section.items.map((item, itemIndex) => buildBriefItemPanel(
-            item, itemIndex, `${detailUrl}#${briefItemAnchor(sectionIndex, itemIndex)}`,
+          { tag: "markdown", content: `<text_tag color='blue'>${number}</text_tag> **${briefCardText(name)}**` },
+          ...items.map((item, itemIndex) => buildBriefItemPanel(
+            item, itemIndex, `${detailUrl}#${briefItemAnchor(readerIndex, itemIndex)}`,
           )),
         ],
       },
