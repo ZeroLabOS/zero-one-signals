@@ -1,10 +1,26 @@
 {
   "publication": "The AI Industry Brief",
   "publisher": "坐标原点研究室",
-  "generatedAt": "2026-12-21T22:03:30.701Z",
-  "latest": "2026-12-22",
-  "issueCount": 184,
+  "generatedAt": "2026-12-22T22:09:05.039Z",
+  "latest": "2026-12-23",
+  "issueCount": 185,
   "issues": [
+    {
+      "date": "2026-12-23",
+      "weekday": "星期三",
+      "headline": "OpenAI 定向开放 GPT-Ada，Apkudo 融资 1.05 亿美元",
+      "summary": "OpenAI 向伙伴开放 GPT-Ada，Apkudo 融资扩建设备履历平台，Meta 让 Muse 助手协作。",
+      "opening": "OpenAI 定向开放 GPT-Ada，Apkudo 融资 1.05 亿美元。",
+      "sections": [
+        "AI 产品前线",
+        "AI 行业现场",
+        "AI 资本与牌局",
+        "AI 能力底座"
+      ],
+      "itemCount": 12,
+      "dataUrl": "brief-data/2026-12-23.json",
+      "legacyUrl": "briefs/2026-12-23.html"
+    },
     {
       "date": "2026-12-22",
       "weekday": "星期二",

@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-23",
+  "weekday": "星期三",
+  "opening": "OpenAI 定向开放 GPT-Ada，Apkudo 融资 1.05 亿美元。",
+  "insight": "Muse 可以在用户许可下与其他助手协调日程，Instinct 可以推荐亚马逊商品，却不能代替亚马逊结账。两例都显示，跨应用协作先开放的是局部动作，谁能读到资料、谁能最终确认，仍由各自产品把关。",
+  "methodNote": "收录 12 月 17 日至 22 日发布的 12 条动态。区分 Voyager 定向开放与 Claude 5.6 正式发布；本期保留 Claude 的新版本发布，与上一期所述的研究限制不是同一事件。",
+  "homepage": {
+    "headline": "OpenAI 定向开放 GPT-Ada，Apkudo 融资 1.05 亿美元",
+    "summary": "OpenAI 向伙伴开放 GPT-Ada，Apkudo 融资扩建设备履历平台，Meta 让 Muse 助手协作。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Shared Assistants · Shopping Handoffs · Search Trends"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Airline Service · Vehicle Design · Healthcare Analytics"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Device Passports · Physical Sensing · Evidence Search"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Invite-only Models · Model Upgrades · Lip Synchronization"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Shared Assistants · Shopping Handoffs · Search Trends",
+      "items": [
+        {
+          "title": "Meta 推出 Muse Network 让个人助手协作",
+          "description": "Muse 用户可邀请亲友连接各自的助手，协作比对日程、跟进计划，也能共享自建空间。发起者仍可限定共享范围，跨账号协作不必先交出整套个人记录。",
+          "sourceName": "Meta",
+          "sourceUrl": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+          "sourceDateLabel": "2026-12-21",
+          "company": "Meta",
+          "topicCluster": "muse-network-agent-coordination",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "亚马逊把 Alexa 商品推荐接入 Instinct",
+          "description": "美国用户在 iMessage 或 RCS 向 Instinct 询问购物时，可以看到 Alexa 推荐的亚马逊商品。选品从聊天开始，但支付仍回到亚马逊网站或应用。",
+          "sourceName": "Amazon",
+          "sourceUrl": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+          "sourceDateLabel": "2026-12-21",
+          "company": "Amazon",
+          "topicCluster": "amazon-instinct-shopping-recommendations",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Google Analytics 将搜索趋势接入 Ask Advisor",
+          "description": "Google 将 Trends 的搜索热度加入 Analytics 的 Ask Advisor 对话，现面向英语数据资源测试。分析人员可以将自身流量下滑与品类需求变化放在一起判断。",
+          "sourceName": "Google",
+          "sourceUrl": "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/",
+          "sourceDateLabel": "2026-12-21",
+          "company": "Google",
+          "topicCluster": "ask-advisor-google-trends-context",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Airline Service · Vehicle Design · Healthcare Analytics",
+      "items": [
+        {
+          "title": "IndiGo 将 NuPlay 合作扩展到客服与一线运营",
+          "description": "印度航空公司 IndiGo 将与 NuPlay AI 的合作从招聘和入职扩展到客服与一线员工支持。现有案例主要来自人事环节，新场景还要验证交接和响应效果。",
+          "sourceName": "Business Standard",
+          "sourceUrl": "https://www.business-standard.com/amp/industry/aviation/indigo-ventures-invests-nuplay-ai-deploy-artificial-intelligence-across-airline-operations-126122100437_1.html?isa=yes",
+          "sourceDateLabel": "2026-12-21",
+          "company": "IndiGo",
+          "topicCluster": "indigo-nuplay-airline-operations",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "东风奕派与火山引擎签约共研智能座舱",
+          "description": "东风奕派与火山引擎签约，把豆包和云服务纳入整车联合研发，计划明年上半年推出搭载豆包座舱的轿车。合作从车型定义就开始，不只是给现有座舱加对话入口。",
+          "sourceName": "湖北省经济和信息化厅 / 武汉经开区",
+          "sourceUrl": "https://jxt.hubei.gov.cn/bmdt/rdjj/202612/t20261221_6150465.shtml",
+          "sourceDateLabel": "2026-12-20",
+          "company": "东风奕派",
+          "topicCluster": "dongfeng-yipai-volcano-cockpit",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Sharp HealthCare 先统一指标再推进 AI 分析",
+          "description": "Sharp HealthCare 与 WellStack 分阶段整合数据，第一阶段已于秋季上线，后续覆盖收费与医保运营分析。统一指标口径，能减少不同机构让助手回答出不同数字的风险。",
+          "sourceName": "Healthcare Innovation",
+          "sourceUrl": "https://www.hcinnovationgroup.com/analytics-ai/enterprise-data-warehouse-edw/article/55426388/data-assessment-at-sharp-healthcare-identifies-optimization-opportunities",
+          "sourceDateLabel": "2026-12-19",
+          "company": "Sharp HealthCare",
+          "topicCluster": "sharp-wellstack-agentic-analytics-foundation",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Device Passports · Physical Sensing · Evidence Search",
+      "items": [
+        {
+          "title": "Apkudo 融资 1.05 亿美元扩建设备履历平台",
+          "description": "Apkudo 获三菱日联金融集团和 Grotech Ventures 等投资，将扩建设备履历平台和 AI 能力。维修商和回收商可据同一份设备记录判断翻新还是回收。",
+          "sourceName": "Apkudo / PR Newswire / AAP",
+          "sourceUrl": "https://www.aap.com.au/aapreleases/cision20261221ae24925/",
+          "sourceDateLabel": "2026-12-22",
+          "company": "Apkudo",
+          "topicCluster": "apkudo-105m-device-passport",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Farmevo 获 400 万美元扩展农业感知系统",
+          "description": "Farmevo 获 Gutter Capital 种子投资，将研发传感器并扩充团队。它已把图像与激光雷达用于农林调查，下一步要验证同一套方法能否适应更多地形与行业。",
+          "sourceName": "Dawn",
+          "sourceUrl": "https://www.dawn.com/news/2052735/seed-funding",
+          "sourceDateLabel": "2026-12-21",
+          "company": "Farmevo",
+          "topicCluster": "farmevo-seed-aerial-sensing",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "UpGrad 向 Lymph Labs 投资 3.8 亿卢比",
+          "description": "印度教育科技公司 UpGrad 首笔创投投向医疗证据检索平台 Lymph Labs。它希望从课程延伸到专业人士日常工作，但检索工具仍需在真实使用中建立信任。",
+          "sourceName": "Mint",
+          "sourceUrl": "https://www.livemint.com/companies/news/temasekbacked-upgrad-enters-venture-investing-to-add-a-new-growth-engine/amp-11797747816336.html",
+          "sourceDateLabel": "2026-12-21",
+          "company": "UpGrad",
+          "topicCluster": "upgrad-lymph-labs-medical-evidence",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Invite-only Models · Model Upgrades · Lip Synchronization",
+      "items": [
+        {
+          "title": "OpenAI 推出 Voyager 向伙伴开放 GPT-Ada",
+          "description": "OpenAI 通过 Voyager 让部分企业和研究机构提前使用 GPT-Ada，首批用例涵盖软件和工程设计。此次不是普遍上线，发布节奏取决于伙伴试用反馈。",
+          "sourceName": "OpenAI",
+          "sourceUrl": "https://openai.com/index/voyager/",
+          "sourceDateLabel": "2026-12-21",
+          "company": "OpenAI",
+          "topicCluster": "openai-voyager-gpt-ada-partner-access",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6",
+          "description": "Anthropic 推出两款新版 Claude，保持同档输入和输出单价，Opus 更侧重图表理解和空间任务。旧版用户可先用同一批工作样本估算效果与实际用量。",
+          "sourceName": "Anthropic",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDateLabel": "2026-12-21",
+          "company": "Anthropic",
+          "topicCluster": "claude-5-6-dual-public-release",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "ElevenLabs 发布视频口型同步模型",
+          "description": "Eleven Lipsync 让预录视频里正在讲话的人匹配替换音轨，并尽量保留同镜头其他人的表现。配音团队可以用原片制作多语言版本，再检查成片里的同步细节。",
+          "sourceName": "ElevenLabs",
+          "sourceUrl": "https://elevenlabs.io/blog/eleven-lipsync",
+          "sourceDateLabel": "2026-12-17",
+          "company": "ElevenLabs",
+          "topicCluster": "elevenlabs-lipsync-model",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}
