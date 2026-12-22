@@ -77,7 +77,7 @@ function fixture(t, { ready = true, issueDate = date, reject = false, sections =
   };
 }
 
-test("scheduled push sends four stacked sections with individually collapsed items", async (t) => {
+test("scheduled push puts the renamed model section first without changing reader anchors", async (t) => {
   const f = fixture(t);
   assert.equal((await f.scheduled()).deliveryMode, "text_card");
   const [card] = f.cards;
@@ -93,16 +93,24 @@ test("scheduled push sends four stacked sections with individually collapsed ite
     assert.equal(columns.length, 1);
     return columns[0];
   });
-  for (const [index, section] of makeSections().entries()) {
+  const sections = makeSections();
+  const expectedSections = [
+    { readerIndex: 3, name: "AI 模型底座" },
+    { readerIndex: 0, name: "AI 产品前线" },
+    { readerIndex: 1, name: "AI 行业现场" },
+    { readerIndex: 2, name: "AI 资本与牌局" },
+  ];
+  for (const [index, { readerIndex, name }] of expectedSections.entries()) {
+    const section = sections[readerIndex];
     const panel = modules[index];
     assert.equal(panel.padding, "12px");
     assert.ok(card.config.style.color[panel.background_style].light_mode);
     assert.ok(card.config.style.color[panel.background_style].dark_mode);
     const [header, ...items] = panel.elements;
-    assert.equal(header.content, `<text_tag color='blue'>0${index + 1}</text_tag> **${section.name}**`);
+    assert.equal(header.content, `<text_tag color='blue'>0${index + 1}</text_tag> **${name}**`);
     assert.equal(items.length, 3);
     for (const [itemIndex, item] of section.items.entries()) {
-      const url = `${base}/reader.html?date=${date}#brief-item-${index + 1}-${itemIndex + 1}`;
+      const url = `${base}/reader.html?date=${date}#brief-item-${readerIndex + 1}-${itemIndex + 1}`;
       const panel = items[itemIndex];
       assert.equal(panel.tag, "collapsible_panel");
       assert.equal(panel.expanded, false);
@@ -133,6 +141,15 @@ test("scheduled push sends four stacked sections with individually collapsed ite
   }
   assert.equal(f.cards.length, 1);
   assert.equal(f.fetchMock.mock.callCount(), 4);
+});
+
+test("a source section already named AI 模型底座 is also moved to the top", async (t) => {
+  const sections = makeSections();
+  sections[3].name = "AI 模型底座";
+  const f = fixture(t, { sections });
+  assert.equal((await (await f.run()).json()).deliveryMode, "text_card");
+  const [header] = f.cards[0].body.elements[0].columns[0].elements;
+  assert.equal(header.content, "<text_tag color='blue'>01</text_tag> **AI 模型底座**");
 });
 
 test("manual push sends without screenshot credentials and rejects unauthorized or invalid requests", async (t) => {
@@ -178,7 +195,7 @@ test("folded details preserve source dates, escape markup and reject unsafe sour
   sections[0].items[2].sourceUrl = "https://source.example/unnamed";
   const f = fixture(t, { sections });
   assert.equal((await (await f.run()).json()).deliveryMode, "text_card");
-  const [, monthly, undated, unnamed] = f.cards[0].body.elements[0].columns[0].elements;
+  const [, monthly, undated, unnamed] = f.cards[0].body.elements[1].columns[0].elements;
   assert.equal(monthly.header.title.content, "**一个在普通宽度卡片上可能换行的完整长标题 \\[测试\\] &lt;at id=all\\>**");
   assert.doesNotMatch(monthly.header.title.content, /<at|最近官方参考|\n/);
   assert.match(monthly.elements[0].content, /坐标原点研究室.*&lt;script/);
