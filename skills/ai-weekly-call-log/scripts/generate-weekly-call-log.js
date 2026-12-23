@@ -556,7 +556,7 @@ function columnPage(briefs, column, index, weeklyPicks) {
     .column-footer{position:absolute;left:56px;right:56px;bottom:42px;display:flex;align-items:flex-end;justify-content:space-between;color:#68707c;font-size:17px;font-weight:850;z-index:3}
     .column-footer b{color:#111;font-size:20px}
   </style></head><body><main class="poster">
-    <div class="brand">强弱信号<span>AI Industry Brief · weekly picks</span></div>
+    <div class="brand">强弱信号<span>Zero One Signals · weekly picks</span></div>
     <div class="date">${String(index + 1).padStart(2, "0")}<small>${start} · ${end}</small></div>
     <h1 class="column-title">${esc(column.title)}<br><em>${esc(displayCopy(column.headline))}</em></h1>
     <p class="deck">${esc(displayCopy(column.deck))}</p>
@@ -577,7 +577,7 @@ function coverPage(briefs) {
     .incoming{position:absolute;left:56px;bottom:64px;width:390px;font-size:34px;font-weight:950;line-height:1.05;z-index:3}
     .incoming small{display:block;margin-top:10px;color:#6e7480;font-size:18px;font-weight:800;line-height:1.18}
   </style></head><body><main class="poster">
-    <div class="brand">强弱信号<span>AI Industry Brief · weekly signal scan</span></div>
+    <div class="brand">强弱信号<span>Zero One Signals · weekly signal scan</span></div>
     <div class="date">${start}<small>${end} · 2026</small></div>
     <div class="cover-title">强弱<br><span>信号</span></div>
     <div class="range">4 个栏目 · 32 条精选</div>

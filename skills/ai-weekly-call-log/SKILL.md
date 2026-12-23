@@ -1,11 +1,11 @@
 ---
 name: ai-weekly-call-log
-description: Generate and maintain “强弱信号”, The AI Industry Brief weekly 3:4 sticker series from seven daily brief-data JSON files. Use when creating the weekly WeChat/公众号 image carousel, 6-card weekly column posters, realistic signal-object opener/recap cards, lavender brand-anchor cards, or reusable scripts/templates for this repository's weekly visual system.
+description: Generate and maintain “强弱信号”, Zero One Signals weekly 3:4 sticker series from seven daily brief-data JSON files. Use when creating the weekly WeChat/公众号 image carousel, 6-card weekly column posters, realistic signal-object opener/recap cards, lavender brand-anchor cards, or reusable scripts/templates for this repository's weekly visual system.
 ---
 
 # 强弱信号
 
-Create a 6-card weekly sticker carousel for The AI Industry Brief:
+Create a 6-card weekly sticker carousel for Zero One Signals:
 
 1. Lavender realistic signal-object opener
 2. Four column-pick posters generated from seven `brief-data/YYYY-MM-DD.json` files

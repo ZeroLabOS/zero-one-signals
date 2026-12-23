@@ -5,7 +5,7 @@ const DEFAULT_TIME_ZONE = "Asia/Shanghai";
 const DEFAULT_SCREENSHOT_WIDTH = 1600;
 const DEFAULT_SCREENSHOT_HEIGHT = 2200;
 const PRIMARY_CRON = "40 22 * * *";
-const CARD_PUBLISHER = "坐标原点研究室";
+const CARD_PUBLISHER = "坐标原点 ZeroLab";
 
 export default {
   async fetch(request, env, ctx) {
@@ -302,7 +302,7 @@ async function pushReportImage({ env, reportUrl, title, label, reportId, force, 
 
   try {
     const pageMeta = await fetchPageMeta(reportUrl);
-    const headline = title || pageMeta.headline || "The AI Industry Brief 周报";
+    const headline = title || pageMeta.headline || "国际化行业报刊 周报";
     const screenshot = await capturePageScreenshot({
       env,
       url: addQueryParam(reportUrl, "image_push", "weekly-report"),
@@ -480,7 +480,7 @@ async function fetchPageMeta(url) {
   const headline =
     matchText(html, /<h1[^>]*>([\s\S]*?)<\/h1>/i) ||
     matchText(html, /<title[^>]*>([\s\S]*?)<\/title>/i) ||
-    "The AI Industry Brief";
+    "国际化行业报刊";
   return { headline };
 }
 

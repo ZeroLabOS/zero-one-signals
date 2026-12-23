@@ -3,26 +3,27 @@ import { createRoot } from "react-dom/client";
 import {
   ArrowLeft,
   ArrowRight,
-  Check,
   ExternalLink,
   GitBranch,
   Menu,
-  Palette,
   Radio,
   X,
 } from "lucide-react";
+import "@/styles/shadcn.css";
 import "../assets/product-header.css";
 import "./styles.css";
+import { ThemePicker } from "@/components/ThemePicker";
+import { IssueCombobox } from "@/components/IssueCombobox";
 import { BRIEF_ITEM_ANCHOR_PREFIX, briefItemAnchor } from "../shared/brief-item-anchor.mjs";
 
 const themes = [
-  { id: "lilac", name: "Lilac", color: "#D9C7FF" },
-  { id: "cobalt", name: "Cobalt", color: "#B8C8FF" },
-  { id: "glacier", name: "Glacier", color: "#BFE5E7" },
-  { id: "mint", name: "Mint", color: "#C7E3D2" },
-  { id: "rose", name: "Rose", color: "#EEC9DC" },
-  { id: "signal", name: "Signal", color: "#FF6B6B" },
-  { id: "mono", name: "Mono", color: "#C9C9C9" },
+  { id: "lilac", name: "Lilac", label: "淡紫", color: "#D9C7FF" },
+  { id: "cobalt", name: "Cobalt", label: "钴蓝", color: "#B8C8FF" },
+  { id: "glacier", name: "Glacier", label: "冰川青", color: "#BFE5E7" },
+  { id: "mint", name: "Mint", label: "薄荷绿", color: "#C7E3D2" },
+  { id: "rose", name: "Rose", label: "柔玫粉", color: "#EEC9DC" },
+  { id: "signal", name: "Signal", label: "信号红", color: "#FF6B6B" },
+  { id: "mono", name: "Mono", label: "中性灰", color: "#C9C9C9" },
 ];
 
 const themeIds = new Set(themes.map((theme) => theme.id));
@@ -64,70 +65,6 @@ function groupIssues(issues) {
     groups.get(key).push(issue);
     return groups;
   }, new Map());
-}
-
-function ThemePicker({ theme, onChange }) {
-  const [open, setOpen] = useState(false);
-  const rootRef = useRef(null);
-
-  useEffect(() => {
-    function close(event) {
-      if (!rootRef.current?.contains(event.target)) setOpen(false);
-    }
-    function closeOnEscape(event) {
-      if (event.key === "Escape") setOpen(false);
-    }
-    document.addEventListener("pointerdown", close);
-    document.addEventListener("keydown", closeOnEscape);
-    return () => {
-      document.removeEventListener("pointerdown", close);
-      document.removeEventListener("keydown", closeOnEscape);
-    };
-  }, []);
-
-  return (
-    <div className="theme-picker" ref={rootRef}>
-      <button
-        className="icon-button"
-        type="button"
-        aria-label="切换主题"
-        aria-expanded={open}
-        title="切换主题"
-        onClick={() => setOpen((value) => !value)}
-      >
-        <Palette size={18} strokeWidth={1.7} />
-      </button>
-      {open && (
-        <div className="theme-menu" role="menu" aria-label="选择主题">
-          <div className="theme-menu-head">
-            <span>VISUAL THEME</span>
-            <b>{themes.find((item) => item.id === theme)?.name}</b>
-          </div>
-          <div className="theme-grid">
-            {themes.map((item) => (
-              <button
-                key={item.id}
-                type="button"
-                className="theme-swatch"
-                style={{ "--swatch": item.color }}
-                aria-label={`${item.name} ${item.color}`}
-                aria-checked={theme === item.id}
-                role="menuitemradio"
-                title={`${item.name} · ${item.color}`}
-                onClick={() => {
-                  onChange(item.id);
-                  setOpen(false);
-                }}
-              >
-                {theme === item.id && <Check size={14} strokeWidth={2.4} />}
-              </button>
-            ))}
-          </div>
-          <div className="theme-code">{themes.find((item) => item.id === theme)?.color}</div>
-        </div>
-      )}
-    </div>
-  );
 }
 
 function DateIndex({ issues, activeDate, onSelect, open, onClose }) {
@@ -270,10 +207,10 @@ function BriefCanvas({ data, issueNumber, showRadar, radarSnapshot, radarError }
       <header className="issue-masthead">
         <div className="issue-brand">
           <span>DAILY AI INDUSTRY INTELLIGENCE</span>
-          <h1>The AI Industry Brief</h1>
+          <h1>国际化行业报刊</h1>
         </div>
         <div className="issue-publisher">
-          <b>坐标原点研究室</b>
+          <b>坐标原点 ZeroLab</b>
           <span>ISSUE {String(issueNumber).padStart(3, "0")}</span>
         </div>
       </header>
@@ -332,8 +269,8 @@ function BriefCanvas({ data, issueNumber, showRadar, radarSnapshot, radarError }
       </section>
 
       <footer className="issue-footer">
-        <b>坐标原点研究室出品</b>
-        <span>The AI Industry Brief</span>
+        <b>坐标原点 ZeroLab 出品</b>
+        <span>国际化行业报刊</span>
       </footer>
     </main>
   );
@@ -407,7 +344,7 @@ function App() {
         setData(value);
         setError("");
         setLoading(false);
-        document.title = `The AI Industry Brief | ${issueLabel(issue)} | 坐标原点研究室`;
+        document.title = `国际化行业报刊 | ${issueLabel(issue)} | 坐标原点 ZeroLab`;
         const nextParams = new URLSearchParams(window.location.search);
         nextParams.set("date", activeDate);
         if (!captureMode) nextParams.delete("capture");
@@ -480,31 +417,32 @@ function App() {
   }
 
   if (error && !data) {
-    return <div className="fatal-state"><b>The AI Industry Brief</b><p>{error}</p></div>;
+    return <div className="fatal-state"><b>国际化行业报刊</b><p>{error}</p></div>;
   }
 
   return (
     <div className={`site ${captureMode ? "capture-mode" : ""}`}>
       {!captureMode && (
         <header className="product-header reader-product-header">
-          <a className="product-brand" href="./" aria-label="The AI Industry Brief 首页">
+          <a className="product-brand" href="./" aria-label="国际化行业报刊 · Zero One Signals 首页">
             <span className="product-brand-mark"><Radio size={16} strokeWidth={1.8} /></span>
-            <span><b>The AI Industry Brief</b><small>MONDAYLAB EDITORIAL INTELLIGENCE</small></span>
+            <span><b>国际化行业报刊</b><small>坐标原点 ZeroLab · Zero One Signals</small></span>
           </a>
           <nav className="product-global-nav" aria-label="产品主导航">
             <a href="./">首页</a>
             <a className="is-active" href="reader.html" aria-current="page">今日简报</a>
             <a href="papers.html">论文观察室</a>
+            <a href="global-tech-radar/">全球技术视野</a>
           </nav>
           <div className="header-actions">
             <button className="icon-button archive-toggle" type="button" aria-label="打开往期" title="打开往期" onClick={() => setArchiveOpen(true)}>
               <Menu size={19} strokeWidth={1.7} />
             </button>
-            <ThemePicker theme={theme} onChange={setTheme} />
+            <ThemePicker theme={theme} themes={themes} onChange={setTheme} triggerClassName="icon-button" />
             <a className="icon-button" href="https://github.com/ZeroLabOS/zero-one-signals" target="_blank" rel="noreferrer" aria-label="GitHub" title="GitHub">
               <GitBranch size={18} strokeWidth={1.7} />
             </a>
-            <span className="publisher-name">坐标原点研究室</span>
+            <span className="publisher-name">坐标原点 ZeroLab</span>
           </div>
         </header>
       )}
@@ -527,12 +465,9 @@ function App() {
                 <ArrowLeft size={17} />
                 <span>前一期</span>
               </button>
-              <label className="date-select-wrap">
-                <span className="sr-only">选择简报日期</span>
-                <select value={activeDate} onChange={(event) => selectDate(event.target.value)}>
-                  {manifest.issues.map((issue) => <option value={issue.date} key={issue.date}>{issueLabel(issue)} · {issue.headline}</option>)}
-                </select>
-              </label>
+              <div className="date-select-wrap">
+                <IssueCombobox issues={manifest.issues} activeDate={activeDate} onSelect={selectDate} />
+              </div>
               <button type="button" className="nav-command" disabled={!newerIssue} onClick={() => newerIssue && selectDate(newerIssue.date)}>
                 <span>后一期</span>
                 <ArrowRight size={17} />

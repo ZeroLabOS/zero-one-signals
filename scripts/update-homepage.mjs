@@ -50,7 +50,7 @@ function buildHomeGateway(issue) {
   return `      <!-- HOME_GATEWAY_START -->
       <section class="home-gateway" aria-labelledby="home-title">
         <div class="home-intro">
-          <div class="home-kicker">Daily Brief × Paper Observatory</div>
+          <div class="home-kicker">坐标原点 ZeroLab · Daily Brief × Paper Observatory</div>
           <h1 id="home-title">看清今天的<br>AI 变化，<br>追踪下一步<br>方向。</h1>
           <p>今日简报压缩行业信号与趋势判断；论文观察室持续监听前沿研究和版本变化。选择你此刻真正需要的入口。</p>
           <div class="home-scope" aria-label="产品范围">

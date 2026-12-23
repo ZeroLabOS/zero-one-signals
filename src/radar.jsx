@@ -15,7 +15,9 @@ import {
   ShieldCheck,
   X,
 } from "lucide-react";
+import "@/styles/shadcn.css";
 import "./radar.css";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 
 const baseUrl = new URL(".", window.location.href);
 const storageKey = "ai-brief-radar-editor-state";
@@ -62,9 +64,9 @@ function statusFor(signal, editorState) {
 function StandaloneHeader({ queueCount, onOpenSources }) {
   return (
     <header className="radar-product-header">
-      <a className="radar-product-brand" href="./" aria-label="The AI Industry Brief 首页">
+      <a className="radar-product-brand" href="./" aria-label="国际化行业报刊 · Zero One Signals 首页">
         <span><Radio size={16} strokeWidth={1.8} /></span>
-        <span><b>The AI Industry Brief</b><small>INTELLIGENCE TRACKING</small></span>
+        <span><b>国际化行业报刊</b><small>坐标原点 ZeroLab · Zero One Signals</small></span>
       </a>
       <nav className="radar-product-tabs" aria-label="追踪中心视图">
         <a className="is-active" href="radar.html" aria-current="page">热点雷达</a>
@@ -125,13 +127,17 @@ function RadarToolbar({ query, onQueryChange, section, onSectionChange, filter, 
         <Search size={17} />
         <input value={query} onChange={(event) => onQueryChange(event.target.value)} placeholder="搜索公司、产品、主题或来源" />
       </label>
-      <label className="radar-section-select">
-        <span className="sr-only">选择栏目</span>
-        <select value={section} onChange={(event) => onSectionChange(event.target.value)}>
-          <option value="all">全部栏目</option>
-          {sections.map((item) => <option value={item} key={item}>{item}</option>)}
-        </select>
-      </label>
+      <div className="radar-section-select">
+        <Select value={section} onValueChange={onSectionChange}>
+          <SelectTrigger aria-label="选择栏目" className="h-11 bg-background/80">
+            <SelectValue placeholder="全部栏目" />
+          </SelectTrigger>
+          <SelectContent>
+            <SelectItem value="all">全部栏目</SelectItem>
+            {sections.map((item) => <SelectItem value={item} key={item}>{item}</SelectItem>)}
+          </SelectContent>
+        </Select>
+      </div>
       <div className="radar-filter-tabs" role="group" aria-label="信号筛选">
         {filters.map((item) => (
           <button type="button" aria-pressed={filter === item.id} className={filter === item.id ? "is-active" : ""} key={item.id} onClick={() => onFilterChange(item.id)}>{item.label}</button>
@@ -413,7 +419,7 @@ export function RadarApp({ embedded = false }) {
         <div className="radar-page"><div className="radar-shell">
           <StandaloneHeader queueCount={queueCount} onOpenSources={openSources} />
           {radarContent}
-          <footer className="radar-footer"><span>THE AI INDUSTRY BRIEF · SIGNAL RADAR</span><span>简报快照 · 编辑核验</span></footer>
+          <footer className="radar-footer"><span>坐标原点 ZeroLab 出品 · 国际化行业报刊</span><span>简报快照 · 编辑核验</span></footer>
         </div></div>
       )}
       {sourceOpen && <SourceSheet sources={snapshot.sources} activeSource={source} onSelect={(value) => { setSource(value); setSourceOpen(false); }} onClose={closePanels} />}

@@ -83,7 +83,7 @@ test("scheduled push puts the renamed model section first without changing reade
   const [card] = f.cards;
   assert.equal(card.schema, "2.0");
   assert.equal(card.config.width_mode, "default");
-  assert.equal(card.header.subtitle.content, "坐标原点研究室");
+  assert.equal(card.header.subtitle.content, "坐标原点 ZeroLab");
   assert.equal(card.header.template, "blue");
   const elements = card.body.elements;
   assert.deepEqual(elements.map(({ tag }) => tag), [
@@ -198,7 +198,7 @@ test("folded details preserve source dates, escape markup and reject unsafe sour
   const [, monthly, undated, unnamed] = f.cards[0].body.elements[1].columns[0].elements;
   assert.equal(monthly.header.title.content, "**一个在普通宽度卡片上可能换行的完整长标题 \\[测试\\] &lt;at id=all\\>**");
   assert.doesNotMatch(monthly.header.title.content, /<at|最近官方参考|\n/);
-  assert.match(monthly.elements[0].content, /坐标原点研究室.*&lt;script/);
+  assert.match(monthly.elements[0].content, /坐标原点 ZeroLab.*&lt;script/);
   assert.ok(monthly.elements[1].content.includes("2026\\-06 · 最近官方参考"));
   assert.match(monthly.elements[1].content, /article%28a%29/);
   assert.doesNotMatch(undated.elements[1].content, /<font|javascript:/);
