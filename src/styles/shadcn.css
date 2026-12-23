@@ -1,0 +1,140 @@
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+@theme inline {
+  --color-background: var(--ui-background);
+  --color-foreground: var(--ui-foreground);
+  --color-popover: var(--ui-popover);
+  --color-popover-foreground: var(--ui-popover-foreground);
+  --color-primary: var(--ui-primary);
+  --color-primary-foreground: var(--ui-primary-foreground);
+  --color-secondary: var(--ui-secondary);
+  --color-secondary-foreground: var(--ui-secondary-foreground);
+  --color-muted: var(--ui-muted);
+  --color-muted-foreground: var(--ui-muted-foreground);
+  --color-accent: var(--ui-accent);
+  --color-accent-foreground: var(--ui-accent-foreground);
+  --color-border: var(--ui-border);
+  --color-input: var(--ui-input);
+  --color-ring: var(--ui-ring);
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+}
+
+:root {
+  --ui-background: #fffefc;
+  --ui-foreground: #111111;
+  --ui-popover: #fffefc;
+  --ui-popover-foreground: #111111;
+  --ui-primary: #111111;
+  --ui-primary-foreground: #ffffff;
+  --ui-secondary: #f3f2ee;
+  --ui-secondary-foreground: #222220;
+  --ui-muted: #f4f3ef;
+  --ui-muted-foreground: #686864;
+  --ui-accent: #f1f1ef;
+  --ui-accent-foreground: #111111;
+  --ui-accent-strong: #2f2f2d;
+  --ui-border: rgba(17, 17, 17, 0.14);
+  --ui-input: rgba(17, 17, 17, 0.16);
+  --ui-ring: rgba(17, 17, 17, 0.28);
+}
+
+:root[data-theme="lilac"] {
+  --ui-accent: #f3eeff;
+  --ui-accent-foreground: #4c3a78;
+  --ui-accent-strong: #604d8f;
+  --ui-ring: rgba(105, 78, 180, 0.34);
+}
+:root[data-theme="cobalt"] {
+  --ui-accent: #edf1ff;
+  --ui-accent-foreground: #284587;
+  --ui-accent-strong: #3456a4;
+  --ui-ring: rgba(49, 88, 184, 0.34);
+}
+:root[data-theme="glacier"] {
+  --ui-accent: #edf8f8;
+  --ui-accent-foreground: #22555a;
+  --ui-accent-strong: #2f6d73;
+  --ui-ring: rgba(39, 111, 118, 0.34);
+}
+:root[data-theme="mint"] {
+  --ui-accent: #eff8f2;
+  --ui-accent-foreground: #2c553f;
+  --ui-accent-strong: #3d7055;
+  --ui-ring: rgba(52, 114, 79, 0.34);
+}
+:root[data-theme="rose"] {
+  --ui-accent: #fbf0f5;
+  --ui-accent-foreground: #6e3552;
+  --ui-accent-strong: #8a4669;
+  --ui-ring: rgba(152, 72, 110, 0.34);
+}
+:root[data-theme="signal"] {
+  --ui-accent: #fff0ef;
+  --ui-accent-foreground: #7a1d1d;
+  --ui-accent-strong: #8f2424;
+  --ui-ring: rgba(155, 37, 37, 0.34);
+}
+:root[data-theme="mono"] {
+  --ui-accent: #f1f1ef;
+  --ui-accent-foreground: #111111;
+  --ui-accent-strong: #2f2f2d;
+  --ui-ring: rgba(17, 17, 17, 0.28);
+}
+
+@keyframes ui-popover-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes ui-popover-out {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-3px) scale(0.985);
+  }
+}
+
+[data-slot="select-content"][data-state="open"],
+[data-slot="popover-content"][data-state="open"] {
+  animation: ui-popover-in 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[data-slot="select-content"][data-state="closed"],
+[data-slot="popover-content"][data-state="closed"] {
+  animation: ui-popover-out 110ms ease-in;
+}
+
+[data-slot="command-group-heading"],
+[cmdk-group-heading] {
+  padding: 8px 10px 4px;
+  font-family: "Inter", "Noto Sans SC", sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ui-muted-foreground);
+  text-transform: uppercase;
+}
+
+[cmdk-item][data-selected="true"] {
+  background-color: var(--ui-accent);
+  color: var(--ui-accent-foreground);
+}
+
+[data-slot="select-item"][data-highlighted] {
+  background-color: var(--ui-accent);
+  color: var(--ui-accent-foreground);
+}

@@ -50,9 +50,9 @@ function ProductHeader({ view, onViewChange }) {
   return (
     <>
       <header className="product-header">
-        <a className="product-brand" href="./" aria-label="The AI Industry Brief 首页">
+        <a className="product-brand" href="./" aria-label="国际行业报刊 · Zero One Signals 首页">
           <span className="product-brand-mark"><Radio size={16} strokeWidth={1.8} /></span>
-          <span><b>The AI Industry Brief</b><small>MONDAYLAB EDITORIAL INTELLIGENCE</small></span>
+          <span><b>国际行业报刊</b><small>坐标原点 ZeroLab · Zero One Signals</small></span>
         </a>
         <nav className="product-global-nav" aria-label="产品主导航">
           <a href="./">首页</a>
@@ -108,7 +108,7 @@ function IntelligenceApp() {
   }, []);
 
   useEffect(() => {
-    document.title = `${view === "papers" ? "论文观察室" : "热点雷达"} | The AI Industry Brief`;
+    document.title = `${view === "papers" ? "论文观察室" : "热点雷达"} | Zero One Signals`;
   }, [view]);
 
   function changeView(nextView) {
@@ -137,7 +137,7 @@ function IntelligenceApp() {
             </div>
           </ViewErrorBoundary>
           <footer className="intelligence-footer">
-            <span>THE AI INDUSTRY BRIEF · CONTINUOUS TRACKING</span>
+            <span>坐标原点 ZeroLab 出品 · ZERO ONE SIGNALS</span>
             <span>热点信号与前沿论文，共享一个编辑情报台</span>
           </footer>
         </div>

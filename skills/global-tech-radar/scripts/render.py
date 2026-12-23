@@ -18,6 +18,17 @@ SECTIONS = {
 }
 TITLE = "全球技术视野"
 ASSETS = Path(__file__).resolve().parents[1] / "assets"
+RADIO_ICON_SVG = (
+    '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" '
+    'fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" '
+    'stroke-linejoin="round" aria-hidden="true">'
+    '<path d="M16.247 7.761a6 6 0 0 1 0 8.478"/>'
+    '<path d="M19.075 4.933a10 10 0 0 1 0 14.134"/>'
+    '<path d="M4.925 19.067a10 10 0 0 1 0-14.134"/>'
+    '<path d="M7.753 16.239a6 6 0 0 1 0-8.478"/>'
+    '<circle cx="12" cy="12" r="2"/>'
+    '</svg>'
+)
 
 
 def require_text(data, field):
@@ -116,23 +127,52 @@ def load_issues(folder):
     return list(reversed(issues))
 
 
-def page(title, home, css, body):
+def page(title, site_root, radar_home, archive_href, archive_label, status_text, css, body):
     return f"""<!doctype html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<meta name="theme-color" content="#f6f6f3">
 <title>{escape(title)}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
 <style>{css}</style>
 </head>
 <body>
-<main>
-<header class="masthead">
-  <div><a class="brand" href="{home}">{TITLE}</a><span class="subtitle" lang="en">Global Technology Brief</span></div>
-  <a class="archive-link" href="{home}">往期</a>
-</header>
-{body}
-</main>
+<div class="page">
+  <div class="shell">
+    <header class="product-header">
+      <a class="product-brand" href="{site_root}" aria-label="国际行业报刊 · Zero One Signals 首页">
+        <span class="product-brand-mark">{RADIO_ICON_SVG}</span>
+        <span><b>国际行业报刊</b><small>坐标原点 ZeroLab · Zero One Signals</small></span>
+      </a>
+      <nav class="product-global-nav" aria-label="产品主导航">
+        <a href="{site_root}">首页</a>
+        <a href="{site_root}reader.html">今日简报</a>
+        <a href="{site_root}papers.html">论文观察室</a>
+        <a class="is-active" href="{radar_home}" aria-current="page">全球技术视野</a>
+      </nav>
+      <div class="product-header-status" aria-label="全球技术视野状态">
+        <i></i>
+        <span>{escape(status_text)}</span>
+      </div>
+    </header>
+    <main class="radar-main">
+      <div class="masthead">
+        <div><a class="brand" href="{archive_href}">{TITLE}</a><span class="subtitle" lang="en">Global Technology Brief</span></div>
+        <a class="archive-link" href="{archive_href}">{escape(archive_label)}</a>
+      </div>
+      {body}
+    </main>
+    <footer class="shell-footer">
+      <span>坐标原点 ZeroLab 出品 · ZERO ONE SIGNALS</span>
+      <span>全球技术视野 · 中文追踪中国与海外 AI 与开发者技术进展</span>
+    </footer>
+  </div>
+</div>
 </body>
 </html>
 """
@@ -186,7 +226,16 @@ def render_issue(issue, css):
   {watch_html}
   <p class="coverage"><strong>覆盖说明</strong> {escape(issue['coverage'])}</p>
 </section>"""
-    return page(f"{issue['headline']} | {TITLE}", "../index.html", css, body)
+    return page(
+        f"{issue['headline']} | {TITLE}",
+        "../../",
+        "../",
+        "../index.html",
+        "← 返回往期",
+        f"全球技术简报 · {end}",
+        css,
+        body,
+    )
 
 
 def render_index(issues, css):
@@ -197,14 +246,25 @@ def render_index(issues, css):
         for item in issues
     )
     summary = '<p>暂无期刊。</p>'
+    status_text = "全球技术简报"
     if issues:
         latest = issues[0]
+        status_text = f"已归档 {len(issues)} 期 · {latest['date']}"
         summary = f"""<p class="meta">{latest['date']} · 最新一期</p>
   <h1>{escape(latest['headline'])}</h1>
   <p>{escape(latest['opening'])}</p>
   <a class="read" href="briefs/{latest['date']}.html">阅读最新一期 ↗</a>"""
-    return page(TITLE, "#archive", css, f"""<header class="lead">{summary}</header>
-<section id="archive"><h2>往期</h2><ul class="issues">{entries}</ul></section>""")
+    return page(
+        f"{TITLE} | Zero One Signals · 坐标原点 ZeroLab",
+        "../",
+        "./",
+        "#archive",
+        "往期归档",
+        status_text,
+        css,
+        f"""<header class="lead">{summary}</header>
+<section id="archive"><h2>往期</h2><ul class="issues">{entries}</ul></section>""",
+    )
 
 
 def write_page(path, content):

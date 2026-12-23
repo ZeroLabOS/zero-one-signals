@@ -3,7 +3,7 @@ name: ai-industry-brief
 description: 创建、初始化并维护可追溯来源的每日行业简报和 React 归档站点。当用户要求安装或使用 ai-industry-brief 工作流，初始化 AI、跨境电商、出海印尼、外贸、教育、制造业等行业简报，调研每日动态，生成 brief-data JSON，构建简报阅读器，通过 GitHub Pages 发布，或把这套流程复用到自动化、CLI、Skill 中时使用。
 ---
 
-# The AI Industry Brief
+# Zero One Signals
 
 生成一份简洁、有来源依据的每日行业简报，并维护可发布的 React 归档站点。
 

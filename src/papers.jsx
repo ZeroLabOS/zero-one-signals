@@ -12,7 +12,6 @@ import {
   LayoutGrid,
   List,
   Menu,
-  Palette,
   Radio,
   RefreshCw,
   Search,
@@ -20,8 +19,11 @@ import {
   Sparkles,
   X,
 } from "lucide-react";
+import "@/styles/shadcn.css";
 import "../assets/product-header.css";
 import "./papers.css";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { ThemePicker } from "@/components/ThemePicker";
 
 const baseUrl = new URL(".", window.location.href);
 const storageKey = "ai-brief-paper-observatory-state";
@@ -124,88 +126,25 @@ function paperStatus(paper, state) {
   return `新论文 v${paper.version}`;
 }
 
-function ThemePicker({ theme, onChange }) {
-  const [open, setOpen] = useState(false);
-  const rootRef = useRef(null);
-
-  useEffect(() => {
-    function close(event) {
-      if (!rootRef.current?.contains(event.target)) setOpen(false);
-    }
-    function closeOnEscape(event) {
-      if (event.key === "Escape") setOpen(false);
-    }
-    document.addEventListener("pointerdown", close);
-    document.addEventListener("keydown", closeOnEscape);
-    return () => {
-      document.removeEventListener("pointerdown", close);
-      document.removeEventListener("keydown", closeOnEscape);
-    };
-  }, []);
-
-  const activeTheme = themes.find((item) => item.id === theme) || themes[0];
-
-  return (
-    <div className="paper-theme-picker" ref={rootRef}>
-      <button
-        className="round-command"
-        type="button"
-        aria-label="选择页面色板"
-        aria-expanded={open}
-        title="选择页面色板"
-        onClick={() => setOpen((value) => !value)}
-      >
-        <Palette size={17} strokeWidth={1.8} />
-      </button>
-      {open && (
-        <div className="paper-theme-menu" role="menu" aria-label="选择论文观察室色板">
-          <div className="theme-menu-title">
-            <span>VISUAL PALETTE</span>
-            <b>{activeTheme.name}</b>
-          </div>
-          <p>默认保持黑白灰，也可以沿用 AI 早报的七色阅读系统。</p>
-          <div className="paper-theme-grid">
-            {themes.map((item) => (
-              <button
-                key={item.id}
-                type="button"
-                className="paper-theme-swatch"
-                style={{ "--swatch": item.color }}
-                aria-label={`${item.name} · ${item.label} · ${item.color}`}
-                aria-checked={theme === item.id}
-                role="menuitemradio"
-                onClick={() => {
-                  onChange(item.id);
-                  setOpen(false);
-                }}
-              >
-                {theme === item.id && <Check size={14} strokeWidth={2.5} />}
-              </button>
-            ))}
-          </div>
-          <div className="theme-menu-meta"><span>{activeTheme.label}</span><code>{activeTheme.color}</code></div>
-        </div>
-      )}
-    </div>
-  );
-}
-
 function Header({ health }) {
   const healthy = health?.status === "healthy";
+  const statusClass = !health ? "" : healthy ? "is-live" : "is-degraded";
+  const statusText = !health ? "正在同步论文源状态" : healthy ? "官方论文源监听正常" : "论文数据暂有延迟";
   return (
     <header className="product-header">
-      <a className="product-brand" href="./" aria-label="The AI Industry Brief 首页">
+      <a className="product-brand" href="./" aria-label="国际行业报刊 · Zero One Signals 首页">
         <span className="product-brand-mark"><Radio size={16} strokeWidth={1.8} /></span>
-        <span><b>The AI Industry Brief</b><small>MONDAYLAB EDITORIAL INTELLIGENCE</small></span>
+        <span><b>国际行业报刊</b><small>坐标原点 ZeroLab · Zero One Signals</small></span>
       </a>
       <nav className="product-global-nav" aria-label="产品主导航">
         <a href="./">首页</a>
         <a href="reader.html">今日简报</a>
         <a className="is-active" href="papers.html" aria-current="page">论文观察室</a>
+        <a href="global-tech-radar/">全球技术视野</a>
       </nav>
-      <div className={`product-header-status ${healthy ? "is-live" : "is-degraded"}`} aria-label="论文观察室状态">
+      <div className={`product-header-status ${statusClass}`} aria-label="论文观察室状态">
         <i />
-        <span>{healthy ? "官方论文源监听正常" : "论文数据暂有延迟"}</span>
+        <span>{statusText}</span>
       </div>
     </header>
   );
@@ -237,7 +176,13 @@ function StreamControls({ health, trackedCount, layout, theme, onLayoutChange, o
         ))}
       </div>
       <div className="paper-stream-actions">
-        <ThemePicker theme={theme} onChange={onThemeChange} />
+        <ThemePicker
+          theme={theme}
+          themes={themes}
+          onChange={onThemeChange}
+          triggerClassName="round-command"
+          description="默认保持黑白灰，也可以沿用简报的七色阅读系统。"
+        />
         <button className="round-command" type="button" onClick={onOpenSources} title="查看优质信源" aria-label="查看优质信源"><Menu size={18} /></button>
         <button className="round-command" type="button" onClick={onRefresh} disabled={refreshing} title="检查论文快照" aria-label="检查论文快照">
           <RefreshCw size={16} className={refreshing ? "is-spinning" : ""} />
@@ -333,13 +278,17 @@ function FilterToolbar({ query, onQueryChange, topic, onTopicChange, filter, onF
         <Search size={17} />
         <input value={query} onChange={(event) => onQueryChange(event.target.value)} placeholder="搜索标题、摘要、作者或 arXiv 分类" />
       </label>
-      <label className="topic-select">
-        <span className="sr-only">选择研究主题</span>
-        <select value={topic} onChange={(event) => onTopicChange(event.target.value)}>
-          <option value="all">全部研究主题</option>
-          {topics.map((item) => <option value={item.id} key={item.id}>{item.label}</option>)}
-        </select>
-      </label>
+      <div className="topic-select">
+        <Select value={topic} onValueChange={onTopicChange}>
+          <SelectTrigger aria-label="选择研究主题" className="h-11 bg-background/75">
+            <SelectValue placeholder="全部研究主题" />
+          </SelectTrigger>
+          <SelectContent>
+            <SelectItem value="all">全部研究主题</SelectItem>
+            {topics.map((item) => <SelectItem value={item.id} key={item.id}>{item.label}</SelectItem>)}
+          </SelectContent>
+        </Select>
+      </div>
       <div className="paper-filter-tabs" role="group" aria-label="论文筛选">
         {filterOptions.map((item) => (
           <button
@@ -558,7 +507,10 @@ export function PaperObservatory({ embedded = false }) {
   }, [config, loadData]);
 
   useEffect(() => { window.localStorage.setItem(storageKey, JSON.stringify(paperState)); }, [paperState]);
-  useEffect(() => { window.localStorage.setItem(viewStorageKey, JSON.stringify({ theme, layout })); }, [theme, layout]);
+  useEffect(() => {
+    window.localStorage.setItem(viewStorageKey, JSON.stringify({ theme, layout }));
+    document.documentElement.dataset.theme = theme;
+  }, [theme, layout]);
   useEffect(() => { setVisibleLimit(60); }, [query, topic, filter]);
 
   useEffect(() => {
@@ -651,10 +603,14 @@ export function PaperObservatory({ embedded = false }) {
     window.requestAnimationFrame(() => lastTriggerRef.current?.focus?.());
   }
 
-  if (loading && !manifest) return <div className="papers-loading"><BookOpen size={24} /><span>正在连接论文时间线</span></div>;
-  if (error && !manifest) return <div className="papers-fatal"><BookOpen size={24} /><b>论文观察室</b><span>{error}</span><button type="button" onClick={() => loadData()}>重新加载</button></div>;
+  const loadingFallback = <div className="papers-loading"><BookOpen size={24} /><span>正在连接论文时间线</span></div>;
+  const errorFallback = <div className="papers-fatal"><BookOpen size={24} /><b>论文观察室</b><span>{error}</span><button type="button" onClick={() => loadData()}>重新加载</button></div>;
 
-  const observatoryContent = (
+  const observatoryContent = (loading && !manifest)
+    ? loadingFallback
+    : (!manifest)
+      ? errorFallback
+      : (
     <main>
       <Hero manifest={manifest} health={health} papers={papers} trackedCount={trackedCount} onOpenSources={openSources} />
       <section className="paper-stream" id="paper-stream">
@@ -731,8 +687,8 @@ export function PaperObservatory({ embedded = false }) {
           <Header health={health} />
           {observatoryContent}
           <footer className="papers-footer">
-            <span>THE AI INDUSTRY BRIEF · PAPER OBSERVATORY</span>
-            <span>官方来源优先 · 时间线持续更新</span>
+            <span>坐标原点 ZeroLab 出品 · ZERO ONE SIGNALS</span>
+            <span>论文观察室 · 官方来源优先 · 时间线持续更新</span>
           </footer>
         </div>
         </div>

@@ -15,7 +15,7 @@ function legacyRedirectHtml(kind, title) {
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" href="data:," />
     <meta name="robots" content="noindex" />
-    <title>${title} | The AI Industry Brief</title>
+    <title>${title} | Zero One Signals</title>
   </head>
   <body>
     <p>正在进入${title}……</p>

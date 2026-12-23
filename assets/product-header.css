@@ -46,17 +46,18 @@
 }
 
 .product-brand b {
-  font-family: "Inter", sans-serif;
-  font-size: 12px;
+  font-family: "Noto Sans SC", "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
   letter-spacing: .02em;
 }
 
 .product-brand small {
   color: var(--muted, #6f6f6a);
-  font-family: "Inter", sans-serif;
-  font-size: 7px;
-  font-weight: 700;
-  letter-spacing: .14em;
+  font-family: "Noto Sans SC", "Inter", sans-serif;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: .06em;
 }
 
 .product-global-nav {
@@ -123,7 +124,8 @@
 @media (max-width: 1080px) {
   .product-header { grid-template-columns: minmax(220px, 1fr) auto; }
   .product-global-nav { order: 3; grid-column: 1 / -1; width: max-content; margin: 0 auto; }
-  .product-header-status { grid-column: 2; grid-row: 1; }
+  .product-header-status,
+  .product-header .header-actions { grid-column: 2; grid-row: 1; }
 }
 
 @media (max-width: 760px) {
@@ -144,6 +146,10 @@
     width: 36px;
     height: 36px;
     padding: 0;
+  }
+  .product-header .header-actions {
+    grid-column: 2;
+    grid-row: 1;
   }
   .product-global-nav {
     grid-column: 1 / -1;
