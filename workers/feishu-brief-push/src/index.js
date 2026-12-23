@@ -302,7 +302,7 @@ async function pushReportImage({ env, reportUrl, title, label, reportId, force, 
 
   try {
     const pageMeta = await fetchPageMeta(reportUrl);
-    const headline = title || pageMeta.headline || "Zero One Signals 周报";
+    const headline = title || pageMeta.headline || "国际化行业报刊 周报";
     const screenshot = await capturePageScreenshot({
       env,
       url: addQueryParam(reportUrl, "image_push", "weekly-report"),
@@ -480,7 +480,7 @@ async function fetchPageMeta(url) {
   const headline =
     matchText(html, /<h1[^>]*>([\s\S]*?)<\/h1>/i) ||
     matchText(html, /<title[^>]*>([\s\S]*?)<\/title>/i) ||
-    "Zero One Signals";
+    "国际化行业报刊";
   return { headline };
 }
 

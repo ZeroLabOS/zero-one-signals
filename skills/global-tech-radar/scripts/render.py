@@ -145,9 +145,9 @@ def page(title, site_root, radar_home, archive_href, archive_label, status_text,
 <div class="page">
   <div class="shell">
     <header class="product-header">
-      <a class="product-brand" href="{site_root}" aria-label="国际行业报刊 · Zero One Signals 首页">
+      <a class="product-brand" href="{site_root}" aria-label="国际化行业报刊 · Zero One Signals 首页">
         <span class="product-brand-mark">{RADIO_ICON_SVG}</span>
-        <span><b>国际行业报刊</b><small>坐标原点 ZeroLab · Zero One Signals</small></span>
+        <span><b>国际化行业报刊</b><small>坐标原点 ZeroLab · Zero One Signals</small></span>
       </a>
       <nav class="product-global-nav" aria-label="产品主导航">
         <a href="{site_root}">首页</a>
@@ -168,7 +168,7 @@ def page(title, site_root, radar_home, archive_href, archive_label, status_text,
       {body}
     </main>
     <footer class="shell-footer">
-      <span>坐标原点 ZeroLab 出品 · ZERO ONE SIGNALS</span>
+      <span>坐标原点 ZeroLab 出品 · 国际化行业报刊</span>
       <span>全球技术视野 · 中文追踪中国与海外 AI 与开发者技术进展</span>
     </footer>
   </div>
@@ -255,7 +255,7 @@ def render_index(issues, css):
   <p>{escape(latest['opening'])}</p>
   <a class="read" href="briefs/{latest['date']}.html">阅读最新一期 ↗</a>"""
     return page(
-        f"{TITLE} | Zero One Signals · 坐标原点 ZeroLab",
+        f"{TITLE} | 国际化行业报刊 · 坐标原点 ZeroLab",
         "../",
         "./",
         "#archive",

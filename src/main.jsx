@@ -207,7 +207,7 @@ function BriefCanvas({ data, issueNumber, showRadar, radarSnapshot, radarError }
       <header className="issue-masthead">
         <div className="issue-brand">
           <span>DAILY AI INDUSTRY INTELLIGENCE</span>
-          <h1>Zero One Signals</h1>
+          <h1>国际化行业报刊</h1>
         </div>
         <div className="issue-publisher">
           <b>坐标原点 ZeroLab</b>
@@ -270,7 +270,7 @@ function BriefCanvas({ data, issueNumber, showRadar, radarSnapshot, radarError }
 
       <footer className="issue-footer">
         <b>坐标原点 ZeroLab 出品</b>
-        <span>Zero One Signals</span>
+        <span>国际化行业报刊</span>
       </footer>
     </main>
   );
@@ -344,7 +344,7 @@ function App() {
         setData(value);
         setError("");
         setLoading(false);
-        document.title = `Zero One Signals | ${issueLabel(issue)} | 坐标原点 ZeroLab`;
+        document.title = `国际化行业报刊 | ${issueLabel(issue)} | 坐标原点 ZeroLab`;
         const nextParams = new URLSearchParams(window.location.search);
         nextParams.set("date", activeDate);
         if (!captureMode) nextParams.delete("capture");
@@ -417,16 +417,16 @@ function App() {
   }
 
   if (error && !data) {
-    return <div className="fatal-state"><b>Zero One Signals</b><p>{error}</p></div>;
+    return <div className="fatal-state"><b>国际化行业报刊</b><p>{error}</p></div>;
   }
 
   return (
     <div className={`site ${captureMode ? "capture-mode" : ""}`}>
       {!captureMode && (
         <header className="product-header reader-product-header">
-          <a className="product-brand" href="./" aria-label="国际行业报刊 · Zero One Signals 首页">
+          <a className="product-brand" href="./" aria-label="国际化行业报刊 · Zero One Signals 首页">
             <span className="product-brand-mark"><Radio size={16} strokeWidth={1.8} /></span>
-            <span><b>国际行业报刊</b><small>坐标原点 ZeroLab · Zero One Signals</small></span>
+            <span><b>国际化行业报刊</b><small>坐标原点 ZeroLab · Zero One Signals</small></span>
           </a>
           <nav className="product-global-nav" aria-label="产品主导航">
             <a href="./">首页</a>

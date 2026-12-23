@@ -132,9 +132,9 @@ function Header({ health }) {
   const statusText = !health ? "正在同步论文源状态" : healthy ? "官方论文源监听正常" : "论文数据暂有延迟";
   return (
     <header className="product-header">
-      <a className="product-brand" href="./" aria-label="国际行业报刊 · Zero One Signals 首页">
+      <a className="product-brand" href="./" aria-label="国际化行业报刊 · Zero One Signals 首页">
         <span className="product-brand-mark"><Radio size={16} strokeWidth={1.8} /></span>
-        <span><b>国际行业报刊</b><small>坐标原点 ZeroLab · Zero One Signals</small></span>
+        <span><b>国际化行业报刊</b><small>坐标原点 ZeroLab · Zero One Signals</small></span>
       </a>
       <nav className="product-global-nav" aria-label="产品主导航">
         <a href="./">首页</a>
@@ -687,7 +687,7 @@ export function PaperObservatory({ embedded = false }) {
           <Header health={health} />
           {observatoryContent}
           <footer className="papers-footer">
-            <span>坐标原点 ZeroLab 出品 · ZERO ONE SIGNALS</span>
+            <span>坐标原点 ZeroLab 出品 · 国际化行业报刊</span>
             <span>论文观察室 · 官方来源优先 · 时间线持续更新</span>
           </footer>
         </div>

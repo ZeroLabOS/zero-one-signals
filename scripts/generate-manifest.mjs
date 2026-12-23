@@ -64,7 +64,7 @@ const issues = [...dataIssues, ...legacyIssues].sort((a, b) => b.date.localeComp
 if (!issues.length) throw new Error("No daily brief JSON files found.");
 
 const manifest = {
-  publication: "Zero One Signals",
+  publication: "国际化行业报刊",
   publisher: "坐标原点 ZeroLab",
   generatedAt: new Date().toISOString(),
   latest: dataIssues[0].date,
