@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-24",
+  "weekday": "星期四",
+  "opening": "韩国试点对话办证，SAP 就收购 Pigment 展开谈判。",
+  "insight": "Government24 把对话接到证件申领，Coforge 则先让银行多个助手共用业务词表。前者缩短入口，后者减少同一术语在不同系统里各说各话；两种改造都依赖既有流程和数据，而不是单靠换模型。",
+  "methodNote": "收录 12 月 20 至 23 日发布或更新的 12 条动态。韩国办证是试点，SAP 收购仍在谈判，Maximo 数字为厂商披露的部分施工日表现。",
+  "homepage": {
+    "headline": "韩国试点对话办证，SAP 就收购 Pigment 展开谈判",
+    "summary": "韩国试点对话办证，SAP 就收购 Pigment 展开独家谈判，BytePlus 上架两款 Seedance 视频模型。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Financial Research · 3D Design · Marketing Operations"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Public Services · Solar Construction · Banking Knowledge"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Enterprise Planning · Robot Touch · Asset Reliability"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Video APIs · Domestic Inference · GPU Cache Sharing"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Financial Research · 3D Design · Marketing Operations",
+      "items": [
+        {
+          "title": "OpenAI 为金融版 ChatGPT 加入公司筛选",
+          "description": "金融版 ChatGPT 增加公司筛选、财报资料索引和 LSEG 一致预期数据。分析师能在同一处缩小研究范围并回看原披露，但筛选结果仍需复核。",
+          "sourceName": "OpenAI",
+          "sourceUrl": "https://openai.com/index/chatgpt-financial-services-updates/",
+          "sourceDateLabel": "2026-12-22",
+          "company": "OpenAI",
+          "topicCluster": "chatgpt-financial-services-company-screeners",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Anthropic 开放 Claude 3D Builds 测试",
+          "description": "Claude 付费用户可从草图或描述生成零件模型，再调整尺寸并导出 STL、3MF 或 STEP。草稿因此能进入打印或 CAD 流程，承重表现仍要实物检验。",
+          "sourceName": "Claude",
+          "sourceUrl": "https://claude.com/changelog/design-3d-parts-in-claude",
+          "sourceDateLabel": "2026-12-21",
+          "company": "Anthropic",
+          "topicCluster": "claude-3d-builds-cad-export",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "transcosmos 发布数字营销 Agent 工具组",
+          "description": "transcosmos 的 AI Operations App 覆盖市场分析、方案和素材生产。它把营销团队的做法写进各环节的工具里，交接时不必每次重写整套要求。",
+          "sourceName": "transcosmos / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/transcosmos-launches-a-suite-of-ai-operations-applications-that-transform-digital-marketing-302974088.html",
+          "sourceDateLabel": "2026-12-22",
+          "company": "transcosmos",
+          "topicCluster": "transcosmos-ai-operations-marketing",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Public Services · Solar Construction · Banking Knowledge",
+      "items": [
+        {
+          "title": "韩国 Government24 试点用对话申领证件",
+          "description": "韩国政务门户从 23 日试点对话办事，首批覆盖十种证件申领和五类信息查询。助手不再只指路，能把部分常见申请接进原有政务入口。",
+          "sourceName": "韩国行政安全部",
+          "sourceUrl": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794999",
+          "sourceDateLabel": "2026-12-22",
+          "company": "Government24",
+          "topicCluster": "korea-government24-conversational-issuance",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Maximo 披露光伏机器人单日安装超过 600 块组件",
+          "description": "Maximo 称，个别施工日单台机器人配合人员排放的组件超过 600 块，固定等工作仍由工人完成。这是单日表现，并非机队长期平均产量。",
+          "sourceName": "Robotics & Automation News",
+          "sourceUrl": "https://roboticsandautomationnews.com/2026/12/22/maximo-says-solar-installation-robots-have-exceeded-600-modules-a-day/109262/",
+          "sourceDateLabel": "2026-12-22",
+          "company": "Maximo Robotics",
+          "topicCluster": "maximo-solar-module-installation-600",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Coforge 推出连接银行业务定义的 Lexicon",
+          "description": "Coforge 推出基于银行业标准的知识层，把账户、交易等概念与业务规则关联起来。银行可以让不同助手共用同一套定义，而不用逐个应用重做词表。",
+          "sourceName": "Coforge",
+          "sourceUrl": "https://news.coforge.com/newsroom/press-release/coforge-launches-coforge-lexicon-to-bring-trusted-domain-intelligence-to-enterprise-ai-for-financial-institutions",
+          "sourceDateLabel": "2026-12-23",
+          "company": "Coforge",
+          "topicCluster": "coforge-lexicon-banking-ontology",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Enterprise Planning · Robot Touch · Asset Reliability",
+      "items": [
+        {
+          "title": "SAP 就收购 Pigment 展开独家谈判",
+          "description": "SAP 拟收购企业规划平台 Pigment，把财务、供应链和销售规划更紧地接入现有系统。双方已进入独家谈判，仍须履行员工代表咨询和监管程序。",
+          "sourceName": "SAP",
+          "sourceUrl": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+          "sourceDateLabel": "2026-12-22",
+          "company": "SAP",
+          "topicCluster": "sap-pigment-exclusive-acquisition-talks",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "DIC 战略投资机器人触觉公司 Enact Intelligence",
+          "description": "日本材料商 DIC 投资瑞士 Enact Intelligence，后者用力和触觉数据帮助机器人操控物体。DIC 希望从关节研发早期参与，探索材料和传感器的用途。",
+          "sourceName": "DIC",
+          "sourceUrl": "https://www.dic-global.com/ap/news/2026/ir/20261223133534.html",
+          "sourceDateLabel": "2026-12-23",
+          "company": "DIC",
+          "topicCluster": "dic-enact-force-sensing-investment",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Tractian 获卡塔尔投资局追加 D 轮投资",
+          "description": "卡塔尔投资局加入 Tractian 已有的 D 轮，估值仍为 14 亿美元。资金将支持其把设备传感器和故障分析工具推向更多工业场景，追加金额未披露。",
+          "sourceName": "Tractian / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/tractian-secures-additional-funding-from-qia-in-series-d-fundraise-302972275.html",
+          "sourceDateLabel": "2026-12-21",
+          "company": "Tractian",
+          "topicCluster": "tractian-qia-series-d-extension",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Video APIs · Domestic Inference · GPU Cache Sharing",
+      "items": [
+        {
+          "title": "BytePlus 上架 Seedance 2.6 和 Flash 视频模型",
+          "description": "BytePlus 在 ModelArk 列出 Seedance 2.6 和面向批量生成的 Flash 版。团队可以用轻量版测试镜头，再按成片需要选择模型，不必每次都跑旗舰版。",
+          "sourceName": "BytePlus ModelArk",
+          "sourceUrl": "https://docs.byteplus.com/zh-CN/docs/ModelArk/model-release-announcement",
+          "sourceDateLabel": "2026-12-22",
+          "company": "BytePlus",
+          "topicCluster": "byteplus-seedance-26-flash-modelark",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Fixstars 在日本推理云接入 Inkling 和 GLM",
+          "description": "Fixstars 开始从日本数据中心提供 Inkling 2 Small 和 GLM-5.3-Flash，并沿用兼容 OpenAI 的 API。需要把推理留在日本的团队因此多了两种托管选项。",
+          "sourceName": "Fixstars / PR Times",
+          "sourceUrl": "https://prtimes.com/main/html/rd/p/000000100.000027784.html",
+          "sourceDateLabel": "2026-12-21",
+          "company": "Fixstars",
+          "topicCluster": "fixstars-inference-cloud-inkling-glm-flash",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Xinference 5.1 扩大跨 GPU 推理缓存共享",
+          "description": "Xinference 5.1 让部分部署把输入预处理产生的缓存交给生成阶段，还会参考负载来排队。并发对话若共用长前缀，服务端就有机会少算一遍。",
+          "sourceName": "Xinference / GitHub",
+          "sourceUrl": "https://github.com/xorbitsai/inference/releases/tag/v5.1.0",
+          "sourceDateLabel": "2026-12-20",
+          "company": "Xinference",
+          "topicCluster": "xinference-510-cross-gpu-kv-cache",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}
