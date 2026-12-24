@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-25",
+  "weekday": "星期五",
+  "opening": "华硕演示医院机器人调度，豌豆智能完成亿元级融资。",
+  "insight": "Teamily 把来信分成任务，HAULa 拟让助手代约搬运却把支付留给买家，Filevine 把法律文件和期限放回同一案件。看助手能接手多少工作，不妨沿着一张订单或一份案卷追问：谁接单、谁确认、出错后能否找回当时的记录？",
+  "methodNote": "收录 12 月 21 至 24 日的 12 条动态。保留 AWS 跨区推理更新，因其改变欧盟请求路由范围，与此前 Claude 模型发布不同。华硕为模拟演示，FF 为规划产能，HAULa 接口待审，Ollama 为候选版。",
+  "homepage": {
+    "headline": "华硕演示医院机器人调度，豌豆智能完成亿元级融资",
+    "summary": "华硕演示医院机器人调度，豌豆智能完成亿元级融资，Teamily 发布协作邮箱。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Shared Mail · Work Follow-up · Delivery Booking"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Hospital Logistics · Case Management · Robot Assembly"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Sleep Hardware · API Marketplace · Bionic Hands"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Local Sessions · Regional Inference · Speech Recognition"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Shared Mail · Work Follow-up · Delivery Booking",
+      "items": [
+        {
+          "title": "Teamily 发布多人协作邮箱 Agentic Mail",
+          "description": "Teamily 把客户来信分派给员工和 AI 助手，并把邮件中的要求转成任务。客服转交一封来信后，执行团队能接着原对话处理，不必另写一份需求说明。",
+          "sourceName": "Teamily AI / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/agentic-mail-teamily-ai-reinvents-email-for-multi-user-multi-agent-collaboration-in-business-302974086.html",
+          "sourceDateLabel": "2026-12-23",
+          "company": "Teamily AI",
+          "topicCluster": "teamily-shared-agentic-mail",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "百度搭子开放主动工作助理小搭内测申请",
+          "description": "百度搭子开放小搭电脑端内测申请，助理可根据业务变化持续跟进多项任务。团队试用时可以检查它何时会主动提醒，哪些后续动作还需员工确认。",
+          "sourceName": "新浪数码",
+          "sourceUrl": "https://finance.sina.com.cn/tech/2026-12-23/doc-inkfcpns1537674.shtml",
+          "sourceDateLabel": "2026-12-23",
+          "company": "百度",
+          "topicCluster": "baidu-dazi-xiaoda-followup",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "HAULa 提交大件运输预约接口供 AI 平台审核",
+          "description": "HAULa 已提交能让助手询价、预约和查进度的接口，尚待各平台审核。即便接入获批，买家也要回到搬运商自己的结账页确认付款。",
+          "sourceName": "HAULa / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/haula-builds-ai-assistant-booking-for-local-hauling-helping-shoppers-get-bulky-marketplace-finds-home-302974401.html",
+          "sourceDateLabel": "2026-12-23",
+          "company": "HAULa",
+          "topicCluster": "haula-assistant-hauling-checkout",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Hospital Logistics · Case Management · Robot Assembly",
+      "items": [
+        {
+          "title": "华硕演示如何在虚拟医院调度多台机器人",
+          "description": "华硕在虚拟医院演示 Maestro 如何按设备能力和实时状态，分配接待、床旁宣教和检查引导任务。医院可先模拟不同机器人的交接，再评估真实病区的动线。",
+          "sourceName": "ASUS",
+          "sourceUrl": "https://press.asus.com/blog/asus-physical-and-agentic-ai-at-healthcare-expo-taiwan-2026/",
+          "sourceDateLabel": "2026-12-24",
+          "company": "ASUS",
+          "topicCluster": "asus-maestro-virtual-hospital",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "美国商品期货交易委员会选用 Filevine 管理案件",
+          "description": "Filevine 披露，美国商品期货交易委员会选定其平台替换旧系统，把文件、期限和报告归到一处。办案人员可在同一案件内检索材料并起草文件，方便复查依据。",
+          "sourceName": "Filevine / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/us-commodity-futures-trading-commission-selects-filevines-ai-lois-to-modernize-its-legal-operations-and-become-the-hub-of-case-management-302974147.html",
+          "sourceDateLabel": "2026-12-23",
+          "company": "Filevine",
+          "topicCluster": "cftc-lois-case-management",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "FF Robotics 启用加州机器人制造基地",
+          "description": "FF Robotics 在加州圣贝纳迪诺启用机器人制造基地，计划分阶段扩至年产一万台。长期租约仍在协商，评估交付能力时要把远期目标与现有产量分开。",
+          "sourceName": "FF Robotics / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/ff-robotics-ffr-begins-operations-at-new-robotics-manufacturing-facility-advancing-phase-two-of-its-built-in-usa-acceleration-program-302974120.html",
+          "sourceDateLabel": "2026-12-23",
+          "company": "FF Robotics",
+          "topicCluster": "ffr-san-bernardino-robot-factory",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Sleep Hardware · API Marketplace · Bionic Hands",
+      "items": [
+        {
+          "title": "豌豆智能完成亿元级天使加轮融资",
+          "description": "清松资本领投豌豆智能新一轮融资，资金将用于睡眠算法迭代及温控床笠量产。产品要在夜间按需调温，能否安静、稳定地工作与识别信号同样重要。",
+          "sourceName": "投资界",
+          "sourceUrl": "https://news.pedaily.cn/202612/573638.shtml",
+          "sourceDateLabel": "2026-12-24",
+          "company": "豌豆智能",
+          "topicCluster": "wandou-sleep-temperature-angel-plus",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "RapidAPI 从诺基亚拆分后独立运营",
+          "description": "Jumeau Capital 收购诺基亚的公共 API 市场业务，RapidAPI 随后独立运营。现有开发者服务维持不变，面向 AI 助手开放市场仍是后续计划。",
+          "sourceName": "RapidAPI / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/rapidapi-the-api-marketplace-becomes-an-independent-company-302974187.html",
+          "sourceDateLabel": "2026-12-23",
+          "company": "RapidAPI",
+          "topicCluster": "rapidapi-nokia-marketplace-divestment",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "BionIT 融资 670 万欧元研发机器人手",
+          "description": "意大利 BionIT Labs 宣布完成 670 万欧元 A 轮融资，计划将仿生手技术拓展到机器人。假肢能顺应物体形状抓握，移植到机械臂后还要验证连续作业的可靠性。",
+          "sourceName": "SiliconANGLE",
+          "sourceUrl": "https://siliconangle.com/2026/12/23/italian-startup-bionit-raises-7-2m-to-adapt-its-bionic-hands-for-robotics/",
+          "sourceDateLabel": "2026-12-23",
+          "company": "BionIT Labs",
+          "topicCluster": "bionit-series-a-adaptive-grip",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Local Sessions · Regional Inference · Speech Recognition",
+      "items": [
+        {
+          "title": "Ollama 在候选版中加入会话存取功能",
+          "description": "Ollama 在 0.40.26-rc1 中允许命令行用户把对话保存为 JSON 并重新加载。开发者可以留存测试现场，修改参数后再对照同一段上下文检查差异。",
+          "sourceName": "Ollama / GitHub",
+          "sourceUrl": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
+          "sourceDateLabel": "2026-12-24",
+          "company": "Ollama",
+          "topicCluster": "ollama-run-x-chat-persistence",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "AWS 为两款 Claude 模型开放欧盟跨区推理",
+          "description": "Amazon Bedrock 为 Claude Fable 5.2 和 Mythos 5.2 增加欧盟推理配置。采用该配置的请求只在欧盟区域间调度，企业可以在限定地域内分配负载。",
+          "sourceName": "AWS",
+          "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
+          "sourceDateLabel": "2026-12-23",
+          "company": "AWS",
+          "topicCluster": "bedrock-eu-claude-inference-profiles",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Mistral 开放 Voxtral 3.1 语音模型预览",
+          "description": "Mistral 推出四款语音模型预览，离线转写覆盖 54 种语言，实时转写可指定候选语种。处理多语种访谈时，编辑可先缩小识别范围，再按说话人核对文字。",
+          "sourceName": "Mistral AI",
+          "sourceUrl": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+          "sourceDateLabel": "2026-12-21",
+          "company": "Mistral AI",
+          "topicCluster": "voxtral-31-transcription-language-candidates",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}

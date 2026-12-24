@@ -1,10 +1,26 @@
 {
   "publication": "国际化行业报刊",
   "publisher": "坐标原点 ZeroLab",
-  "generatedAt": "2026-12-24T02:26:44.644Z",
-  "latest": "2026-12-24",
-  "issueCount": 186,
+  "generatedAt": "2026-12-24T22:08:02.427Z",
+  "latest": "2026-12-25",
+  "issueCount": 187,
   "issues": [
+    {
+      "date": "2026-12-25",
+      "weekday": "星期五",
+      "headline": "华硕演示医院机器人调度，豌豆智能完成亿元级融资",
+      "summary": "华硕演示医院机器人调度，豌豆智能完成亿元级融资，Teamily 发布协作邮箱。",
+      "opening": "华硕演示医院机器人调度，豌豆智能完成亿元级融资。",
+      "sections": [
+        "AI 产品前线",
+        "AI 行业现场",
+        "AI 资本与牌局",
+        "AI 能力底座"
+      ],
+      "itemCount": 12,
+      "dataUrl": "brief-data/2026-12-25.json",
+      "legacyUrl": "briefs/2026-12-25.html"
+    },
     {
       "date": "2026-12-24",
       "weekday": "星期四",
