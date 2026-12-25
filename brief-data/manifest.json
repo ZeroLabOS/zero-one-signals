@@ -1,10 +1,26 @@
 {
   "publication": "国际化行业报刊",
   "publisher": "坐标原点 ZeroLab",
-  "generatedAt": "2026-12-24T22:08:02.427Z",
-  "latest": "2026-12-25",
-  "issueCount": 187,
+  "generatedAt": "2026-12-25T22:13:08.662Z",
+  "latest": "2026-12-26",
+  "issueCount": 188,
   "issues": [
+    {
+      "date": "2026-12-26",
+      "weekday": "星期六",
+      "headline": "京东上线语音确认付款，曜智光科披露年内两轮融资",
+      "summary": "京东上线语音确认付款，曜智光科披露年内两轮融资，元戎启行在深圳示范运行无人出租车。",
+      "opening": "京东上线语音确认付款，曜智光科披露年内两轮融资。",
+      "sections": [
+        "AI 产品前线",
+        "AI 行业现场",
+        "AI 资本与牌局",
+        "AI 能力底座"
+      ],
+      "itemCount": 12,
+      "dataUrl": "brief-data/2026-12-26.json",
+      "legacyUrl": "briefs/2026-12-26.html"
+    },
     {
       "date": "2026-12-25",
       "weekday": "星期五",

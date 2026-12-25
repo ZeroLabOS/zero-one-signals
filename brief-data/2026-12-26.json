@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-26",
+  "weekday": "星期六",
+  "opening": "京东上线语音确认付款，曜智光科披露年内两轮融资。",
+  "insight": "北理工团队在单仓调度 3600 台机器人，vLLM 用 393 段真实编程会话回放测试推理速度。衡量两套系统时，关键都在任务如何集中出现：仓库要看一批订单能否赶上发车，推理服务则要看多少请求能复用已经算过的内容。",
+  "methodNote": "收录 12 月 21 日至 25 日的动态。单仓调度规模不代表每个配送仓的设备数，深圳出租车为示范应用，销售模型分数来自厂商参与设计的测试。",
+  "homepage": {
+    "headline": "京东上线语音确认付款，曜智光科披露年内两轮融资",
+    "summary": "京东上线语音确认付款，曜智光科披露年内两轮融资，元戎启行在深圳示范运行无人出租车。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Pocket Assistant · Dictation · Publishing"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Checkout · Warehouse Dispatch · Autonomous Mobility"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Optical Computing · Workforce Planning · Industrial Robotics"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Sales Evaluation · Robot Manipulation · Inference Benchmarks"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Pocket Assistant · Dictation · Publishing",
+      "items": [
+        {
+          "title": "rabbit 为第一代 r1 推送 OS3 更新",
+          "description": "rabbit 为已售出的 r1 推送新版系统，用户能按键调用助手，也能用对话创建小应用。早期买家不必换机，便可试用同一套新的交互方式。",
+          "sourceName": "rabbit",
+          "sourceUrl": "https://dlam.rabbit.tech/updates",
+          "sourceDateLabel": "2026-12-24",
+          "company": "rabbit",
+          "topicCluster": "rabbit-r1-rebirth-os3",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "豆包输入法让部分 iPhone 用户原地开启语音输入",
+          "description": "豆包输入法在 iPhone 15 及更新机型上加入免跳转模式，用户可留在当前应用直接说话。回复消息时，使用者能边看上文边口述，少一次来回切换。",
+          "sourceName": "IT之家",
+          "sourceUrl": "https://www.ithome.com/1/046/354.htm",
+          "sourceDateLabel": "2026-12-23",
+          "company": "豆包输入法",
+          "topicCluster": "doubao-ime-ios-inline-voice",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Linkly 推出跨助手共享分析结果的网页工具",
+          "description": "Linkly Pages 能把 AI 助手生成的报告变为带链接的交互网页，供其他人和助手继续协作。分析人员交接图表时可以直接分享页面，不必让对方重建原对话。",
+          "sourceName": "Linkly AI / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/linkly-ai-launches-linkly-pages-for-ai-content-publishing-and-cross-agent-collaboration-302974294.html",
+          "sourceDateLabel": "2026-12-23",
+          "company": "Linkly AI",
+          "topicCluster": "linkly-pages-cross-agent-publishing",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Checkout · Warehouse Dispatch · Autonomous Mobility",
+      "items": [
+        {
+          "title": "京东在电脑端上线语音确认付款",
+          "description": "京东让 AI 协助选品并进入收银台，显示金额后由用户口头确认，再做声纹核验和风险检查。即便助手操作了购物页面，每笔订单的付款决定仍留给本人。",
+          "sourceName": "IT之家",
+          "sourceUrl": "https://m.ithome.com/html/1047739.htm",
+          "sourceDateLabel": "2026-12-25",
+          "company": "京东",
+          "topicCluster": "jd-computer-use-voice-checkout",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "北理工团队披露单仓协同调度 3600 台机器人的成果",
+          "description": "北理工牵头的项目实现了单仓 3600 台机器人协同调度，北京周边星巴克配送仓已采用该系统。门店晚间下单后，仓库要让分拣和出库赶上清晨的配送车。",
+          "sourceName": "北京国际科技创新中心",
+          "sourceUrl": "https://www.ncsti.gov.cn/kjdt/xwjj/202612/t20261225_270696.html",
+          "sourceDateLabel": "2026-12-25",
+          "company": "北京理工大学",
+          "topicCluster": "bit-single-warehouse-robot-orchestration",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "元戎启行在深圳示范运行新一代无人出租车",
+          "description": "元戎启行在深圳示范运行基于量产车改造的无人出租车，复用原车的传感器和计算平台。走这条路线能少改一部分车载硬件，实际运营成本还要看车队表现。",
+          "sourceName": "人民网 / 新华网客户端",
+          "sourceUrl": "https://finance.people.com.cn/n1/2026/1224/c1004-40857284.html",
+          "sourceDateLabel": "2026-12-24",
+          "company": "元戎启行",
+          "topicCluster": "deeproute-shenzhen-robotaxi-demonstration",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Optical Computing · Workforce Planning · Industrial Robotics",
+      "items": [
+        {
+          "title": "曜智光科披露年内完成两轮融资",
+          "description": "曜智光科披露年内两轮融资合计达千万元级，并发布面向大模型推理的光电计算模组。公司还在检验不同批次的一致性和良率，样机距离批量交货仍有一段路。",
+          "sourceName": "投资界",
+          "sourceUrl": "https://news.pedaily.cn/202612/573645.shtml",
+          "sourceDateLabel": "2026-12-24",
+          "company": "曜智光科",
+          "topicCluster": "yaozhi-dome1-optical-compute-financing",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "First Principles Tech 收购职业规划公司 PAIRIN",
+          "description": "First Principles Tech 宣布收购 PAIRIN，将职业规划工具与其就业服务产品结合。对政府和学校客户来说，整合的价值在于能否沿用已有的技能评估记录。",
+          "sourceName": "First Principles Tech / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/first-principles-tech-acquires-pairin-strengthening-its-ai-native-workforce-development-offerings-302974061.html",
+          "sourceDateLabel": "2026-12-23",
+          "company": "First Principles Tech",
+          "topicCluster": "first-principles-pairin-acquisition",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "中科第五纪连续完成两轮融资",
+          "description": "中科第五纪宣布完成 A3 和 Pre-B 两轮融资，优必选两轮均有参与。公司希望用少量示例教机器人操作，工业客户可以据此比较换工序时需要补采多少数据。",
+          "sourceName": "张通社",
+          "sourceUrl": "https://www.zhangtongshe.com/article/detail?id=105062",
+          "sourceDateLabel": "2026-12-21",
+          "company": "中科第五纪",
+          "topicCluster": "fifth-era-ubtech-pre-b",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Sales Evaluation · Robot Manipulation · Inference Benchmarks",
+      "items": [
+        {
+          "title": "Actively AI 发布销售专用模型 ACT-1",
+          "description": "Actively AI 披露，ACT-1 在包含客户邮件、交易复盘等任务的 SalesBench 上总分为 58%。这项测试由厂商参与设计，采购方仍需用自家案例复测。",
+          "sourceName": "Actively AI / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/actively-ai-releases-act-1-the-first-specialized-model-for-sales-and-customer-facing-work-that-outperforms-frontier-models-302974918.html",
+          "sourceDateLabel": "2026-12-24",
+          "company": "Actively AI",
+          "topicCluster": "act1-salesbench-workflows",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Light Origins 发布跨机型操作模型 LightManip-0",
+          "description": "Light Origins 把不同机械臂、夹爪和物体姿态的模拟轨迹与真机示范合并训练。换用另一款夹爪后还能否完成同一任务，是检验模型能否复用的直接办法。",
+          "sourceName": "Light Origins / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/light-origins-unveils-lightmanip-0-a-general-purpose-foundation-model-for-zero-shot-manipulation-across-robots-environments-and-tasks-302974753.html",
+          "sourceDateLabel": "2026-12-24",
+          "company": "Light Origins",
+          "topicCluster": "lightmanip-zero-cross-embodiment",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "vLLM 公布 GLM-5.4 长对话推理测试",
+          "description": "vLLM 团队在 GB300 上回放 393 段编程会话，同时测量吞吐量和响应速度。测试中绝大多数前缀能复用，首次处理新仓库时未必能跑出相同成绩。",
+          "sourceName": "vLLM / GitHub",
+          "sourceUrl": "https://github.com/vllm-project/vllm-project.github.io/blob/main/_posts/2026-12-23-glm54-day0.md",
+          "sourceDateLabel": "2026-12-23",
+          "company": "vLLM",
+          "topicCluster": "vllm-glm54-agentx-prefix-cache",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}
