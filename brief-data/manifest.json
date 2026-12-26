@@ -1,10 +1,26 @@
 {
   "publication": "国际化行业报刊",
   "publisher": "坐标原点 ZeroLab",
-  "generatedAt": "2026-12-25T22:13:08.662Z",
-  "latest": "2026-12-26",
-  "issueCount": 188,
+  "generatedAt": "2026-12-26T22:02:30.887Z",
+  "latest": "2026-12-27",
+  "issueCount": 189,
   "issues": [
+    {
+      "date": "2026-12-27",
+      "weekday": "星期日",
+      "headline": "蚂蚁百灵开源多模态模型，智元与长隆推出机器人巡游",
+      "summary": "蚂蚁百灵开源多模态模型，智元与长隆推出机器人巡游，微软预告演示稿转视频功能。",
+      "opening": "蚂蚁百灵开源多模态模型，智元与长隆推出机器人巡游。",
+      "sections": [
+        "AI 产品前线",
+        "AI 行业现场",
+        "AI 资本与牌局",
+        "AI 能力底座"
+      ],
+      "itemCount": 12,
+      "dataUrl": "brief-data/2026-12-27.json",
+      "legacyUrl": "briefs/2026-12-27.html"
+    },
     {
       "date": "2026-12-26",
       "weekday": "星期六",

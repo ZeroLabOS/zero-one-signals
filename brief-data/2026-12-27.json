@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-27",
+  "weekday": "星期日",
+  "opening": "蚂蚁百灵开源多模态模型，智元与长隆推出机器人巡游。",
+  "insight": "张振宇让助手主动提醒路障，十分钟就花掉三元算力费。凌迪把布料的反复抓取放进仿真，英伟达则把场景保留为可修改的代码。三件事都指向一个成本问题：下一次使用时，哪些工作能复用，哪些计算还得重新付费？",
+  "methodNote": "收录 12 月 23 日至 26 日的 12 条动态。日本金额为预算案，PowerPoint 为预告，茶店案例为试点披露；辅助导航费用来自一次个人测试。",
+  "homepage": {
+    "headline": "蚂蚁百灵开源多模态模型，智元与长隆推出机器人巡游",
+    "summary": "蚂蚁百灵开源多模态模型，智元与长隆推出机器人巡游，微软预告演示稿转视频功能。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Reading Recaps · Office Tasks · Narrated Slides"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Accessible Navigation · Store Checkout · Theme Parks"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Public Budgets · Inspection Equipment · Neural Data"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Long Context · Editable Scenes · Soft Body Simulation"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Reading Recaps · Office Tasks · Narrated Slides",
+      "items": [
+        {
+          "title": "亚马逊把前情回顾和书内问答带到安卓 Kindle",
+          "description": "亚马逊开始为安卓 Kindle 加入剧情回顾和书内问答，读者能在读续集前重温人物关系。隔几个月再拿起一本书时，读者不用翻回前几卷去找线索。",
+          "sourceName": "PhoneArena",
+          "sourceUrl": "https://www.phonearena.com/news/amazons-kindle-app-for-android-gets-recaps-and-ask-this-book-but-still-lags-behind-iphone-version_id185765",
+          "sourceDateLabel": "2026-12-23",
+          "company": "Amazon",
+          "topicCluster": "kindle-android-recaps-ask-this-book",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "腾讯让 WorkBuddy 接入混元 Hy4.1 flash",
+          "description": "腾讯把新版混元接入 WorkBuddy，并开放至明年一月底的限时免费体验。办公团队可以拿旧幻灯片测试改稿，比较改完以后还有多少版式需要手动修正。",
+          "sourceName": "IT之家",
+          "sourceUrl": "https://www.ithome.com/1/046/823.htm",
+          "sourceDateLabel": "2026-12-24",
+          "company": "腾讯",
+          "topicCluster": "workbuddy-hy41-slide-editing",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "微软预告 PowerPoint 将能生成带旁白的视频",
+          "description": "微软计划明年一月底前在桌面版 PowerPoint 推出幻灯片转解说视频功能，需有相应许可和剪辑工具权限。培训团队可沿用原稿制作讲解版，暂时还不能按全员可用排期。",
+          "sourceName": "IT之家",
+          "sourceUrl": "https://www.ithome.com/1/047/798.htm",
+          "sourceDateLabel": "2026-12-26",
+          "company": "Microsoft",
+          "topicCluster": "powerpoint-copilot-narration-preview",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Accessible Navigation · Store Checkout · Theme Parks",
+      "items": [
+        {
+          "title": "视障调律师张振宇自制会主动提醒的 AI 助手",
+          "description": "新华社报道，张振宇请 AI 协助编程，反复测试数万条路线，让助手播报道路方位并主动提示障碍。他试用时十分钟就花掉三元算力费，日常使用还得算这笔账。",
+          "sourceName": "新华社",
+          "sourceUrl": "https://www.news.cn/tech/20261226/212a254c9b7542738017fe307d66434f/c.html",
+          "sourceDateLabel": "2026-12-26",
+          "company": "张振宇",
+          "topicCluster": "zhang-accessibility-proactive-navigation",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "DeepLumen 在香港茶店演示对话点单和付款",
+          "description": "DeepLumen 披露香港旺角茶店的试点，顾客在 WhatsApp 里定制饮品、下单并用符合条件的 Visa 卡付款。试点走到了线下取货，但还不能据此判断其他商户的接入成本。",
+          "sourceName": "DeepLumen / PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/deeplumen-demonstrates-secured-agentic-commerce-in-hong-kong-retail-enabled-by-visa-intelligent-commerce-the-b2a-economy-in-action-302974290.html",
+          "sourceDateLabel": "2026-12-23",
+          "company": "DeepLumen",
+          "topicCluster": "deeplumen-wuxian-hong-kong-tea-pilot",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "智元和长隆在横琴推出百台机器人巡游",
+          "description": "智元与长隆在横琴飞船乐园推出机器人巡游，多种机型沿途变换队形。相比单台机器人在展台表演，园区运营更要考虑整队准点出发和沿途设备故障时怎样补位。",
+          "sourceName": "新浪财经",
+          "sourceUrl": "https://finance.sina.com.cn/tech/2026-12-26/doc-infkymik6516036.shtml",
+          "sourceDateLabel": "2026-12-26",
+          "company": "智元",
+          "topicCluster": "agibot-chimelong-101-parade",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Public Budgets · Inspection Equipment · Neural Data",
+      "items": [
+        {
+          "title": "日本内阁在预算案中为多模态模型列出 4187 亿日元",
+          "description": "日本内阁通过的下一财年预算案拟拨出 4187 亿日元，开发面向机器人和物理 AI 的多模态基础模型。这是政府提出的预算，不能当作企业已经拿到的订单。",
+          "sourceName": "日本财务省",
+          "sourceUrl": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/08.pdf#page=3",
+          "sourceDateLabel": "2026-12-25",
+          "company": "日本财务省",
+          "topicCluster": "japan-fy2027-physical-ai-budget",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "奥克福科技完成数千万元种子轮融资",
+          "description": "香港科技园共同企业加速基金领投奥克福科技，资金将投向负压爬壁机器人和巡检算法。对维护团队而言，机器能贴住曲面之后，还要看它能否稳定完成接触式检测。",
+          "sourceName": "投资界",
+          "sourceUrl": "https://news.pedaily.cn/202612/573685.shtml",
+          "sourceDateLabel": "2026-12-25",
+          "company": "奥克福科技",
+          "topicCluster": "aokefu-wall-inspection-seed",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "曦涟科技完成超亿元新一轮融资",
+          "description": "曦涟科技完成超亿元融资，深创投、元璟资本等参与，公司已开放首批视觉皮层数据。研究团队可以在同一批记录上比较不同算法，减少样本差异对结果的干扰。",
+          "sourceName": "投资界",
+          "sourceUrl": "https://news.pedaily.cn/202612/573672.shtml",
+          "sourceDateLabel": "2026-12-25",
+          "company": "曦涟科技",
+          "topicCluster": "siclink-visual-data-financing",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Long Context · Editable Scenes · Soft Body Simulation",
+      "items": [
+        {
+          "title": "蚂蚁百灵开源百万上下文模型 Ling-3.3-flash",
+          "description": "蚂蚁百灵开放新模型权重，可在百万词元窗口中读入文字、图片和视频，每个词元激活约 250 亿参数。团队能在一次请求里比对长文和画面，部署时仍须为全部权重留出空间。",
+          "sourceName": "inclusionAI / Hugging Face",
+          "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "sourceDateLabel": "2026-12-26",
+          "company": "蚂蚁百灵",
+          "topicCluster": "ling33-flash-multimodal-million-context",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "英伟达研究团队开源可编辑的三维场景生成工具",
+          "description": "英伟达研究团队公开 nano-code2video，多个助手编写代码并在 Blender 中渲染和检查场景。设计师想改动一个部件时，可以直接改对应的场景代码，再重新渲染。",
+          "sourceName": "NVlabs / GitHub",
+          "sourceUrl": "https://github.com/NVlabs/nanolize",
+          "sourceDateLabel": "2026-12-25",
+          "company": "NVIDIA",
+          "topicCluster": "nvlabs-nano-code2video-editable-scenes",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "凌迪升级 Newton 中的布料仿真求解器",
+          "description": "凌迪科技升级接入 Newton 的求解器，可同时计算机械手受力和布料变形。训练机器人叠衣时，团队能先在仿真里更换布料、观察滑落，再挑出难例用真机检验。",
+          "sourceName": "投资界",
+          "sourceUrl": "https://news.pedaily.cn/202612/573670.shtml",
+          "sourceDateLabel": "2026-12-25",
+          "company": "Style3D",
+          "topicCluster": "solverstyle3d-newton-fabric-coupling",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}
