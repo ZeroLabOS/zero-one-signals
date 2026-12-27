@@ -1,10 +1,26 @@
 {
   "publication": "国际化行业报刊",
   "publisher": "坐标原点 ZeroLab",
-  "generatedAt": "2026-12-26T22:02:30.887Z",
-  "latest": "2026-12-27",
-  "issueCount": 189,
+  "generatedAt": "2026-12-27T22:04:07.025Z",
+  "latest": "2026-12-28",
+  "issueCount": 190,
   "issues": [
+    {
+      "date": "2026-12-28",
+      "weekday": "星期一",
+      "headline": "兆丰机电部署人形机器人，美的拟设智能家居基金",
+      "summary": "兆丰机电让 15 台人形机器人上产线，美的拟联合广东三级国资设立智能家居基金，智源开源脑信号编码器。",
+      "opening": "兆丰机电让 15 台人形机器人上产线，美的拟联合广东三级国资设立智能家居基金。",
+      "sections": [
+        "AI 产品前线",
+        "AI 行业现场",
+        "AI 资本与牌局",
+        "AI 能力底座"
+      ],
+      "itemCount": 12,
+      "dataUrl": "brief-data/2026-12-28.json",
+      "legacyUrl": "briefs/2026-12-28.html"
+    },
     {
       "date": "2026-12-27",
       "weekday": "星期日",

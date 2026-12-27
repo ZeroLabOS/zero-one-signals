@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-28",
+  "weekday": "星期一",
+  "opening": "兆丰机电让 15 台人形机器人上产线，美的拟联合广东三级国资设立智能家居基金。",
+  "insight": "小布今年办事 42 亿次，OpenMOSS 的机器人模型在仿真测试中尝试了 250 次，成功了 190 次。前者告诉我们助手有多忙，后者才给出了完成率。企业试用助手时，也该把每次员工接手的原因记下来，分清是系统没做完，还是本来就需要人签字。",
+  "methodNote": "本期收录 12 月 23 日至 27 日的 12 条动态。小布使用次数由 OPPO 披露，机器人模型成绩来自团队仿真评测。美的基金尚在筹设，Terra Security 交易为收购意向。",
+  "homepage": {
+    "headline": "兆丰机电部署人形机器人，美的拟设智能家居基金",
+    "summary": "兆丰机电让 15 台人形机器人上产线，美的拟联合广东三级国资设立智能家居基金，智源开源脑信号编码器。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Session Search · In-Car Voice · Phone Assistants"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Auto Parts · ASEAN Markets · Software Teams"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Smart Homes · Venture Funds · Security Deals"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Robot Tasks · Brain Signals · Model Training"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Session Search · In-Car Voice · Phone Assistants",
+      "items": [
+        {
+          "title": "DeepSeek Harness 增加会话全文搜索",
+          "description": "DeepSeek 在 Harness 的 0.4.0 候选版中加入侧栏搜索，能查对话和工具调用记录。开发者只记得报错片段，也能找回当时的排查过程。",
+          "sourceName": "DeepSeek · GitHub",
+          "sourceUrl": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/v0.4.0-rc.1",
+          "sourceDateLabel": "2026-12-26",
+          "company": "DeepSeek",
+          "topicCluster": "harness-session-full-text-search",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "通用汽车为新一代安吉星助手接入 Gemini",
+          "description": "通用汽车的新款安吉星助手用云端 Gemini 回答常识问题，调空调等指令仍由车内系统执行。即使网络中断，司机也能用语音调节温度。",
+          "sourceName": "IT之家",
+          "sourceUrl": "https://www.ithome.com/1/047/967.htm",
+          "sourceDateLabel": "2026-12-26",
+          "company": "General Motors",
+          "topicCluster": "onstar-gemini-vehicle-controls",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "OPPO 披露小布今年办事 42 亿次",
+          "description": "OPPO 首席产品官刘作虎披露，小布今年回答了 150 亿次提问，另办事 42 亿次。要知道用户能否放心把任务交给小布，还得看有多少次需要自己接手。",
+          "sourceName": "IT之家",
+          "sourceUrl": "https://www.ithome.com/1/047/868.htm",
+          "sourceDateLabel": "2026-12-26",
+          "company": "OPPO",
+          "topicCluster": "breeno-2026-task-volume",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Auto Parts · ASEAN Markets · Software Teams",
+      "items": [
+        {
+          "title": "兆丰机电在汽配产线部署 15 台人形机器人",
+          "description": "乐聚的 15 台夸父机器人在兆丰机电产线上连续作业超三个月，协助生产了九万多个零部件。对车间来说，能抓取十余种零件意味着换线时有机会复用设备。",
+          "sourceName": "新华网",
+          "sourceUrl": "https://www.news.cn/20261227/949a911cb3b6495eb5a2c5eda2150a30/c.html",
+          "sourceDateLabel": "2026-12-27",
+          "company": "兆丰机电",
+          "topicCluster": "leju-kuavo-auto-parts-handling",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "中国东信和捷佳润把大模型产品推广到东南亚",
+          "description": "据新华每日电讯报道，南宁企业中国东信、捷佳润的大模型产品已推广到越南、泰国等市场。判断客户用得怎样，还要看当地企业是否续约。",
+          "sourceName": "新华每日电讯",
+          "sourceUrl": "https://www.news.cn/local/20261227/79a1fc266c154afd96406d0dffcc76e6/c.html",
+          "sourceDateLabel": "2026-12-27",
+          "company": "中国东信 / 捷佳润",
+          "topicCluster": "nanning-asean-model-exports",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "微软在 OneDrive 和 SharePoint 开发中使用编程智能体",
+          "description": "微软确认，OneDrive 和 SharePoint 团队已用智能体编写软件。要判断用户能否更快打开文件，服务响应时间比自动生成的代码占比更有说服力。",
+          "sourceName": "IT之家",
+          "sourceUrl": "https://www.ithome.com/1/047/993.htm",
+          "sourceDateLabel": "2026-12-27",
+          "company": "Microsoft",
+          "topicCluster": "onedrive-sharepoint-coding-agents",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Smart Homes · Venture Funds · Security Deals",
+      "items": [
+        {
+          "title": "美的拟与广东三级国资设立智能家居基金",
+          "description": "美的拟联手广东省、佛山市和顺德区的国资平台设立基金，规模为 10 亿元。按首期三成的缴付比例算，美的投资认缴的 3.5 亿元中，首期需付 1.05 亿元。",
+          "sourceName": "投资界",
+          "sourceUrl": "https://news.pedaily.cn/202612/573693.shtml",
+          "sourceDateLabel": "2026-12-25",
+          "company": "美的集团",
+          "topicCluster": "midea-smart-home-equity-fund",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "国元工融未来产业基金完成备案",
+          "description": "国元证券披露，出资额为 10 亿元的国元工融未来产业基金已完成备案。基金还关注量子科技等领域，最终有多少钱投向具身智能，要看实际出资明细。",
+          "sourceName": "国元证券公告",
+          "sourceUrl": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10001043&gather=1&id=12777427",
+          "sourceDateLabel": "2026-12-24",
+          "company": "国元证券",
+          "topicCluster": "guoyuan-gongrong-fund-filing",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Palo Alto Networks 拟收购 Terra Security",
+          "description": "Palo Alto Networks 宣布拟收购用智能体做安全测试的 Terra Security。对企业客户来说，交易完成后能否在同一处查看测试结果和修复进度更重要。",
+          "sourceName": "Palo Alto Networks",
+          "sourceUrl": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders",
+          "sourceDateLabel": "2026-12-23",
+          "company": "Palo Alto Networks",
+          "topicCluster": "terra-security-acquisition-intent",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Robot Tasks · Brain Signals · Model Training",
+      "items": [
+        {
+          "title": "OpenMOSS 开放机器人操作模型 ETA-RL-27B 权重",
+          "description": "OpenMOSS 公布了机器人模型在仿真环境中应对陌生任务的成绩，250 次尝试中有 190 次成功。工厂要估算实际产量，还得在真机上测节拍和成功率。",
+          "sourceName": "OpenMOSS · Hugging Face",
+          "sourceUrl": "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B",
+          "sourceDateLabel": "2026-12-26",
+          "company": "OpenMOSS",
+          "topicCluster": "eta-rl-27b-robot-simulation",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "智源开源跨物种脑信号编码器 BrainToken",
+          "description": "智源的 BrainToken 能把人、猕猴和小鼠的八类神经与行为记录转换成同一套符号。研究人员可以用同一种格式整理脑电和影像数据，方便跨实验比较。",
+          "sourceName": "新京报",
+          "sourceUrl": "https://www.bjnews.com.cn/detail/1798177408129445.html",
+          "sourceDateLabel": "2026-12-25",
+          "company": "智源研究院",
+          "topicCluster": "braintoken-multispecies-neural-encoder",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "爱思科技向企业开放模型后训练工作台",
+          "description": "爱思科技通过 Agnes Harness 开放训练工具和按需租用的云端算力。企业可以先拿一批业务样本试训开源模型，看过效果再决定要不要自建集群。",
+          "sourceName": "IT之家",
+          "sourceUrl": "https://www.ithome.com/1/047/941.htm",
+          "sourceDateLabel": "2026-12-26",
+          "company": "Agnes AI",
+          "topicCluster": "agnes-harness-post-training-workbench",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}
