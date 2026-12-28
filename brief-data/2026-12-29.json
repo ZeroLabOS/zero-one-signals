@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-29",
+  "weekday": "星期二",
+  "opening": "在总台推出的央智搜里，观众能直接定位视频片段；比亚迪拟增持地平线。",
+  "insight": "鞋厂给一只鞋底盖章只要两秒，压合一双鞋底却要十五秒。MiniMax 演示用语音填两栏表单，也只花了几秒。要是盖过章的鞋底还得排队等压合，填好的表单还得逐份等审批，再给第一步提速，只会把队伍排得更长。",
+  "methodNote": "收录 12 月 26 日至 28 日的 12 条动态。MiniMax 展示的是预研功能；京芯负载和机器人测试由企业披露。总台同场发布检索产品和多模态模型，分列介绍。",
+  "homepage": {
+    "headline": "总台推出央智搜，比亚迪拟增持地平线",
+    "summary": "央智搜能定位视频片段，比亚迪拟增持地平线，原力灵机开源机器人模型。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Video Search · Voice Commands · Car Assistants"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Shoe Factories · Chart Review · GPU Demand"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Auto Chips · Drug Discovery · Physical Models"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Robot Trials · Media Production · Local Inference"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Video Search · Voice Commands · Car Assistants",
+      "items": [
+        {
+          "title": "总台推出能定位视频片段的央智搜",
+          "description": "央智搜能用日常语言查询央视新闻、央视频和央视体育等平台的音视频资料。想核对一段采访的上下文，观众可以直接跳到原片对应的时间点。",
+          "sourceName": "观媒网",
+          "sourceUrl": "https://guan.media/news/detail_83053.html",
+          "sourceDateLabel": "2026-12-28",
+          "company": "中央广播电视总台",
+          "topicCluster": "yangzhisou-video-timecode",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "MiniMax 演示用语音指挥浏览器填表",
+          "description": "MiniMax 团队演示了口述指令填写网页表单、创建调查问卷的过程。团队计划把这项功能加入编程助手的浏览器插件，普通用户还得等正式更新。",
+          "sourceName": "AITNT",
+          "sourceUrl": "https://aitntnews.com/newDetail.html?newId=32618",
+          "sourceDateLabel": "2026-12-28",
+          "company": "MiniMax",
+          "topicCluster": "code-voice-browser-preview",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "蔚来向三款车型推送雪松 2.0 系统",
+          "description": "蔚来开始向 ET9、ES9 和全新 ES8 推送雪松 2.0，升级辅助驾驶世界模型和车内助手。车主一次更新就能体验两项变化，其他车型仍要看适配名单。",
+          "sourceName": "IT之家",
+          "sourceUrl": "https://www.ithome.com/1/048/324.htm",
+          "sourceDateLabel": "2026-12-28",
+          "company": "蔚来",
+          "topicCluster": "cedar-2-nomi-nwm",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Shoe Factories · Chart Review · GPU Demand",
+      "items": [
+        {
+          "title": "制鞋厂用机器人给鞋底盖章，两秒完成一个",
+          "description": "据央视网报道，受访团队的机器人已在鞋厂给大底盖章，每两秒完成一个，压合鞋底则要十五秒一双。工厂安排设备时，得按各道工序的速度分别排班。",
+          "sourceName": "中国新闻网",
+          "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-28/10755868.shtml",
+          "sourceDateLabel": "2026-12-28",
+          "company": "鞋服制造产线",
+          "topicCluster": "footwear-robot-stamping-cycle",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "爱尔眼科用 AI 每天初筛上万份病历",
+          "description": "爱尔眼科披露，病历质控系统每天筛查一万多份病历，再由人工复核。要算出系统究竟给医生省了多少时间，还得统计复核一份病历平均需要几分钟。",
+          "sourceName": "新浪财经",
+          "sourceUrl": "https://finance.sina.com.cn/jjxw/2026-12-28/doc-inkfreux0486519.shtml",
+          "sourceDateLabel": "2026-12-28",
+          "company": "爱尔眼科",
+          "topicCluster": "aier-chart-quality-review",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "京芯智算中心首月满载，训练任务占六成半",
+          "description": "据摩尔线程披露，北京移动京芯智算中心一期投用首月就已满载，训练任务占负载的 65%。安排下一批客户进场前，运营方得先看现有训练何时结束。",
+          "sourceName": "21财经",
+          "sourceUrl": "https://m.21jingji.com/article/20261228/herald/e574715447e0e33776e969246eb5203f.html",
+          "sourceDateLabel": "2026-12-28",
+          "company": "北京移动",
+          "topicCluster": "jingxin-training-load",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Auto Chips · Drug Discovery · Physical Models",
+      "items": [
+        {
+          "title": "比亚迪拟斥资约 3.9 亿港元增持地平线",
+          "description": "地平线披露，比亚迪拟认购约 1.134 亿股，同时双方签下五年战略合作协议。协议还包含认股权证，后续是否行权将决定比亚迪最终投入多少钱。",
+          "sourceName": "地平线",
+          "sourceUrl": "https://www.horizon.auto/news/partnership/497",
+          "sourceDateLabel": "2026-12-28",
+          "company": "比亚迪 / 地平线",
+          "topicCluster": "byd-horizon-subscription",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "原子流完成超千万元融资",
+          "description": "丹麓资本领投原子流本轮融资，乐普医疗等跟投。团队用文本记录分子里哪些原子彼此相连，药物研发人员就能让语言模型按指定位置修改分子结构。",
+          "sourceName": "投资界",
+          "sourceUrl": "https://news.pedaily.cn/202612/573754.shtml",
+          "sourceDateLabel": "2026-12-28",
+          "company": "原子流",
+          "topicCluster": "atomic-flow-molecular-language-funding",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "无限镜元完成天使加轮融资，理想汽车入股",
+          "description": "通用物理模型公司无限镜元完成天使加轮融资，新增股东包括理想汽车和禾赛科技。公司披露的超亿美元是三轮融资总和，单轮金额尚不明确。",
+          "sourceName": "投资界",
+          "sourceUrl": "https://news.pedaily.cn/202612/573764.shtml",
+          "sourceDateLabel": "2026-12-28",
+          "company": "无限镜元",
+          "topicCluster": "mirros-physical-model-angel-plus",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Robot Trials · Media Production · Local Inference",
+      "items": [
+        {
+          "title": "原力灵机开源机器人模型 DM1.0-Flash",
+          "description": "原力灵机公开了 50 亿参数机器人模型的权重和推理代码。团队在真机上试了 534 次，成功 336 次，其他实验室可以用自己的设备复测哪些操作容易失败。",
+          "sourceName": "新浪科技",
+          "sourceUrl": "https://finance.sina.com.cn/tech/shenji/2026-12-28/doc-inkfshhn6141991.shtml",
+          "sourceDateLabel": "2026-12-28",
+          "company": "原力灵机",
+          "topicCluster": "dm1-flash-real-robot-trials",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "总台上线央视听大模型 3.0",
+          "description": "总台上线的央视听大模型 3.0 覆盖 41 种媒体制作场景，配套 12 类创作平台。总台还组织团队在 48 小时内制作治水故事短片，可以借此检验赶稿时哪些环节最费时。",
+          "sourceName": "AITOP100",
+          "sourceUrl": "https://www.aitop100.cn/infomation/details/35340.html",
+          "sourceDateLabel": "2026-12-28",
+          "company": "中央广播电视总台",
+          "topicCluster": "cctv-multimodal-3-production",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Fermion 将推理模型压缩到 4.8 GB",
+          "description": "Fermion 团队把约 260 亿参数的推理模型压到 4.8 GB，但有用户反馈模型反复执行同一条命令。想在笔记本上运行它，得先测一轮任务能否正常结束。",
+          "sourceName": "Hardware Busters",
+          "sourceUrl": "https://hwbusters.com/news/neutrino-2-fits-a-26b-reasoning-model-into-4-8gb-but-early-users-say-it-gets-stuck-in-loops/",
+          "sourceDateLabel": "2026-12-26",
+          "company": "Fermion Research",
+          "topicCluster": "neutrino-2-repetition-loops",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}

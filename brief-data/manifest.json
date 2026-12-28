@@ -1,10 +1,26 @@
 {
   "publication": "国际化行业报刊",
   "publisher": "坐标原点 ZeroLab",
-  "generatedAt": "2026-12-27T22:04:07.025Z",
-  "latest": "2026-12-28",
-  "issueCount": 190,
+  "generatedAt": "2026-12-28T22:01:00.921Z",
+  "latest": "2026-12-29",
+  "issueCount": 191,
   "issues": [
+    {
+      "date": "2026-12-29",
+      "weekday": "星期二",
+      "headline": "总台推出央智搜，比亚迪拟增持地平线",
+      "summary": "央智搜能定位视频片段，比亚迪拟增持地平线，原力灵机开源机器人模型。",
+      "opening": "在总台推出的央智搜里，观众能直接定位视频片段；比亚迪拟增持地平线。",
+      "sections": [
+        "AI 产品前线",
+        "AI 行业现场",
+        "AI 资本与牌局",
+        "AI 能力底座"
+      ],
+      "itemCount": 12,
+      "dataUrl": "brief-data/2026-12-29.json",
+      "legacyUrl": "briefs/2026-12-29.html"
+    },
     {
       "date": "2026-12-28",
       "weekday": "星期一",
