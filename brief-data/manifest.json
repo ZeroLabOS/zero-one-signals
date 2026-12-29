@@ -1,10 +1,26 @@
 {
   "publication": "国际化行业报刊",
   "publisher": "坐标原点 ZeroLab",
-  "generatedAt": "2026-12-28T22:01:00.921Z",
-  "latest": "2026-12-29",
-  "issueCount": 191,
+  "generatedAt": "2026-12-29T22:08:18.119Z",
+  "latest": "2026-12-30",
+  "issueCount": 192,
   "issues": [
+    {
+      "date": "2026-12-30",
+      "weekday": "星期三",
+      "headline": "腾讯小元能叫车，蚂蚁开源能听人插话的语音模型",
+      "summary": "腾讯小元支持订座和叫车，蚂蚁开源双向语音模型，优艾智合暂缓上市。",
+      "opening": "用户能打断蚂蚁的新语音模型改行程，也能让腾讯刚上线的小元帮忙叫车。",
+      "sections": [
+        "AI 产品前线",
+        "AI 行业现场",
+        "AI 资本与牌局",
+        "AI 能力底座"
+      ],
+      "itemCount": 12,
+      "dataUrl": "brief-data/2026-12-30.json",
+      "legacyUrl": "briefs/2026-12-30.html"
+    },
     {
       "date": "2026-12-29",
       "weekday": "星期二",

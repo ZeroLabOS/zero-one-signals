@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-30",
+  "weekday": "星期三",
+  "opening": "用户能打断蚂蚁的新语音模型改行程，也能让腾讯刚上线的小元帮忙叫车。",
+  "insight": "美中爱瑞的医生写病程记录，要分清计划治疗和已经治疗。优艾智合暂缓上市后，两种认购渠道的退款进度也不同。助手替人办事，最容易误导人的一句话是“办好了”。它得说清楚：申请已递交、对方已受理，还是钱已到账？",
+  "methodNote": "收录 12 月 28 日至 29 日的报道。医院平台于 17 日发布，本期依据 28 日的采访介绍病程记录流程。诺拉仍为概念版，机器人模型数据来自团队仿真测试。",
+  "homepage": {
+    "headline": "腾讯小元能叫车，蚂蚁开源能听人插话的语音模型",
+    "summary": "腾讯小元支持订座和叫车，蚂蚁开源双向语音模型，优艾智合暂缓上市。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Local Services · Mobile Coding · Voice Input"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Factory Inspection · Clinical Notes · Live Shows"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Listing Delay · Flight Control · Sequencing"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Duplex Speech · Video Generation · Robot Simulation"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Local Services · Mobile Coding · Voice Input",
+      "items": [
+        {
+          "title": "腾讯推出能订餐叫车的个人助手小元",
+          "description": "腾讯小元已登陆多家安卓应用商店，可按要求找餐厅、订座、叫车。用户仍需邀请码才能试用，助手下单或拨打电话前也要先征得用户确认。",
+          "sourceName": "IT之家",
+          "sourceUrl": "https://www.ithome.com/1/049/362.htm",
+          "sourceDateLabel": "2026-12-29",
+          "company": "腾讯",
+          "topicCluster": "xiaoyuan-service-confirmation",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "OpenAI 让开发者在手机上预览 iPhone 应用",
+          "description": "Codex Cloud 新增 iPhone 和 iPad 应用实时预览，面向三类付费订户开放。开发者在手机上说完修改要求就能试用新界面，不必先在电脑上配置 Xcode。",
+          "sourceName": "IT之家",
+          "sourceUrl": "https://www.ithome.com/1/048/818.htm",
+          "sourceDateLabel": "2026-12-29",
+          "company": "OpenAI",
+          "topicCluster": "codex-cloud-ios-preview",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "腾讯将语音助手 Chatterfly 带到鸿蒙",
+          "description": "腾讯在华为应用市场上线鸿蒙版 Chatterfly，支持用声纹过滤身边人的谈话，也能记住常用人名。用户在办公室口述消息时，可以少删几句同事的插话。",
+          "sourceName": "新浪科技",
+          "sourceUrl": "https://finance.sina.com.cn/tech/discovery/2026-12-29/doc-inkfurpk5664119.shtml",
+          "sourceDateLabel": "2026-12-29",
+          "company": "腾讯",
+          "topicCluster": "chatterfly-harmonyos-voiceprint",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Factory Inspection · Clinical Notes · Live Shows",
+      "items": [
+        {
+          "title": "宇海精密用机器视觉检查笔记本电脑结构件",
+          "description": "宇海精密在笔记本电脑结构件下线后用自研设备检查缺陷，企业称检测精度达 0.01 毫米。车间可以让设备连续筛查，再把难判的样品交给检验员。",
+          "sourceName": "新华社",
+          "sourceUrl": "https://www.news.cn/tech/20261229/df81f0c31e4a4245b0e9263f26a9f837/c.html",
+          "sourceDateLabel": "2026-12-29",
+          "company": "宇海精密",
+          "topicCluster": "yuhai-laptop-inspection",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "美中爱瑞把病程记录助手接入医院工作流程",
+          "description": "北京美中爱瑞肿瘤医院介绍了辅助书写病程记录的平台，原有病历系统继续运行。医生核对草稿时，尤其要分清哪些治疗还在计划中，哪些已经做完。",
+          "sourceName": "新京报",
+          "sourceUrl": "https://www.bjnews.com.cn/detail/1798421438129598.html",
+          "sourceDateLabel": "2026-12-28",
+          "company": "美中爱瑞",
+          "topicCluster": "arion-hospital-progress-notes",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "智元展示能随对话变换表情的机器人诺拉",
+          "description": "智元在发布会上展示了概念版诺拉，面部电机能做出三十多种微表情，眼神和动作也会随谈话变化。演出方若想安排长期驻演，还得等商用版推出。",
+          "sourceName": "中国新闻网",
+          "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756761.shtml",
+          "sourceDateLabel": "2026-12-29",
+          "company": "智元",
+          "topicCluster": "nora-stage-expressions",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Listing Delay · Flight Control · Sequencing",
+      "items": [
+        {
+          "title": "优艾智合暂缓在香港上市并安排退款",
+          "description": "优艾智合暂缓在港发行股票，经香港结算系统认购的资金已于 29 日退回。用白表电子渠道申购的投资者则要留意 30 日寄出的退款指示或支票。",
+          "sourceName": "猎云网 · 36氪",
+          "sourceUrl": "https://eu.36kr.com/zh/p/4133136735921926",
+          "sourceDateLabel": "2026-12-29",
+          "company": "优艾智合",
+          "topicCluster": "youibot-hk-ipo-delay",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "边界智控完成超亿元 B+ 轮融资",
+          "description": "杭实集团及旗下杭州低空公司领投边界智控新一轮融资，资金将用于飞控和智能避障等系统。产品上机前还要取得适航许可，取证进度会影响交付时间。",
+          "sourceName": "投资界",
+          "sourceUrl": "https://news.pedaily.cn/202612/573812.shtml",
+          "sourceDateLabel": "2026-12-29",
+          "company": "边界智控",
+          "topicCluster": "boundary-flight-control-certification",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "赛陆医疗完成近 3 亿元 B 轮融资",
+          "description": "凯普生物和艾德生物共同领投赛陆医疗新一轮融资，部分资金用于建设生命科学数据平台。研究团队要把测序结果和其他实验记录放在一起训练模型，得先对齐样本编号。",
+          "sourceName": "投资界",
+          "sourceUrl": "https://news.pedaily.cn/202612/573816.shtml",
+          "sourceDateLabel": "2026-12-29",
+          "company": "赛陆医疗",
+          "topicCluster": "salus-sequencing-ai-dataset",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Duplex Speech · Video Generation · Robot Simulation",
+      "items": [
+        {
+          "title": "蚂蚁开源能边说边听的 LLaDA3.0-Live",
+          "description": "蚂蚁开源的中英语音模型在回答时仍能听见用户插话，并决定是否停下来听。用户把旅行目的地从杭州改成北京，不用等助手讲完杭州的演出安排。",
+          "sourceName": "智东西 · 凤凰网",
+          "sourceUrl": "https://tech.ifeng.com/c/8zG3z9eNZQL",
+          "sourceDateLabel": "2026-12-29",
+          "company": "蚂蚁百灵",
+          "topicCluster": "llada-live-duplex-interruption",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "三呆科技开源视频生成模型 MAGI-2",
+          "description": "三呆科技开放的 MAGI-2 支持按文字、参考素材或首帧图片生成视频。制作团队已有画好的分镜时，可以指定第一帧，再比较几种不同的镜头运动。",
+          "sourceName": "IT之家",
+          "sourceUrl": "https://www.ithome.com/1/048/891.htm",
+          "sourceDateLabel": "2026-12-29",
+          "company": "三呆科技",
+          "topicCluster": "magi-2-reference-video",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "智平方开源机器人模型 AlphaBrain 2.0",
+          "description": "智平方披露，模型在仿真中做叠碗等五十项任务，换到随机场景后，成功率从 94.92% 降到 91.52%。这组差值能帮助团队估计换个摆法会增加多少失败。",
+          "sourceName": "新浪财经",
+          "sourceUrl": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvace5647518.shtml",
+          "sourceDateLabel": "2026-12-29",
+          "company": "智平方",
+          "topicCluster": "alphabrain-2-robotwin-randomization",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}
