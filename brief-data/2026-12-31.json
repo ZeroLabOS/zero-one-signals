@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-31",
+  "weekday": "星期四",
+  "opening": "京东启用远程接管中心，让工程师帮超市机器人理货；太和医院部署 42 台物流机器人。",
+  "insight": "豆包工作让卖家一次生成多套商品图，焕元生物融资后要扩建实验验证体系。挑错一张商品图，换一张就行；选错一个蛋白质，可能白占一轮实验。生成候选越来越便宜，团队得先给每个候选算一笔验证费，再决定一次要生成多少个。",
+  "methodNote": "收录 12 月 29 日至 30 日的 12 条动态。医院配送按院区披露的系统分工编写，天津港披露的是出口去向。韩国芯片仅完成单个计算集群的原型验证。",
+  "homepage": {
+    "headline": "京东启用机器人运控中心，太和医院部署物流机器人",
+    "summary": "京东工程师远程接管理货机器人，太和医院用机器人送标本，面壁智能开放多模态模型权重。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Offline Dictation · Product Photos · Local Computing"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Retail Support · Hospital Logistics · Port Transport"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Voice Platforms · Engineering Software · Protein Design"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Live Video · Speaker Labels · Edge Chips"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Offline Dictation · Product Photos · Local Computing",
+      "items": [
+        {
+          "title": "深度推出支持离线听写的 deepin 27",
+          "description": "深度发布 deepin 27，把小 U 同学升级为桌面助手，系统还支持离线语音输入和截图表格识别。出差途中网络不稳，用户也能先把口述笔记转成文字。",
+          "sourceName": "IT之家",
+          "sourceUrl": "https://www.ithome.com/1/049/594.htm",
+          "sourceDateLabel": "2026-12-30",
+          "company": "深度科技",
+          "topicCluster": "deepin27-offline-dictation",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "豆包工作为电商卖家增加商品套图模板",
+          "description": "豆包工作上线创作入口，卖家能按样图选模板，再指定销售平台和文案语言。把同一件商品放到几个国家的店铺时，卖家可以一次生成多版配图再挑选。",
+          "sourceName": "亿邦动力",
+          "sourceUrl": "https://www.ebrun.com/ebrungo/zb/733713.shtml",
+          "sourceDateLabel": "2026-12-30",
+          "company": "字节跳动",
+          "topicCluster": "doubao-commerce-image-templates",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "联想开售能在本地运行大模型的 P7 主机",
+          "description": "联想开售的 P7 主机能直连电脑，在本地运行大模型。经常到客户现场改代码的开发者，可以提前把模型装好，到了网络不稳定的地方仍能继续调试。",
+          "sourceName": "新浪科技",
+          "sourceUrl": "https://finance.sina.com.cn/tech/roll/2026-12-30/doc-inkfwqeq0829230.shtml",
+          "sourceDateLabel": "2026-12-30",
+          "company": "联想",
+          "topicCluster": "lenovo-p7-local-inference",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Retail Support · Hospital Logistics · Port Transport",
+      "items": [
+        {
+          "title": "京东在宿迁启用机器人远程接管中心",
+          "description": "京东在宿迁启用机器人运控中心，超市理货机器人遇到处理不了的任务时，异地工程师可以接手。门店碰到突发情况，不必每次都等技术人员赶来。",
+          "sourceName": "人民日报",
+          "sourceUrl": "https://paper.people.com.cn/rmrb/pc/content/202612/30/content_30200879.html",
+          "sourceDateLabel": "2026-12-30",
+          "company": "京东",
+          "topicCluster": "jd-suqian-robot-teleoperation",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "太和医院在新院区启用 42 台物流机器人",
+          "description": "十堰太和医院紫霄院区用 42 台机器人配合气动管道，全天运送药品、标本和耗材。医院能追溯每批物资的去向，夜班人员查找标本时也有记录可查。",
+          "sourceName": "新浪财经",
+          "sourceUrl": "https://finance.sina.com.cn/wm/2026-12-30/doc-inkfxfaa9375113.shtml",
+          "sourceDateLabel": "2026-12-30",
+          "company": "太和医院",
+          "topicCluster": "taihe-hospital-robot-logistics",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "天津港向海外港口出口智能运输机器人",
+          "description": "据天津市交通运输委员会介绍，天津港的智能运输机器人已出口至沙特、澳大利亚和荷兰等地。到了新码头，调度团队还得按当地道路和装卸顺序安排车辆。",
+          "sourceName": "中国新闻网",
+          "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-30/10757171.shtml",
+          "sourceDateLabel": "2026-12-30",
+          "company": "天津港",
+          "topicCluster": "tianjin-port-art-export",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Voice Platforms · Engineering Software · Protein Design",
+      "items": [
+        {
+          "title": "宇生月伴完成近亿元融资，投向语音交互",
+          "description": "宇生月伴宣布完成近亿元 Pre-A 轮融资，计划开发语音平台和情感交互模型。要让助手听懂一句话里的犹豫，团队还得把停顿和语气一起纳入测试。",
+          "sourceName": "投资界",
+          "sourceUrl": "https://news.pedaily.cn/202612/573862.shtml",
+          "sourceDateLabel": "2026-12-30",
+          "company": "宇生月伴",
+          "topicCluster": "vui-labs-pre-a-voice",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "烜翊数智完成 C+ 轮融资",
+          "description": "红土崇实、闵金投等投资烜翊数智，公司计划把 AI 用在复杂系统设计和验证上。工程师修改一项需求时，值得先试试软件能否找出需要重做的测试。",
+          "sourceName": "投资界",
+          "sourceUrl": "https://news.pedaily.cn/202612/573873.shtml",
+          "sourceDateLabel": "2026-12-30",
+          "company": "烜翊数智",
+          "topicCluster": "xuanyi-industrial-design-c-plus",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "焕元生物完成千万美元级融资",
+          "description": "云启资本领投焕元生物新一轮融资，团队计划扩建实验验证体系，用生成模型设计蛋白质。模型给出的候选越多，实验室每周能验证多少个就越重要。",
+          "sourceName": "投资界",
+          "sourceUrl": "https://news.pedaily.cn/202612/573855.shtml",
+          "sourceDateLabel": "2026-12-30",
+          "company": "焕元生物",
+          "topicCluster": "foundry-bio-protein-validation",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Live Video · Speaker Labels · Edge Chips",
+      "items": [
+        {
+          "title": "面壁智能开放能同时看和听的多模态模型",
+          "description": "面壁智能公开了 MiniCPM-o 5.5 的权重和部署指南。开发者可以在自己的设备上测试，镜头里的物品换了位置时，语音助手能否及时改口。",
+          "sourceName": "OpenBMB · GitHub",
+          "sourceUrl": "https://github.com/OpenBMB/MiniCPM-o",
+          "sourceDateLabel": "2026-12-29",
+          "company": "面壁智能",
+          "topicCluster": "minicpmo55-streaming-vision",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "阿里发布能区分多人发言的语音识别模型",
+          "description": "阿里发布的千问新语音识别模型支持 153 种语言，能实时区分不同发言人。会议记录员整理几个人轮流发言的录音时，可以按说话人逐段核对原话。",
+          "sourceName": "IT之家",
+          "sourceUrl": "https://www.ithome.com/1/049/674.htm",
+          "sourceDateLabel": "2026-12-30",
+          "company": "阿里巴巴",
+          "topicCluster": "qwen-audio4-asr-diarization",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "韩国三家芯片企业演示混合计算架构原型",
+          "description": "韩国三家企业把图形处理和神经网络计算放在同一套架构里，目前只验证了单个计算集群。机器人厂商还得等整片实测，才能判断无风扇机身能否持续散热。",
+          "sourceName": "快科技 · 新浪科技",
+          "sourceUrl": "https://finance.sina.com.cn/tech/roll/2026-12-30/doc-inkfwyuh5144000.shtml",
+          "sourceDateLabel": "2026-12-30",
+          "company": "SiliconArts / Neowine / HyperVisualAI",
+          "topicCluster": "gpnpu-fpga-cluster-prototype",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}

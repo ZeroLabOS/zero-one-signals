@@ -1,10 +1,26 @@
 {
   "publication": "国际化行业报刊",
   "publisher": "坐标原点 ZeroLab",
-  "generatedAt": "2026-12-29T22:08:18.119Z",
-  "latest": "2026-12-30",
-  "issueCount": 192,
+  "generatedAt": "2026-12-30T22:07:38.084Z",
+  "latest": "2026-12-31",
+  "issueCount": 193,
   "issues": [
+    {
+      "date": "2026-12-31",
+      "weekday": "星期四",
+      "headline": "京东启用机器人运控中心，太和医院部署物流机器人",
+      "summary": "京东工程师远程接管理货机器人，太和医院用机器人送标本，面壁智能开放多模态模型权重。",
+      "opening": "京东启用远程接管中心，让工程师帮超市机器人理货；太和医院部署 42 台物流机器人。",
+      "sections": [
+        "AI 产品前线",
+        "AI 行业现场",
+        "AI 资本与牌局",
+        "AI 能力底座"
+      ],
+      "itemCount": 12,
+      "dataUrl": "brief-data/2026-12-31.json",
+      "legacyUrl": "briefs/2026-12-31.html"
+    },
     {
       "date": "2026-12-30",
       "weekday": "星期三",
