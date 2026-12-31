@@ -1,10 +1,26 @@
 {
   "publication": "国际化行业报刊",
   "publisher": "坐标原点 ZeroLab",
-  "generatedAt": "2026-12-30T22:07:38.084Z",
-  "latest": "2026-12-31",
-  "issueCount": 193,
+  "generatedAt": "2026-12-31T22:08:29.230Z",
+  "latest": "2027-01-01",
+  "issueCount": 194,
   "issues": [
+    {
+      "date": "2027-01-01",
+      "weekday": "星期五",
+      "headline": "拉林铁路合并三项巡检，小米发布第二代机器人模型",
+      "summary": "拉林铁路一次完成三项检查，小米披露机器人训练所需的示范时长，流形空间完成超 3 亿元融资。",
+      "opening": "拉林铁路把三项检查合到一趟夜巡里，小米发布第二代通用机器人模型。",
+      "sections": [
+        "AI 产品前线",
+        "AI 行业现场",
+        "AI 资本与牌局",
+        "AI 能力底座"
+      ],
+      "itemCount": 12,
+      "dataUrl": "brief-data/2027-01-01.json",
+      "legacyUrl": "briefs/2027-01-01.html"
+    },
     {
       "date": "2026-12-31",
       "weekday": "星期四",

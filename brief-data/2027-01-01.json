@@ -1,0 +1,187 @@
+{
+  "date": "2027-01-01",
+  "weekday": "星期五",
+  "opening": "拉林铁路把三项检查合到一趟夜巡里，小米发布第二代通用机器人模型。",
+  "insight": "莱芜窗口让六耳找出几份申请材料里互相矛盾的地方，山钢的机器人把高炉巡检读数送到远处。两处现场都把核对工作交给了机器。下一步验收，不妨随机抽一条告警，看接手的人能不能直接翻到那页材料，或找到那根需要复查的管道。",
+  "methodNote": "收录 2026 年 12 月 29 日至 31 日的 12 条报道。谷歌功能来自应用代码分析，尚未确认上线。小米测试由团队披露，超颖电子投资仍为计划。",
+  "homepage": {
+    "headline": "拉林铁路合并三项巡检，小米发布第二代机器人模型",
+    "summary": "拉林铁路一次完成三项检查，小米披露机器人训练所需的示范时长，流形空间完成超 3 亿元融资。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Watch Recording · Game Art · Screen Control"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Rail Inspection · Business Registration · Steelworks"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "World Models · Circuit Boards · Rehab Robots"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Model Weights · Robot Training · Inference Chips"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Watch Recording · Game Art · Screen Control",
+      "items": [
+        {
+          "title": "云间星语推出手表录音助手 WearRec",
+          "description": "WearRec 让用户用苹果手表录音，再用手机在本机转写，录音和本机转写都免费。手头已有这两件设备的人，可以先试着整理一场长会，再决定是否另买录音笔。",
+          "sourceName": "36氪",
+          "sourceUrl": "https://eu.36kr.com/zh/p/4134630367913478",
+          "sourceDateLabel": "2026-12-31",
+          "company": "云间星语",
+          "topicCluster": "wearrec-watch-local-transcription",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "新端智能推出游戏创作平台 GameJoy",
+          "description": "新端智能让 GameJoy 在浏览器里保存整款游戏的美术风格，供生成角色、地图和动画时共用。团队给旧关卡补一个新角色时，不必从头描述画风。",
+          "sourceName": "36氪",
+          "sourceUrl": "https://eu.36kr.com/zh/p/4123059375804424",
+          "sourceDateLabel": "2026-12-31",
+          "company": "新端智能",
+          "topicCluster": "gamejoy-project-art-direction",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "谷歌应用代码透露 Gemini Live 或能操作安卓应用",
+          "description": "据 Android Authority 拆解，谷歌可能让 Gemini Live 在共享屏幕时替用户操作应用。用户有望边说边让助手点按页面，谷歌尚未宣布开放时间。",
+          "sourceName": "IT之家",
+          "sourceUrl": "https://www.ithome.com/1/049/817.htm",
+          "sourceDateLabel": "2026-12-30",
+          "company": "Google",
+          "topicCluster": "gemini-live-android-screen-control-preview",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Rail Inspection · Business Registration · Steelworks",
+      "items": [
+        {
+          "title": "拉林铁路首次用一台车连做三项夜间检测",
+          "description": "拉林铁路夜间试用一体机，用镜头找缺失的扣件，同步测量轨距并用超声波查钢轨内部裂纹。过去多支队伍要分批上道，现在一组人沿线走一趟就能完成三项检查。",
+          "sourceName": "中国新闻网",
+          "sourceUrl": "https://www.chinanews.com.cn/sh/2026/12-31/10758165.shtml",
+          "sourceDateLabel": "2026-12-31",
+          "company": "拉林铁路",
+          "topicCluster": "lalin-rail-three-inspections",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "莱芜用六耳预审企业登记材料",
+          "description": "济南莱芜让六耳交叉核对多份企业登记材料，把缺项和矛盾标给窗口人员。项目团队称，单件平均用时从十五分钟降至约两分钟，关键审核仍由人负责。",
+          "sourceName": "人民网山东频道",
+          "sourceUrl": "https://sd.people.com.cn/n2/2026/1230/c386785-41794377.html",
+          "sourceDateLabel": "2026-12-30",
+          "company": "山东电信",
+          "topicCluster": "laiwu-business-registration-precheck",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "山钢股份让四足机器人巡查高炉风口",
+          "description": "山钢股份用四足机器人巡检高炉风口平台，巡完所有点位约需五十分钟，原先人工要近两小时。煤气浓度超标时，巡检人员可以在远处查看读数。",
+          "sourceName": "中国新闻网",
+          "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-31/10758228.shtml",
+          "sourceDateLabel": "2026-12-31",
+          "company": "山钢股份",
+          "topicCluster": "shandong-blast-furnace-inspection",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "World Models · Circuit Boards · Rehab Robots",
+      "items": [
+        {
+          "title": "流形空间完成超 3 亿元 A1 轮融资",
+          "description": "流形空间完成新一轮融资，北京市人工智能基金等成为新股东。团队计划在一季度发布两款规模不同的模型，机器人厂商届时可比较两者在同一块芯片上的响应速度。",
+          "sourceName": "投资界",
+          "sourceUrl": "https://news.pedaily.cn/202612/573912.shtml",
+          "sourceDateLabel": "2026-12-31",
+          "company": "流形空间",
+          "topicCluster": "manifold-physical-model-a1",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "超颖电子拟投 70.4 亿元扩建算力电路板项目",
+          "description": "超颖电子计划投入 70.4 亿元，建设面向 AI 算力设备的高阶印制电路板二期项目。采购团队要估算明年能拿到多少货，还要看新线何时投产。",
+          "sourceName": "证券时报",
+          "sourceUrl": "https://egs.stcn.com/news/detail?id=2378814",
+          "sourceDateLabel": "2026-12-29",
+          "company": "超颖电子",
+          "topicCluster": "dynamic-pcb-phase-two",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "德壹医疗披露年内完成三轮融资",
+          "description": "德壹医疗披露年内接连完成三轮融资，研发方向包括理疗模型和机器人力度控制。团队与院校、医院合作验证设备时，还要检查不同动作下施力是否稳定。",
+          "sourceName": "投资界",
+          "sourceUrl": "https://news.pedaily.cn/202612/573933.shtml",
+          "sourceDateLabel": "2026-12-31",
+          "company": "德壹医疗",
+          "topicCluster": "deyi-rehabilitation-robot-rounds",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Model Weights · Robot Training · Inference Chips",
+      "items": [
+        {
+          "title": "中国电信开源星辰模型 Xing4.1-Flash",
+          "description": "中国电信公开了星辰新模型的权重，除原生版本外还提供转换好的 PyTorch 版本。沿用这一框架的团队可以直接下载分片，省去自行转换权重的步骤。",
+          "sourceName": "凤凰网科技",
+          "sourceUrl": "https://tech.ifeng.com/c/8zImhdtULyR",
+          "sourceDateLabel": "2026-12-31",
+          "company": "中国电信",
+          "topicCluster": "xing41-flash-pytorch-weights",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "小米发布第二代通用机器人模型",
+          "description": "小米在六项复杂操作上测试新模型，微调时每项任务平均用到的示范数据不足两小时。团队评估换工序要花多少时间，可以先算一下收集一轮示范需要几个人。",
+          "sourceName": "小米机器人",
+          "sourceUrl": "https://robotics.xiaomi.com/zh/xiaomi-robotics-2.html",
+          "sourceDateLabel": "2026-12-30",
+          "company": "小米",
+          "topicCluster": "xiaomi-robotics-2-adaptation",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "摩尔线程发布推理芯片和大规模集群方案",
+          "description": "摩尔线程在开发者大会上发布 T1000 推理芯片和十万卡规模的集群方案。企业为在线服务选设备时，可以先测单卡同时接多少请求，再决定需要多少台服务器。",
+          "sourceName": "新浪财经",
+          "sourceUrl": "https://finance.sina.com.cn/money/bond/2026-12-31/doc-inkfzizk0986738.shtml",
+          "sourceDateLabel": "2026-12-31",
+          "company": "摩尔线程",
+          "topicCluster": "musa-inference-cluster-launch",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}
