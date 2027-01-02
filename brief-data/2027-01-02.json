@@ -1,0 +1,187 @@
+{
+  "date": "2027-01-02",
+  "weekday": "星期六",
+  "opening": "元旦零点，京东 JoyAI 按预约下单；杭州夜市摊主用千问搭起预订页。",
+  "insight": "甘肃在 48 个交易平台上线围标串标识别，岳阳的护理机器人则让使用者眨眼就能发指令。把误报当成违规会影响投标人，把无意眨眼当成指令又可能打扰老人。两种系统都该测一测：机器判断错了，当事人要花多久才能纠正？",
+  "methodNote": "收录 2026 年 12 月 30 日至 2027 年 1 月 1 日的报道。养老和夜市为元旦报道的既有案例。资本栏集中采用投资界对三家公司的独立报道，融资额按单轮披露口径记录。",
+  "homepage": {
+    "headline": "京东助手按时下单，杭州摊主用千问搭起预订页",
+    "summary": "京东 JoyAI 替用户在零点下单，杭州摊主用预订量估算备餐量，Arcee 开放模型权重。",
+    "mobileSections": [
+      {
+        "name": "AI 产品前线",
+        "summary": "Scheduled Orders · Early Access · Desktop AI"
+      },
+      {
+        "name": "AI 行业现场",
+        "summary": "Market Stalls · Assistive Care · Tender Review"
+      },
+      {
+        "name": "AI 资本与牌局",
+        "summary": "Hazardous Work · Server CPUs · Freight Fleets"
+      },
+      {
+        "name": "AI 能力底座",
+        "summary": "Layer Loops · Open Weights · Mobile Inference"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "AI 产品前线",
+      "subtitle": "Scheduled Orders · Early Access · Desktop AI",
+      "items": [
+        {
+          "title": "京东 JoyAI 按用户预约在零点下单",
+          "description": "据京东介绍，用户事先选好长命锁和红毛衣、授权付款并预约时间，JoyAI 在元旦零点提交订单。想赶在开售时购买指定商品的人，不必守着手机等倒计时。",
+          "sourceName": "21财经 · 新浪财经",
+          "sourceUrl": "https://finance.sina.com.cn/roll/2027-01-01/doc-inkfzywu8821795.shtml",
+          "sourceDateLabel": "2027-01-01",
+          "company": "京东",
+          "topicCluster": "joyai-scheduled-checkout",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "Grok 5 向部分用户开放测试",
+          "description": "Grok 5 测试版先向 Ultra 订户和受邀用户开放，其他人可以提交申请。团队想让几位同事用同一份材料比较新旧版本，得先确认每个账号都有测试权限。",
+          "sourceName": "凤凰网科技",
+          "sourceUrl": "https://tech.ifeng.com/c/8zK9GDWuQVI",
+          "sourceDateLabel": "2027-01-01",
+          "company": "xAI",
+          "topicCluster": "grok-5-beta-access",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "天钡开启 192 GB 内存迷你主机预售",
+          "description": "天钡为 NEX S 配备 192 GB 内存和 2 TB 存储，预售价 39999 元。准备在桌面上跑模型的用户，还得给长对话和其他程序留出内存，不能只看权重文件大小。",
+          "sourceName": "IT之家",
+          "sourceUrl": "https://www.ithome.com/1/050/732.htm",
+          "sourceDateLabel": "2027-01-01",
+          "company": "天钡",
+          "topicCluster": "aoostar-nex-s-memory-presale",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 行业现场",
+      "subtitle": "Market Stalls · Assistive Care · Tender Review",
+      "items": [
+        {
+          "title": "杭州夜市摊主用千问搭建预约点单页",
+          "description": "杭州芯潮夜市的摊主用千问搭建预约点单页，有人把面筋的馅料和做法写进菜单。卖糯米饭的摊主还能根据预订量决定出摊前蒸多少饭，减少收摊时的剩饭。",
+          "sourceName": "人民日报海外版",
+          "sourceUrl": "https://finance.people.com.cn/n1/2027/0101/c1004-40861687.html",
+          "sourceDateLabel": "2027-01-01",
+          "company": "芯潮夜市",
+          "topicCluster": "hangzhou-market-preorder-miniapps",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "岳阳职院让使用者眨眼控制护理机器人",
+          "description": "岳阳职业技术学院团队研制的护理机器人能通过头环接收转头、眨眼等指令，辅助如厕护理。对手部活动不便的人，这提供了一种不用伸手按键的操作方式。",
+          "sourceName": "人民日报海外版",
+          "sourceUrl": "https://finance.people.com.cn/n1/2027/0101/c1004-40861686.html",
+          "sourceDateLabel": "2027-01-01",
+          "company": "岳阳职业技术学院",
+          "topicCluster": "yueyang-headband-care-interface",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "甘肃在 48 个交易平台上线智能审标工具",
+          "description": "甘肃在省市县三级平台同步上线招标文件检查、围标串标识别和问答服务。工作人员可以按系统提示复核可疑材料，是否违规仍要结合证据判断。",
+          "sourceName": "甘肃日报 · 人民网",
+          "sourceUrl": "https://gs.people.com.cn/n2/2026/1231/c183283-41795174.html",
+          "sourceDateLabel": "2026-12-31",
+          "company": "甘肃省公共资源交易中心",
+          "topicCluster": "gansu-tender-review",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 资本与牌局",
+      "subtitle": "Hazardous Work · Server CPUs · Freight Fleets",
+      "items": [
+        {
+          "title": "旷行科技完成新一轮融资，继续研发高危作业机器人",
+          "description": "旷行科技完成新一轮融资，产业链上市公司和地方国资参投，老股东追加投资。团队将继续研发算法和产品，高危作业现场尤其需要验证设备遇险时能否及时停机。",
+          "sourceName": "投资界",
+          "sourceUrl": "https://news.pedaily.cn/202612/573908.shtml",
+          "sourceDateLabel": "2026-12-31",
+          "company": "旷行科技",
+          "topicCluster": "kuangxing-pre-a-plus-industrial",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "恒一纪元完成数亿元芯片融资",
+          "description": "恒一纪元完成数亿元天使轮追加融资，半年内已融资三轮。公司为智能体和模型推理开发数据中心处理器，服务器厂商试用时还得估算迁移现有软件要多少人力。",
+          "sourceName": "投资界",
+          "sourceUrl": "https://news.pedaily.cn/202612/573866.shtml",
+          "sourceDateLabel": "2026-12-30",
+          "company": "恒一纪元",
+          "topicCluster": "hengyi-riscv-cpu-angel-plus",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "原子跳动完成无人货运车队融资",
+          "description": "原子跳动完成新一轮融资，距天使轮交割仅半年，资金将用于改进调度系统和扩大无人货运车队。车辆多了，调度系统得少派空车，才能摊薄每单运费。",
+          "sourceName": "投资界",
+          "sourceUrl": "https://news.pedaily.cn/202612/573852.shtml",
+          "sourceDateLabel": "2026-12-30",
+          "company": "原子跳动",
+          "topicCluster": "atom-robovan-dispatch-prea",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        }
+      ]
+    },
+    {
+      "name": "AI 能力底座",
+      "subtitle": "Layer Loops · Open Weights · Mobile Inference",
+      "items": [
+        {
+          "title": "Arcee 公开语言模型 Neo-Flash-Base 的权重",
+          "description": "Arcee 公布了新模型的权重和结构，模型把中间的 24 层反复运行三次，让 48 层网络做完 96 层的计算。部署时要把这几轮额外计算计入响应时间。",
+          "sourceName": "Arcee AI",
+          "sourceUrl": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+          "sourceDateLabel": "2027-01-01",
+          "company": "Arcee AI",
+          "topicCluster": "neo-flash-layer-looping",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "River AI 开放 River-1-Base 权重",
+          "description": "River AI 开放了 2.66 万亿参数的基础模型权重。据团队披露，四个人用约六十天完成训练。想复现实验的团队还得对照显卡规模，不能只按人数排工期。",
+          "sourceName": "IT之家",
+          "sourceUrl": "https://www.ithome.com/1/050/790.htm",
+          "sourceDateLabel": "2027-01-01",
+          "company": "River AI",
+          "topicCluster": "river-1-base-weights-training",
+          "sourceTier": "media",
+          "discoverySource": "web-search"
+        },
+        {
+          "title": "llama.cpp 修复部分手机芯片的计算错误",
+          "description": "llama.cpp 在 b13882 版修复了部分高通手机芯片写回量化计算结果的问题。安卓开发者可以用升级前后的版本跑同一段输入，检查输出差异。",
+          "sourceName": "llama.cpp · GitHub",
+          "sourceUrl": "https://github.com/ggml-org/llama.cpp/releases/tag/b13882",
+          "sourceDateLabel": "2027-01-01",
+          "company": "ggml-org",
+          "topicCluster": "opencl-adreno-a6x-output",
+          "sourceTier": "primary",
+          "discoverySource": "web-search"
+        }
+      ]
+    }
+  ]
+}

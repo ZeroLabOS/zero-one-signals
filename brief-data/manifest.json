@@ -1,10 +1,26 @@
 {
   "publication": "国际化行业报刊",
   "publisher": "坐标原点 ZeroLab",
-  "generatedAt": "2026-12-31T22:08:29.230Z",
-  "latest": "2027-01-01",
-  "issueCount": 194,
+  "generatedAt": "2027-01-02T02:36:40.558Z",
+  "latest": "2027-01-02",
+  "issueCount": 195,
   "issues": [
+    {
+      "date": "2027-01-02",
+      "weekday": "星期六",
+      "headline": "京东助手按时下单，杭州摊主用千问搭起预订页",
+      "summary": "京东 JoyAI 替用户在零点下单，杭州摊主用预订量估算备餐量，Arcee 开放模型权重。",
+      "opening": "元旦零点，京东 JoyAI 按预约下单；杭州夜市摊主用千问搭起预订页。",
+      "sections": [
+        "AI 产品前线",
+        "AI 行业现场",
+        "AI 资本与牌局",
+        "AI 能力底座"
+      ],
+      "itemCount": 12,
+      "dataUrl": "brief-data/2027-01-02.json",
+      "legacyUrl": "briefs/2027-01-02.html"
+    },
     {
       "date": "2027-01-01",
       "weekday": "星期五",
